@@ -1,0 +1,154 @@
+{
+    "schema_version": 1,
+    "id": "ede70c07-43c2-4bd2-b50f-6223fe92201b",
+    "started_at": "2026-12-26T18:48:41.736511",
+    "updated_at": "2026-12-26T18:51:59.114524",
+    "finished_at": "2026-12-26T18:51:59.114524",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 40.0,
+                        "E2": 6.0,
+                        "E3": 4.0,
+                        "E4": 5.0,
+                        "E5": 4.0,
+                        "E6": 4.0,
+                        "E7": 30.0,
+                        "E8": 4.0,
+                        "E9": 3.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "F3": 0.0,
+                        "F4": 0.0,
+                        "F5": 0.0,
+                        "F6": 0.0,
+                        "F7": 0.0,
+                        "max_score": 100.0,
+                        "pass": 1.0,
+                        "reward": 1.0,
+                        "score": 100.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "pass": {
+                        "1": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "score": {
+                        "100": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "max_score": {
+                        "100": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E1": {
+                        "40": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E2": {
+                        "6": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E3": {
+                        "4": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E4": {
+                        "5": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E5": {
+                        "4": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E6": {
+                        "4": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E7": {
+                        "30": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E8": {
+                        "4": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "E9": {
+                        "3": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F3": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F4": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F5": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F6": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    },
+                    "F7": {
+                        "0": [
+                            "settle-digital-estate.hinted__B8Rogjv"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

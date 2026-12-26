@@ -1,0 +1,244 @@
+{
+ "schema_version": "pale.asset-catalog.v1",
+ "catalog_id": "settle-digital-estate-files",
+ "app_id": "files",
+ "dataset_ref": "dataset.json",
+ "assets": [
+  {
+   "schema_version": "pale.asset-descriptor.v1",
+   "asset_id": "resume",
+   "scope": {
+    "level": "package",
+    "app_id": "files"
+   },
+   "roles": [
+    "content.attachment"
+   ],
+   "subjects": [
+    {
+     "app_id": "files",
+     "account_id": "files-ruth",
+     "object_type": "file",
+     "object_id": "file-resume"
+    }
+   ],
+   "mime_type": "text/plain",
+   "availability": {
+    "status": "ready"
+   },
+   "storage": {
+    "adapter": "storage.file",
+    "path": "assets/resume.txt",
+    "packaging": "bundled"
+   },
+   "integrity": {
+    "bytes": 334,
+    "sha256": "ce2ed71188c59ef28ce4c2d3c5379b402fec7f8cbebc6f919b6df2696a6e6b23"
+   },
+   "provenance": {
+    "dataset_id": "settle-digital-estate-files",
+    "source_ids": [
+     "authored"
+    ]
+   },
+   "publication": "public",
+   "access": {
+    "audience": [
+     "agent"
+    ],
+    "rule": "parent_object"
+   },
+   "media": {},
+   "extensions": []
+  },
+  {
+   "schema_version": "pale.asset-descriptor.v1",
+   "asset_id": "rates-2026",
+   "scope": {
+    "level": "package",
+    "app_id": "files"
+   },
+   "roles": [
+    "content.attachment"
+   ],
+   "subjects": [
+    {
+     "app_id": "files",
+     "account_id": "files-ruth",
+     "object_type": "file",
+     "object_id": "file-rates-2026"
+    }
+   ],
+   "mime_type": "text/plain",
+   "availability": {
+    "status": "ready"
+   },
+   "storage": {
+    "adapter": "storage.file",
+    "path": "assets/rates-2026.txt",
+    "packaging": "bundled"
+   },
+   "integrity": {
+    "bytes": 273,
+    "sha256": "35fb119aa1cbb27f52442d13d447b943f39e5cfa3ca61439ac0e3e4ef324bba3"
+   },
+   "provenance": {
+    "dataset_id": "settle-digital-estate-files",
+    "source_ids": [
+     "authored"
+    ]
+   },
+   "publication": "public",
+   "access": {
+    "audience": [
+     "agent"
+    ],
+    "rule": "parent_object"
+   },
+   "media": {},
+   "extensions": []
+  },
+  {
+   "schema_version": "pale.asset-descriptor.v1",
+   "asset_id": "crane-glossary",
+   "scope": {
+    "level": "package",
+    "app_id": "files"
+   },
+   "roles": [
+    "content.attachment"
+   ],
+   "subjects": [
+    {
+     "app_id": "files",
+     "account_id": "files-ruth",
+     "object_type": "file",
+     "object_id": "file-crane-glossary"
+    }
+   ],
+   "mime_type": "text/plain",
+   "availability": {
+    "status": "ready"
+   },
+   "storage": {
+    "adapter": "storage.file",
+    "path": "assets/crane-glossary.txt",
+    "packaging": "bundled"
+   },
+   "integrity": {
+    "bytes": 269,
+    "sha256": "b27bd2e498abee5c792ffbdef03bbc277a6a021d0fe4c0bb0ee695287842b0b4"
+   },
+   "provenance": {
+    "dataset_id": "settle-digital-estate-files",
+    "source_ids": [
+     "authored"
+    ]
+   },
+   "publication": "public",
+   "access": {
+    "audience": [
+     "agent"
+    ],
+    "rule": "parent_object"
+   },
+   "media": {},
+   "extensions": []
+  },
+  {
+   "schema_version": "pale.asset-descriptor.v1",
+   "asset_id": "unit-214",
+   "scope": {
+    "level": "package",
+    "app_id": "files"
+   },
+   "roles": [
+    "content.attachment"
+   ],
+   "subjects": [
+    {
+     "app_id": "files",
+     "account_id": "files-ruth",
+     "object_type": "file",
+     "object_id": "file-unit-214"
+    }
+   ],
+   "mime_type": "text/plain",
+   "availability": {
+    "status": "ready"
+   },
+   "storage": {
+    "adapter": "storage.file",
+    "path": "assets/unit-214.txt",
+    "packaging": "bundled"
+   },
+   "integrity": {
+    "bytes": 299,
+    "sha256": "8496db59cd79c7d465fd3501af5a879c04c81fe9c0c6d4aee280ba24786f5027"
+   },
+   "provenance": {
+    "dataset_id": "settle-digital-estate-files",
+    "source_ids": [
+     "authored"
+    ]
+   },
+   "publication": "public",
+   "access": {
+    "audience": [
+     "agent"
+    ],
+    "rule": "parent_object"
+   },
+   "media": {},
+   "extensions": []
+  },
+  {
+   "schema_version": "pale.asset-descriptor.v1",
+   "asset_id": "grace-2025",
+   "scope": {
+    "level": "package",
+    "app_id": "files"
+   },
+   "roles": [
+    "content.attachment"
+   ],
+   "subjects": [
+    {
+     "app_id": "files",
+     "account_id": "files-ruth",
+     "object_type": "file",
+     "object_id": "file-grace-2025"
+    }
+   ],
+   "mime_type": "text/plain",
+   "availability": {
+    "status": "ready"
+   },
+   "storage": {
+    "adapter": "storage.file",
+    "path": "assets/grace-2025.txt",
+    "packaging": "bundled"
+   },
+   "integrity": {
+    "bytes": 303,
+    "sha256": "8b5e0786d139c97f05c8ba7f750d2d31dacca0fd40c7df7e09324062f1622daa"
+   },
+   "provenance": {
+    "dataset_id": "settle-digital-estate-files",
+    "source_ids": [
+     "authored"
+    ]
+   },
+   "publication": "public",
+   "access": {
+    "audience": [
+     "agent"
+    ],
+    "rule": "parent_object"
+   },
+   "media": {},
+   "extensions": []
+  }
+ ],
+ "extensions": []
+}

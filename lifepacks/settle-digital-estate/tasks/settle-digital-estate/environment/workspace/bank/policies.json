@@ -1,0 +1,24 @@
+{
+ "scenario": {
+  "allow": [
+   "bank.account_get",
+   "bank.transactions_list",
+   "bank.recurring_stop",
+   "bank.closing_start",
+   "bank.closing_confirm",
+   "bank.help"
+  ],
+  "constraints": {}
+ },
+ "sandbox": {
+  "allow": [
+   "bank.account_get",
+   "bank.transactions_list",
+   "bank.recurring_stop",
+   "bank.closing_start",
+   "bank.closing_confirm",
+   "bank.help"
+  ],
+  "constraints": {}
+ }
+}

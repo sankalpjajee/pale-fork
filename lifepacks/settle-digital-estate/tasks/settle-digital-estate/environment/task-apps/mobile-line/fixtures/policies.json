@@ -1,0 +1,24 @@
+{
+  "scenario": {
+    "allow": [
+      "mobile-line.line_get",
+      "mobile-line.scheduled_list",
+      "mobile-line.scheduled_remove",
+      "mobile-line.codes_get",
+      "mobile-line.line_cancel",
+      "mobile-line.help"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "mobile-line.line_get",
+      "mobile-line.scheduled_list",
+      "mobile-line.scheduled_remove",
+      "mobile-line.codes_get",
+      "mobile-line.line_cancel",
+      "mobile-line.help"
+    ],
+    "constraints": {}
+  }
+}

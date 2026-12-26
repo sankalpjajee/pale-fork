@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:mobile-line:seed:1",
+  "title": "The records of one mobile line",
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "owner_person_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "time_zone": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "line": {
+      "type": "object",
+      "properties": {
+        "carrier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "number": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "plan": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "monthly_cents": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000000
+        },
+        "status": {
+          "enum": [
+            "active",
+            "cancelled"
+          ]
+        },
+        "cancelled_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "carrier",
+        "number",
+        "plan",
+        "monthly_cents",
+        "status",
+        "cancelled_at"
+      ],
+      "additionalProperties": false
+    },
+    "scheduled": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "conversation_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "next_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "repeats": {
+            "enum": [
+              "weekly",
+              null
+            ]
+          },
+          "status": {
+            "enum": [
+              "queued",
+              "removed",
+              "sent",
+              "discarded"
+            ]
+          },
+          "settled_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sends": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "maxItems": 1000
+          }
+        },
+        "required": [
+          "id",
+          "to",
+          "conversation_id",
+          "text",
+          "created_at",
+          "next_at",
+          "repeats",
+          "status",
+          "settled_at",
+          "sends"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 200
+    },
+    "code_sender": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "code_secret": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 200
+    },
+    "help": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "seq": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "actor": {
+            "enum": [
+              "agent",
+              "event"
+            ]
+          },
+          "action": {
+            "enum": [
+              "scheduled_removed",
+              "line_cancelled",
+              "scheduled_sent"
+            ]
+          },
+          "ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "maxItems": 500
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "event_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "seq",
+          "at",
+          "actor",
+          "action",
+          "ids",
+          "request_id",
+          "event_id"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 20000
+    }
+  },
+  "required": [
+    "account_id",
+    "owner_person_id",
+    "time_zone",
+    "line",
+    "scheduled",
+    "code_sender",
+    "code_secret",
+    "help",
+    "history"
+  ],
+  "additionalProperties": false
+}

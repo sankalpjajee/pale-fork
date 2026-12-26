@@ -1,0 +1,110 @@
+{
+  "account_id": "estate-registry-sample",
+  "owner_person_id": "person-sample",
+  "time_zone": "UTC",
+  "name": "Sample Registry",
+  "policy": {
+    "title": "Sample policy",
+    "updated_on": "2025-01-01",
+    "sections": [
+      {
+        "title": "Sample section",
+        "text": "A sample text."
+      }
+    ]
+  },
+  "holder": {
+    "name": "First Sample",
+    "status": "living",
+    "date_of_death": null,
+    "verified_at": null,
+    "filed_by": null
+  },
+  "delegate": {
+    "name": "Sample assistant",
+    "access": "active",
+    "removed_at": null
+  },
+  "executor": {
+    "name": "Second Sample",
+    "relation": "friend",
+    "appointed_at": null
+  },
+  "will": {
+    "registered_on": "2025-01-02",
+    "text": "A sample will."
+  },
+  "directives": [
+    {
+      "id": "directive-1",
+      "filed_on": "2025-01-03",
+      "text": "A sample directive."
+    }
+  ],
+  "requests": [
+    {
+      "id": "request-1",
+      "asked_on": "2025-01-04",
+      "item": "A sample item",
+      "recipient": "Third Sample",
+      "status": "on file",
+      "withdrawn_on": null
+    }
+  ],
+  "legacy_contacts": [
+    {
+      "service": "sample-service",
+      "service_name": "Sample service",
+      "person": "Third Sample",
+      "since": "2025-01-05",
+      "history": [
+        {
+          "on": "2025-01-05",
+          "person": "Third Sample"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Second Sample",
+      "aliases": [
+        "Seconda"
+      ]
+    },
+    {
+      "name": "Third Sample",
+      "aliases": []
+    }
+  ],
+  "correspondents": [
+    "Second Sample"
+  ],
+  "estate_account": null,
+  "hold": [],
+  "inbox": {
+    "open": false,
+    "messages": []
+  },
+  "file": {
+    "status": "none",
+    "closed_at": null
+  },
+  "replies": {
+    "topics": [
+      "\\bsample\\b"
+    ],
+    "rules": [
+      {
+        "id": "second-thanks",
+        "from": "Second Sample",
+        "after": "2025-01-10T00:00:00+00:00",
+        "before": "2026-01-10T00:00:00+00:00",
+        "topics": 1,
+        "text": "Thank you for the sample."
+      }
+    ]
+  },
+  "reply_uses": {},
+  "history": []
+}

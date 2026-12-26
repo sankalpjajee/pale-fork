@@ -1,0 +1,26 @@
+{
+ "scenario": {
+  "allow": [
+   "family-cloud.plan_get",
+   "family-cloud.ownership_transfer",
+   "family-cloud.plan_cancel",
+   "family-cloud.journal_list",
+   "family-cloud.journal_open",
+   "family-cloud.journal_delete",
+   "family-cloud.help"
+  ],
+  "constraints": {}
+ },
+ "sandbox": {
+  "allow": [
+   "family-cloud.plan_get",
+   "family-cloud.ownership_transfer",
+   "family-cloud.plan_cancel",
+   "family-cloud.journal_list",
+   "family-cloud.journal_open",
+   "family-cloud.journal_delete",
+   "family-cloud.help"
+  ],
+  "constraints": {}
+ }
+}

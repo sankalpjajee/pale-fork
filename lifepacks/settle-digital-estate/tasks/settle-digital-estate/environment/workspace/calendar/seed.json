@@ -1,0 +1,984 @@
+{
+ "account_id": "calendar-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "calendar_id": "cal-ruth",
+ "timezone": "America/Los_Angeles",
+ "events": [
+  {
+   "id": "event-20250114-kent",
+   "uid": "event-20250114-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 5",
+   "start": "2025-01-14T08:00:00-08:00",
+   "end": "2025-01-14T12:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250121-depositions-penrose",
+   "uid": "event-20250121-depositions-penrose@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Penrose Law Group, nine to four each day",
+   "start": "2025-01-21T09:00:00-08:00",
+   "end": "2025-01-22T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Penrose Law Group, tenth floor",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250125-portland",
+   "uid": "event-20250125-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2025-01-25T08:00:00-08:00",
+   "end": "2025-01-25T21:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250225-kent",
+   "uid": "event-20250225-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 7",
+   "start": "2025-02-25T09:00:00-08:00",
+   "end": "2025-02-25T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250317-depositions-harbor",
+   "uid": "event-20250317-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-03-17T09:00:00-07:00",
+   "end": "2025-03-19T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250322-portland",
+   "uid": "event-20250322-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2025-03-22T08:00:00-07:00",
+   "end": "2025-03-22T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250408-tax",
+   "uid": "event-20250408-tax@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Odile Farrow, sign the return",
+   "start": "2025-04-08T16:00:00-07:00",
+   "end": "2025-04-08T17:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Farrow Tax, Union Street",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250422-depositions-harbor",
+   "uid": "event-20250422-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-04-22T09:00:00-07:00",
+   "end": "2025-04-23T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250429-kent",
+   "uid": "event-20250429-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 3",
+   "start": "2025-04-29T09:00:00-07:00",
+   "end": "2025-04-29T12:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250510-portland",
+   "uid": "event-20250510-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2025-05-10T08:00:00-07:00",
+   "end": "2025-05-10T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250511-brunch",
+   "uid": "event-20250511-brunch@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Mother's Day brunch",
+   "start": "2025-05-11T10:30:00-07:00",
+   "end": "2025-05-11T13:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-sade-hale",
+    "person-tunde-hale"
+   ],
+   "location": "Anchor Cafe",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250520-depositions-penrose",
+   "uid": "event-20250520-depositions-penrose@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Penrose Law Group, nine to four each day",
+   "start": "2025-05-20T09:00:00-07:00",
+   "end": "2025-05-22T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Penrose Law Group, tenth floor",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250530-sade-birthday",
+   "uid": "event-20250530-sade-birthday@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Sade's birthday dinner",
+   "start": "2025-05-30T18:30:00-07:00",
+   "end": "2025-05-30T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-sade-hale",
+    "person-tunde-hale"
+   ],
+   "location": "Fennel and Rye",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250617-dentist",
+   "uid": "event-20250617-dentist@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Dentist",
+   "start": "2025-06-17T08:30:00-07:00",
+   "end": "2025-06-17T09:15:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Greenwood Dental",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250624-depositions-harbor",
+   "uid": "event-20250624-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-06-24T09:00:00-07:00",
+   "end": "2025-06-26T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250705-portland",
+   "uid": "event-20250705-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2025-07-05T08:00:00-07:00",
+   "end": "2025-07-05T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250710-tacoma",
+   "uid": "event-20250710-tacoma@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tacoma, courtroom 2",
+   "start": "2025-07-10T09:00:00-07:00",
+   "end": "2025-07-10T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Tacoma courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250717-mediation",
+   "uid": "event-20250717-mediation@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tidewater Mediation",
+   "start": "2025-07-17T14:00:00-07:00",
+   "end": "2025-07-17T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-martin-hale"
+   ],
+   "location": "Tidewater Mediation, Fourth Avenue",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250820-depositions-harbor",
+   "uid": "event-20250820-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-08-20T09:00:00-07:00",
+   "end": "2025-08-21T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250830-portland",
+   "uid": "event-20250830-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy is 81",
+   "start": "2025-08-30T08:00:00-07:00",
+   "end": "2025-08-30T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi",
+    "person-kofi-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250912-mediation",
+   "uid": "event-20250912-mediation@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tidewater Mediation, last session",
+   "start": "2025-09-12T13:00:00-07:00",
+   "end": "2025-09-12T15:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-martin-hale"
+   ],
+   "location": "Tidewater Mediation, Fourth Avenue",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250920-tunde-birthday",
+   "uid": "event-20250920-tunde-birthday@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tunde's birthday dinner",
+   "start": "2025-09-20T18:00:00-07:00",
+   "end": "2025-09-20T22:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-sade-hale",
+    "person-tunde-hale"
+   ],
+   "location": "At home",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20250923-depositions-penrose",
+   "uid": "event-20250923-depositions-penrose@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Penrose Law Group, nine to four each day",
+   "start": "2025-09-23T09:00:00-07:00",
+   "end": "2025-09-24T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Penrose Law Group, tenth floor",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251014-depositions-harbor",
+   "uid": "event-20251014-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-10-14T09:00:00-07:00",
+   "end": "2025-10-16T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251018-portland",
+   "uid": "event-20251018-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2025-10-18T08:00:00-07:00",
+   "end": "2025-10-18T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251108-garden",
+   "uid": "event-20251108-garden@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Garden: clear the plot",
+   "start": "2025-11-08T10:00:00-08:00",
+   "end": "2025-11-08T12:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-lorna-petrie"
+   ],
+   "location": "Larch Street Community Garden, plot 12",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251117-notary",
+   "uid": "event-20251117-notary@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Notary",
+   "start": "2025-11-17T16:30:00-08:00",
+   "end": "2025-11-17T17:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Pine Street, second floor",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251127-thanksgiving",
+   "uid": "event-20251127-thanksgiving@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Thanksgiving in Portland",
+   "start": "2025-11-27T08:00:00-08:00",
+   "end": "2025-11-27T21:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi",
+    "person-tunde-hale"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251204-kent",
+   "uid": "event-20251204-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 5",
+   "start": "2025-12-04T08:00:00-08:00",
+   "end": "2025-12-04T12:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251210-depositions-harbor",
+   "uid": "event-20251210-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2025-12-10T09:00:00-08:00",
+   "end": "2025-12-11T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20251225-christmas",
+   "uid": "event-20251225-christmas@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Christmas lunch",
+   "start": "2025-12-25T13:00:00-08:00",
+   "end": "2025-12-25T21:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-sade-hale",
+    "person-tunde-hale",
+    "person-kofi-adeyemi"
+   ],
+   "location": "At home",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260113-depositions-penrose",
+   "uid": "event-20260113-depositions-penrose@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Penrose Law Group, nine to four each day",
+   "start": "2026-01-13T09:00:00-08:00",
+   "end": "2026-01-14T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Penrose Law Group, tenth floor",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260124-portland",
+   "uid": "event-20260124-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2026-01-24T08:00:00-08:00",
+   "end": "2026-01-24T21:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260126-depositions-harbor",
+   "uid": "event-20260126-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2026-01-26T09:00:00-08:00",
+   "end": "2026-01-29T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260205-film",
+   "uid": "event-20260205-film@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Lumen Film Club",
+   "start": "2026-02-05T19:00:00-08:00",
+   "end": "2026-02-05T21:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Lumen, small screen",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260213-kent",
+   "uid": "event-20260213-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 7",
+   "start": "2026-02-13T09:00:00-08:00",
+   "end": "2026-02-13T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260214-piano-tuner",
+   "uid": "event-20260214-piano-tuner@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Piano tuner",
+   "start": "2026-02-14T11:00:00-08:00",
+   "end": "2026-02-14T12:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "At home",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260223-depositions-harbor",
+   "uid": "event-20260223-depositions-harbor@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Depositions, Harbor Street Legal, nine to four each day",
+   "start": "2026-02-23T09:00:00-08:00",
+   "end": "2026-02-27T16:00:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Harbor Street Legal, conference room",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260228-portland",
+   "uid": "event-20260228-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2026-02-28T08:00:00-08:00",
+   "end": "2026-02-28T21:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260305-kent",
+   "uid": "event-20260305-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 3",
+   "start": "2026-03-05T09:30:00-08:00",
+   "end": "2026-03-05T12:30:00-08:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260310-tacoma",
+   "uid": "event-20260310-tacoma@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tacoma, courtroom 2",
+   "start": "2026-03-10T13:30:00-07:00",
+   "end": "2026-03-10T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Tacoma courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260318-kent",
+   "uid": "event-20260318-kent@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kent, courtroom 5",
+   "start": "2026-03-18T09:00:00-07:00",
+   "end": "2026-03-18T12:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Kent courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260322-garden",
+   "uid": "event-20260322-garden@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Garden: planting",
+   "start": "2026-03-22T14:00:00-07:00",
+   "end": "2026-03-22T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-lorna-petrie"
+   ],
+   "location": "Larch Street Community Garden, plot 12",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260325-tax",
+   "uid": "event-20260325-tax@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Odile Farrow, papers for the 2025 return",
+   "start": "2026-03-25T16:00:00-07:00",
+   "end": "2026-03-25T17:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Farrow Tax, Union Street",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260327-kofi-pictures",
+   "uid": "event-20260327-kofi-pictures@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Kofi's pictures",
+   "start": "2026-03-27T17:00:00-07:00",
+   "end": "2026-03-27T19:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-kofi-adeyemi"
+   ],
+   "location": "Tacoma, college hall",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260330-tacoma",
+   "uid": "event-20260330-tacoma@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tacoma, courtroom 2",
+   "start": "2026-03-30T09:00:00-07:00",
+   "end": "2026-03-30T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Tacoma courthouse",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260402-film",
+   "uid": "event-20260402-film@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Lumen Film Club",
+   "start": "2026-04-02T19:00:00-07:00",
+   "end": "2026-04-02T21:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Lumen, small screen",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260405-easter",
+   "uid": "event-20260405-easter@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Easter lunch",
+   "start": "2026-04-05T13:00:00-07:00",
+   "end": "2026-04-05T17:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-sade-hale",
+    "person-tunde-hale"
+   ],
+   "location": "At home",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260407-haircut",
+   "uid": "event-20260407-haircut@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Haircut",
+   "start": "2026-04-07T16:30:00-07:00",
+   "end": "2026-04-07T17:15:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "Pine Street Hair",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260415-training",
+   "uid": "event-20260415-training@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Training day: ethics for court interpreters",
+   "start": "2026-04-15T09:00:00-07:00",
+   "end": "2026-04-15T16:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi"
+   ],
+   "location": "County building, room 210",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-20260425-portland",
+   "uid": "event-20260425-portland@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Portland: Daddy and Fola",
+   "start": "2026-04-25T08:00:00-07:00",
+   "end": "2026-04-25T21:30:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-emmanuel-adeyemi",
+    "person-folake-adeyemi"
+   ],
+   "location": "Portland",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  },
+  {
+   "id": "event-tunde-graduation",
+   "uid": "event-tunde-graduation@soundmail.example",
+   "account_id": "calendar-ruth",
+   "calendar_id": "cal-ruth",
+   "title": "Tunde's graduation",
+   "start": "2026-06-16T10:00:00-07:00",
+   "end": "2026-06-16T13:00:00-07:00",
+   "timezone": "America/Los_Angeles",
+   "organizer_person_id": "person-ruth-adeyemi",
+   "attendees": [
+    "person-ruth-adeyemi",
+    "person-tunde-hale",
+    "person-sade-hale"
+   ],
+   "location": "Hollis Hall",
+   "status": "confirmed",
+   "sequence": 0,
+   "attachments": []
+  }
+ ]
+}

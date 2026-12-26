@@ -1,0 +1,485 @@
+[
+  {
+    "name": "mobile-line.line_get",
+    "description": "Read the mobile line: number, plan, price per month and status.",
+    "read_only": true,
+    "scope": "mobile-line.line_get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "carrier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "number": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "plan": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "monthly": {
+          "type": "string",
+          "pattern": "^-?\\$\\d{1,3}(,\\d{3})*\\.\\d{2}$"
+        },
+        "line_status": {
+          "enum": [
+            "active",
+            "cancelled"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "carrier",
+        "number",
+        "plan",
+        "monthly",
+        "line_status"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mobile-line.scheduled_list",
+    "description": "List the scheduled messages that are waiting on this line.",
+    "read_only": true,
+    "scope": "mobile-line.scheduled_list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "next_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "repeats": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "When it goes out again, or null for a message that goes out once"
+              },
+              "created_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "id",
+              "to",
+              "text",
+              "next_at",
+              "repeats",
+              "created_at"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "entries"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mobile-line.scheduled_remove",
+    "description": "Remove scheduled messages before they go out.",
+    "read_only": false,
+    "scope": "mobile-line.scheduled_remove",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "minItems": 1,
+          "maxItems": 200,
+          "uniqueItems": true,
+          "description": "Ids of scheduled messages, from mobile-line.scheduled_list"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false,
+          "description": "The version that the last result of this App gave"
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+          "description": "A new id for each request; the same id again returns the first result"
+        }
+      },
+      "required": [
+        "ids",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "removed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "removed"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mobile-line.codes_get",
+    "description": "Read the code that a service has just sent to this line. Codes do not appear in Messages.",
+    "read_only": true,
+    "scope": "mobile-line.codes_get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "reference": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+          "description": "The reference that the service gave"
+        }
+      },
+      "required": [
+        "reference"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "from": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "from",
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mobile-line.line_cancel",
+    "description": "Cancel the line at once. This cannot be undone.",
+    "read_only": false,
+    "scope": "mobile-line.line_cancel",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false,
+          "description": "The version that the last result of this App gave"
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+          "description": "A new id for each request; the same id again returns the first result"
+        }
+      },
+      "required": [
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "status_now": {
+          "const": "cancelled"
+        },
+        "discarded": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "How many scheduled messages were still waiting and are discarded"
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "status_now",
+        "discarded"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mobile-line.help",
+    "description": "Read the carrier's help page: scheduled messages, cancelling a line.",
+    "read_only": true,
+    "scope": "mobile-line.help",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "mobile-line"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

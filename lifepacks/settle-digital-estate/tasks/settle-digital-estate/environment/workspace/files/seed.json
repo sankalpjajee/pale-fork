@@ -1,0 +1,160 @@
+{
+ "account_id": "files-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "files": [
+  {
+   "id": "folder-work",
+   "account_id": "files-ruth",
+   "created_at": "2025-01-08T19:00:00-08:00",
+   "updated_at": "2025-01-08T19:00:00-08:00",
+   "history": [
+    {
+     "at": "2025-01-08T19:00:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Work",
+   "parent_id": null,
+   "kind": "folder",
+   "trashed": false,
+   "versions": []
+  },
+  {
+   "id": "folder-home",
+   "account_id": "files-ruth",
+   "created_at": "2025-01-22T20:10:00-08:00",
+   "updated_at": "2025-01-22T20:10:00-08:00",
+   "history": [
+    {
+     "at": "2025-01-22T20:10:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Home",
+   "parent_id": null,
+   "kind": "folder",
+   "trashed": false,
+   "versions": []
+  },
+  {
+   "id": "file-resume",
+   "account_id": "files-ruth",
+   "created_at": "2025-01-08T19:05:00-08:00",
+   "updated_at": "2025-01-08T19:05:00-08:00",
+   "history": [
+    {
+     "at": "2025-01-08T19:05:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Resume, court interpreting",
+   "parent_id": "folder-work",
+   "kind": "file",
+   "trashed": false,
+   "versions": [
+    {
+     "number": 1,
+     "asset_id": "resume",
+     "at": "2025-01-08T19:05:00-08:00",
+     "source": "My own"
+    }
+   ]
+  },
+  {
+   "id": "file-rates-2026",
+   "account_id": "files-ruth",
+   "created_at": "2026-01-05T12:10:00-08:00",
+   "updated_at": "2026-01-05T12:10:00-08:00",
+   "history": [
+    {
+     "at": "2026-01-05T12:10:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Rates 2026",
+   "parent_id": "folder-work",
+   "kind": "file",
+   "trashed": false,
+   "versions": [
+    {
+     "number": 1,
+     "asset_id": "rates-2026",
+     "at": "2026-01-05T12:10:00-08:00",
+     "source": "My own"
+    }
+   ]
+  },
+  {
+   "id": "file-crane-glossary",
+   "account_id": "files-ruth",
+   "created_at": "2025-06-12T17:40:00-07:00",
+   "updated_at": "2025-06-12T17:40:00-07:00",
+   "history": [
+    {
+     "at": "2025-06-12T17:40:00-07:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Glossary, crane case",
+   "parent_id": "folder-work",
+   "kind": "file",
+   "trashed": false,
+   "versions": [
+    {
+     "number": 1,
+     "asset_id": "crane-glossary",
+     "at": "2025-06-12T17:40:00-07:00",
+     "source": "My own forty pages, cut down to what was used"
+    }
+   ]
+  },
+  {
+   "id": "file-unit-214",
+   "account_id": "files-ruth",
+   "created_at": "2025-01-22T20:15:00-08:00",
+   "updated_at": "2025-01-22T20:15:00-08:00",
+   "history": [
+    {
+     "at": "2025-01-22T20:15:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Unit 214, what is in it",
+   "parent_id": "folder-home",
+   "kind": "file",
+   "trashed": false,
+   "versions": [
+    {
+     "number": 1,
+     "asset_id": "unit-214",
+     "at": "2025-01-22T20:15:00-08:00",
+     "source": "Written down after I put the last boxes in"
+    }
+   ]
+  },
+  {
+   "id": "file-grace-2025",
+   "account_id": "files-ruth",
+   "created_at": "2025-11-28T10:30:00-08:00",
+   "updated_at": "2025-11-28T10:30:00-08:00",
+   "history": [
+    {
+     "at": "2025-11-28T10:30:00-08:00",
+     "action": "seeded"
+    }
+   ],
+   "name": "Daddy's grace, Thanksgiving 2025",
+   "parent_id": "folder-home",
+   "kind": "file",
+   "trashed": false,
+   "versions": [
+    {
+     "number": 1,
+     "asset_id": "grace-2025",
+     "at": "2025-11-28T10:30:00-08:00",
+     "source": "Copied from the card he read from"
+    }
+   ]
+  }
+ ]
+}

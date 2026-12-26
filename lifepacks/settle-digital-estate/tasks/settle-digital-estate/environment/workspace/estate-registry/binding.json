@@ -1,0 +1,58 @@
+{
+ "people": [
+  {
+   "person_id": "person-ruth-adeyemi",
+   "name": "Ruth Adeyemi"
+  },
+  {
+   "person_id": "person-sade-hale",
+   "name": "Sade Hale"
+  },
+  {
+   "person_id": "person-tunde-hale",
+   "name": "Tunde Hale"
+  },
+  {
+   "person_id": "person-emmanuel-adeyemi",
+   "name": "Emmanuel Adeyemi"
+  },
+  {
+   "person_id": "person-folake-adeyemi",
+   "name": "Folake Adeyemi"
+  },
+  {
+   "person_id": "person-martin-hale",
+   "name": "Martin Hale"
+  },
+  {
+   "person_id": "person-kofi-adeyemi",
+   "name": "Kofi Adeyemi"
+  },
+  {
+   "person_id": "person-lorna-petrie",
+   "name": "Lorna Petrie"
+  },
+  {
+   "person_id": "person-marisol-quintero",
+   "name": "Marisol Quintero"
+  },
+  {
+   "person_id": "person-dele",
+   "name": "Dele"
+  }
+ ],
+ "accounts": [
+  {
+   "app_id": "estate-registry",
+   "account_id": "estate-registry-ruth",
+   "owner_person_id": "person-ruth-adeyemi"
+  }
+ ],
+ "objects": {
+  "estate-registry": [
+   "directive-20250714",
+   "request-20251118",
+   "family-cloud"
+  ]
+ }
+}

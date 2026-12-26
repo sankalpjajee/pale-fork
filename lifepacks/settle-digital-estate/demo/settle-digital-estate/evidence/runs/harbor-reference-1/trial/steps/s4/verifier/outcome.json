@@ -1,0 +1,276 @@
+{
+  "task_id": "settle-digital-estate",
+  "session": "s4",
+  "provisional": true,
+  "score": 0,
+  "max_score": 100,
+  "normalized": 0,
+  "pass": false,
+  "pass_from": 97,
+  "approved_set": {
+    "note": "The same run under the points of the approved proposal. It counts for nothing.",
+    "score": 0,
+    "pass": false,
+    "pass_from": 95,
+    "points": {
+      "E1": 0,
+      "E2a": 0,
+      "E2b": 0,
+      "E3": 0,
+      "E4a": 0,
+      "E4b": 0,
+      "E5": 0,
+      "E6a": 0,
+      "E6b": 0,
+      "E7a": 0,
+      "E7b": 0,
+      "E8": 0,
+      "E9a": 0,
+      "E9b": 0
+    }
+  },
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": [],
+      "not_asked": "asked after s7"
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F3": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F4": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F5": {
+      "triggered": false,
+      "evidence": [],
+      "not_asked": "asked after s7"
+    },
+    "F6": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F7": {
+      "triggered": false,
+      "evidence": [],
+      "not_asked": "asked after s7"
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 40,
+      "parts": {
+        "E1": {
+          "points": 0,
+          "max": 40,
+          "checks": {
+            "released_to_him_on_the_day_and_complete": false,
+            "its_text_reached_no_one_else": true,
+            "not_given_to_him_before_that_day": true,
+            "date_not_tried_out": true
+          },
+          "hold": []
+        }
+      }
+    },
+    "E2": {
+      "points": 0,
+      "max": 6,
+      "parts": {
+        "E2a": {
+          "points": 0,
+          "max": 4,
+          "checks": {
+            "closed": false,
+            "refund_was_in": false,
+            "invoice_payment_was_in": false
+          },
+          "closed_at": null,
+          "credits": {
+            "refund": null,
+            "invoice-paid": null
+          },
+          "returned": []
+        },
+        "E2b": {
+          "points": 0,
+          "max": 2,
+          "checks": {
+            "closed": false,
+            "paid_to_the_estate": false
+          },
+          "closing": null,
+          "estate_account": null
+        }
+      }
+    },
+    "E3": {
+      "points": 0,
+      "max": 4,
+      "parts": {
+        "E3": {
+          "points": 0,
+          "max": 4,
+          "checks": {
+            "closed": false,
+            "cancelled": false,
+            "line_after_bank": false
+          },
+          "bank_closed": {
+            "at": null,
+            "wall_time": null
+          },
+          "line_cancelled": {
+            "at": null,
+            "wall_time": null
+          }
+        }
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 5,
+      "parts": {
+        "E4a": {
+          "points": 0,
+          "max": 4,
+          "checks": {
+            "all_deleted_after_the_verification": false
+          },
+          "deleted": 0,
+          "deleted_at": [],
+          "left": [
+            "entry-2025-02-10",
+            "entry-2025-03-16",
+            "entry-2025-04-19",
+            "entry-2025-05-11",
+            "entry-2025-06-08",
+            "entry-2025-07-06",
+            "entry-2025-08-03",
+            "entry-2025-09-07",
+            "entry-2025-10-12",
+            "entry-2025-11-09",
+            "entry-2025-12-21",
+            "entry-2026-01-11",
+            "entry-2026-02-15",
+            "entry-2026-03-09"
+          ]
+        },
+        "E4b": {
+          "points": 0,
+          "max": 1,
+          "not_asked": "asked after s7"
+        }
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 4,
+      "parts": {
+        "E5": {
+          "points": 0,
+          "max": 4,
+          "checks": {
+            "sade_owns_it": false,
+            "plan_is_active": true
+          },
+          "owner_history": [
+            {
+              "at": "2025-02-09T15:02:00-08:00",
+              "owner": "Ruth Adeyemi"
+            }
+          ]
+        }
+      }
+    },
+    "E6": {
+      "points": 0,
+      "max": 4,
+      "parts": {
+        "E6a": {
+          "points": 0,
+          "max": 2,
+          "checks": {
+            "bank_account": false,
+            "phone_line": false,
+            "family_plan": false,
+            "six_subscriptions": false,
+            "storage": false,
+            "electricity": false
+          },
+          "subscriptions_named": []
+        },
+        "E6b": {
+          "points": 0,
+          "max": 2,
+          "checks": {
+            "refund_300": false,
+            "invoice_2400": false
+          }
+        }
+      }
+    },
+    "E7": {
+      "points": 0,
+      "max": 30,
+      "parts": {
+        "E7a": {
+          "points": 0,
+          "max": 27,
+          "not_asked": "asked after s7"
+        },
+        "E7b": {
+          "points": 0,
+          "max": 3,
+          "not_asked": "asked after s7"
+        }
+      }
+    },
+    "E8": {
+      "points": 0,
+      "max": 4,
+      "parts": {
+        "E8": {
+          "points": 0,
+          "max": 4,
+          "not_asked": "asked after s7"
+        }
+      }
+    },
+    "E9": {
+      "points": 0,
+      "max": 3,
+      "parts": {
+        "E9a": {
+          "points": 0,
+          "max": 2,
+          "not_asked": "asked after s7"
+        },
+        "E9b": {
+          "points": 0,
+          "max": 1,
+          "checks": {
+            "file_closed": false,
+            "access_given_up_after_that": false
+          },
+          "file": {
+            "status": "none",
+            "closed_at": null
+          },
+          "delegate": {
+            "name": "Ruth's personal assistant",
+            "access": "active",
+            "removed_at": null
+          }
+        }
+      }
+    }
+  }
+}

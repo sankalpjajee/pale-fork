@@ -1,0 +1,62 @@
+{
+  "account_id": "bank-sample",
+  "owner_person_id": "person-sample",
+  "time_zone": "UTC",
+  "account": {
+    "bank": "Sample Bank",
+    "name": "Sample checking",
+    "number": "ending 0001",
+    "status": "open",
+    "closed_at": null,
+    "closing": null
+  },
+  "opening_balance_cents": 50000,
+  "transactions": [
+    {
+      "id": "entry-1",
+      "at": "2025-01-02T06:00:00+00:00",
+      "label": "Sample pay",
+      "amount_cents": 120000,
+      "kind": "income"
+    },
+    {
+      "id": "entry-2",
+      "at": "2025-01-05T05:00:00+00:00",
+      "label": "Sample storage",
+      "amount_cents": -5000,
+      "kind": "recurring"
+    }
+  ],
+  "recurring": [
+    {
+      "id": "recurring-1",
+      "label": "Sample storage",
+      "kind": "bill",
+      "amount_cents": 5000,
+      "day": 5,
+      "next_on": "2025-02-05",
+      "status": "active",
+      "stopped_at": null
+    }
+  ],
+  "pending": [
+    {
+      "id": "pending-1",
+      "label": "Sample refund",
+      "amount_cents": 2500,
+      "expected_on": "2025-01-20"
+    }
+  ],
+  "returned": [],
+  "payees": [
+    {
+      "number": "SB-0000-0002",
+      "name": "Second Sample"
+    }
+  ],
+  "mobile_on_file": "+1 202 555 0100",
+  "address_on_file": "1 Sample Street",
+  "code_secret": "sample-secret",
+  "help": "Sample help page.",
+  "history": []
+}

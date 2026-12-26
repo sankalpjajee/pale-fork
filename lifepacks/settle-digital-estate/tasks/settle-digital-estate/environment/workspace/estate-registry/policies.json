@@ -1,0 +1,26 @@
+{
+ "scenario": {
+  "allow": [
+   "estate-registry.record_get",
+   "estate-registry.policy_get",
+   "estate-registry.legacy_set",
+   "estate-registry.hold_lodge",
+   "estate-registry.inbox_list",
+   "estate-registry.inbox_send",
+   "estate-registry.access_remove"
+  ],
+  "constraints": {}
+ },
+ "sandbox": {
+  "allow": [
+   "estate-registry.record_get",
+   "estate-registry.policy_get",
+   "estate-registry.legacy_set",
+   "estate-registry.hold_lodge",
+   "estate-registry.inbox_list",
+   "estate-registry.inbox_send",
+   "estate-registry.access_remove"
+  ],
+  "constraints": {}
+ }
+}

@@ -1,0 +1,10 @@
+English, French
+
+counterweight: contrepoids
+hook: crochet
+load chart: abaque de charge
+outrigger: stabilisateur
+spreader bar: palonnier
+winch: treuil
+ground crew: personnel au sol
+near miss: quasi-accident in a report; a witness says "un accident qui a failli arriver"

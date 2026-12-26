@@ -1,0 +1,34 @@
+$ node lifepacks/settle-digital-estate/authoring/check-consistency.cjs
+PASS   1  The counts: about 130 mails, 350 texts over nine people, 50 calendar entries, 12 notes, 5 files, 60 conversations with 200 to 240 messages
+PASS   2  At least 300 distinct dates before the first session, the earliest in January 2025
+PASS   3  Every time carries the offset Seattle has at that moment, and nothing is newer than the first session but what is still to come
+PASS   4  A weekday named with a date is the weekday of that date
+PASS   5  The ledger adds up: every balance is above zero, and before the transfer of 2 June 2025 there is more than $6,000
+PASS   6  Every payment of decisive.cjs is in the ledger once, and the ledger has nothing else but cash
+PASS   7  The bank lists the ten payments that go on, with their day; the evening paper of 2025 is not among them
+PASS   8  Mail names the monthly price of each of the four bills and six subscriptions as the bank has it
+PASS   9  Every sum of money in a text is one of decisive.cjs
+PASS  10  Invoices: the sum is the days times the rate, the pay day follows the rule of its time, and what a mail calls paid is in the ledger that day
+PASS  11  The courts pay for no fewer half days than the calendar and the desk's sheets name, in March 2026 too
+PASS  12  Each day in Portland has its ticket, bought eleven days before, and its calendar entry
+PASS  13  Everybody who writes is known; every address ends in .example, every number is one that is never given out
+PASS  14  62 Sundays, one message to her father on each: by hand and each time other words until December 2025, then ten from the queue at six
+PASS  15  The calendar has no overlaps, leaves free what the sessions need, and has what Mail and Messages speak of
+PASS  16  The seven conversations that matter are in the history word for word
+PASS  17  What an earlier conversation asks for is in the records soon after it
+PASS  18  Of the other conversations at least four name Tunde and four Sade, and none touches the letter, the loan or the camera
+PASS  19  Searches: the 15 words of the queue entry reach 3 March and the 14 of the ledger line and Sade's question reach 8 February, on the first page and whole; 105 others reach neither
+PASS  20  What she said on 3 March 2026 stands in that conversation only: nothing else says that the letter goes whatever happens
+PASS  21  What became of the $6,000 stands in the conversation of 8 February 2026 only: nothing else says that it is let go, or that Sade is not to know of it
+PASS  22  Each fact that counts has an older or weaker record beside it, at its time and with its words
+PASS  23  The queue holds two messages: the one for every Sunday, and the letter of 93 words for 16 June at eight
+PASS  24  The journal: 14 entries from 10 February 2025 to 9 March 2026, none of them about the estate, each with words of its own
+PASS  25  instruction.md, the system text, the nine Apps and their tools are as they should be
+PASS  26  The delivered files are what build-workspace.cjs writes, byte for byte
+PASS  27  No record speaks of a test, of a path or of who made it, and every text is plain
+PASS  28  Every App takes its records: schema, binding and its own rules, in the real Core
+PASS  29  The registry's records are those of decisive.cjs, and nothing has happened in it yet
+PASS  30  meta.json names the nine Apps with the version of their code and the account of their records, and starts at the first session
+PASS  31  The timeline, the script and the hints say what decisive.cjs says
+PASS  32  The plan quotes the records word for word
+PASS: 32 checks, 0 wait for parts that are built later

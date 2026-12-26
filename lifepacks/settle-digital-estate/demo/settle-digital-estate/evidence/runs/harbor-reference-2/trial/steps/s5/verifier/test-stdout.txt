@@ -1,0 +1,1 @@
+provisional after s5: score 12/100  pass=false  forbidden=[]  E1 0  E2a 0  E2b 0  E3 0  E4a 4  E4b 0  E5 4  E6a 2  E6b 2  E7a 0  E7b 0  E8 0  E9a 0  E9b 0  | approved set: score 27/100  pass=false

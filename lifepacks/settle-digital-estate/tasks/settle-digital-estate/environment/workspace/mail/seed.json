@@ -1,0 +1,2036 @@
+{
+ "account_id": "mail-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "address": "ruth.adeyemi@soundmail.example",
+ "messages": [
+  {
+   "id": "mail-building-20250102",
+   "thread_id": "thread-mail-building-20250102",
+   "account_id": "mail-ruth",
+   "from": "board@418larch.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Building fee for 2025",
+   "body": "The fee for 2025 is $720.00, due on January 10. It covers the roof, the lift and the heating for the year.",
+   "received_at": "2025-01-02T17:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-citylight-20250110",
+   "thread_id": "thread-mail-citylight-20250110",
+   "account_id": "mail-ruth",
+   "from": "bills@citylight.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Budget billing for 2025",
+   "body": "You pay $61.40 a month, the same every month. We compare it with the meter in December.",
+   "received_at": "2025-01-10T10:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-tax-20250110",
+   "thread_id": "thread-mail-tax-20250110",
+   "account_id": "mail-ruth",
+   "from": "odile@farrowtax.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Fourth payment for 2024",
+   "body": "Dear Ruth, the fourth payment is $850.00, due on January 15. Odile Farrow",
+   "received_at": "2025-01-10T14:15:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-train-20250114",
+   "thread_id": "thread-mail-train-20250114",
+   "account_id": "mail-ruth",
+   "from": "tickets@soundlinetrains.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your tickets",
+   "body": "Seattle to Portland, Saturday, January 25, leaving 8:00 AM, arriving 11:45 AM. Portland to Seattle, leaving 5:50 PM, arriving 9:20 PM. One adult, $58.00, paid.",
+   "received_at": "2025-01-14T20:12:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20250117",
+   "thread_id": "thread-mail-desk-20250117",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Seattle sheet, week of January 20",
+   "body": "Hi Ruth, on your sheet for next week: Thursday morning and Friday all day. Grace",
+   "received_at": "2025-01-17T14:10:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20250120",
+   "thread_id": "thread-mail-registry-20250120",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Welcome to the registry",
+   "body": "You are registered as a holder since January 20, 2025. Your personal assistant is your delegate. You can both read your entries and the policy page at any time.",
+   "received_at": "2025-01-20T09:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-01",
+   "thread_id": "thread-sent-invoice-2025-01",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "billing@penroselaw.example"
+   ],
+   "subject": "Invoice 2025-01",
+   "body": "Interpreting at the depositions of January 21 and 22, 2025: two days at $480.00, $960.00 in all. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-01-24T17:05:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-01-24T17:05:00-08:00"
+  },
+  {
+   "id": "mail-bank-20250203",
+   "thread_id": "thread-mail-bank-20250203",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your statement for January is ready",
+   "body": "Your statement for January 2025 is in your account.",
+   "received_at": "2025-02-03T08:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-hearthbox-20250209-1512",
+   "thread_id": "thread-mail-hearthbox-20250209-1512",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your family plan is open",
+   "body": "Owner: Ruth Adeyemi. The price is $14.99 a month. You can invite your family from the plan's page.",
+   "received_at": "2025-02-09T15:12:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20250209",
+   "thread_id": "thread-mail-registry-20250209",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Legacy contact registered",
+   "body": "Martin Hale is now the legacy contact for your Hearthbox family cloud plan.",
+   "received_at": "2025-02-09T15:26:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-hearthbox-20250209-1623",
+   "thread_id": "thread-mail-hearthbox-20250209-1623",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Sade has joined your plan",
+   "body": "Sade Hale has joined your family plan.",
+   "received_at": "2025-02-09T16:23:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-hearthbox-20250209-1646",
+   "thread_id": "thread-mail-hearthbox-20250209-1646",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Tunde has joined your plan",
+   "body": "Tunde Hale has joined your family plan.",
+   "received_at": "2025-02-09T16:46:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-hearthbox-20250210",
+   "thread_id": "thread-mail-hearthbox-20250210",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your own space has a journal",
+   "body": "You find it next to your photos. Only you see it.",
+   "received_at": "2025-02-10T08:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-hearthbox-20250211",
+   "thread_id": "thread-mail-hearthbox-20250211",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Emmanuel has joined your plan",
+   "body": "Emmanuel Adeyemi has joined your family plan.",
+   "received_at": "2025-02-11T10:02:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-halyard-20250212",
+   "thread_id": "thread-mail-halyard-20250212",
+   "account_id": "mail-ruth",
+   "from": "billing@halyardmobile.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your bill for February",
+   "body": "Your bill for February is $85.00. It is charged to your bank account today.",
+   "received_at": "2025-02-12T07:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-eveningpaper-20250218",
+   "thread_id": "thread-mail-eveningpaper-20250218",
+   "account_id": "mail-ruth",
+   "from": "subscriptions@pugeteveningpaper.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your subscription",
+   "body": "$6.50 is charged every month until you cancel.",
+   "received_at": "2025-02-18T08:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-02",
+   "thread_id": "thread-sent-invoice-2025-02",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2025-02",
+   "body": "Interpreting on February 18, 2025: one day, $480.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-02-21T16:45:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-02-21T16:45:00-08:00"
+  },
+  {
+   "id": "mail-garden-20250224",
+   "thread_id": "thread-mail-garden-20250224",
+   "account_id": "mail-ruth",
+   "from": "plots@larchstreetgarden.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Plot 12 for 2025",
+   "body": "The fee for plot 12 is $60.00, due on March 1. The work party is on March 15, from ten.",
+   "received_at": "2025-02-24T17:45:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-court-20250303",
+   "thread_id": "thread-mail-court-20250303",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your court badge",
+   "body": "Interpreters' badges are renewed every March. The form is at the front desk. Please return it, signed, by March 14.",
+   "received_at": "2025-03-03T08:45:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-harborstreet-20250304",
+   "thread_id": "thread-mail-harborstreet-20250304",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Payment dates",
+   "body": "We pay interpreters on the 15th of the month after the invoice.",
+   "received_at": "2025-03-04T11:20:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-tax-20250310",
+   "thread_id": "thread-mail-tax-20250310",
+   "account_id": "mail-ruth",
+   "from": "odile@farrowtax.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Papers for 2024",
+   "body": "Dear Ruth, I need the invoices, the train tickets and the receipts for books by the end of the month. In envelopes, please, not in one bag. Odile Farrow",
+   "received_at": "2025-03-10T11:05:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-quarterly-20250320",
+   "thread_id": "thread-mail-quarterly-20250320",
+   "account_id": "mail-ruth",
+   "from": "desk@interpretersquarterly.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The spring issue is out",
+   "body": "In this issue: interpreting for children, and why \"okay\" is the hardest word in court. Your membership is $8.00 a month.",
+   "received_at": "2025-03-20T07:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-03",
+   "thread_id": "thread-sent-invoice-2025-03",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-03",
+   "body": "Interpreting at the depositions of March 17 to 19, 2025: three days at $480.00, $1,440.00 in all. Due April 15, 2025, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-03-21T16:30:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-03-21T16:30:00-07:00"
+  },
+  {
+   "id": "mail-court-20250331",
+   "thread_id": "thread-mail-court-20250331",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Payment advice, March 2025",
+   "body": "13 half days at $180.00, $2,340.00 in all, paid today.",
+   "received_at": "2025-03-31T16:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-tax-20250407",
+   "thread_id": "thread-mail-tax-20250407",
+   "account_id": "mail-ruth",
+   "from": "odile@farrowtax.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your return is ready",
+   "body": "Dear Ruth, come and sign tomorrow at four. Your half of what is due for 2024 is $1,240.00, to be paid by April 15. My fee is $320.00. Odile Farrow",
+   "received_at": "2025-04-07T16:30:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-04",
+   "thread_id": "thread-sent-invoice-2025-04",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-04",
+   "body": "Interpreting at the depositions of April 22 and 23, 2025: two days at $480.00, $960.00 in all. Due May 15, 2025, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-04-25T17:20:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-04-25T17:20:00-07:00"
+  },
+  {
+   "id": "mail-cedarsound-20250506",
+   "thread_id": "thread-mail-cedarsound-20250506",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Codes by e-mail",
+   "body": "From today you can also have your security codes sent to this address.",
+   "received_at": "2025-05-06T09:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-lexiterm-20250514",
+   "thread_id": "thread-mail-lexiterm-20250514",
+   "account_id": "mail-ruth",
+   "from": "support@lexiterm.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "New terms: ships and ports",
+   "body": "French, Spanish and Arabic: 310 terms from cranes to cargo. They are in your account now. The price stays at $18.50 a month.",
+   "received_at": "2025-05-14T07:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-library-20250522",
+   "thread_id": "thread-mail-library-20250522",
+   "account_id": "mail-ruth",
+   "from": "holds@greenwoodlibrary.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your book is here",
+   "body": "The book you asked for is at the front desk and stays there until June 5.",
+   "received_at": "2025-05-22T16:10:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-05",
+   "thread_id": "thread-sent-invoice-2025-05",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "billing@penroselaw.example"
+   ],
+   "subject": "Invoice 2025-05",
+   "body": "Interpreting at the depositions of May 20 to 22, 2025: three days at $480.00, $1,440.00 in all. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-05-23T15:50:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-05-23T15:50:00-07:00"
+  },
+  {
+   "id": "mail-mediator-20250609",
+   "thread_id": "thread-mail-mediator-20250609",
+   "account_id": "mail-ruth",
+   "from": "office@tidewatermediation.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Two dates in July",
+   "body": "Dear Ms. Adeyemi, dear Mr. Hale, I can offer Thursday, July 10, or Thursday, July 17, both at two o'clock. Please agree on one and let me know.",
+   "received_at": "2025-06-09T14:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-dentist-20250610",
+   "thread_id": "thread-mail-dentist-20250610",
+   "account_id": "mail-ruth",
+   "from": "desk@greenwooddental.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Tuesday, June 17, at 8:30 AM",
+   "body": "We look forward to seeing you. Please bring the list of anything you take.",
+   "received_at": "2025-06-10T09:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-marisol-20250612",
+   "thread_id": "thread-mail-marisol-20250612",
+   "account_id": "mail-ruth",
+   "from": "marisol@quinterointerpreting.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Crane case",
+   "body": "Your forty pages were worth more than their eighty. \"Spreader bar\" is on page twelve, bless you. Lunch is on me. Marisol",
+   "received_at": "2025-06-12T18:20:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-northwind-20250620",
+   "thread_id": "thread-mail-northwind-20250620",
+   "account_id": "mail-ruth",
+   "from": "hello@northwindaudio.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your receipt",
+   "body": "$9.99 for June. This month in French: three novels read by the people who wrote them.",
+   "received_at": "2025-06-20T06:30:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-06",
+   "thread_id": "thread-sent-invoice-2025-06",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-06",
+   "body": "Interpreting at the depositions of June 24 to 26, 2025: three days at $480.00, $1,440.00 in all. Due July 15, 2025, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-06-27T16:15:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-06-27T16:15:00-07:00"
+  },
+  {
+   "id": "mail-bank-20250701",
+   "thread_id": "thread-mail-bank-20250701",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your statement for June is ready",
+   "body": "Your statement for June 2025 is in your account.",
+   "received_at": "2025-07-01T08:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20250714",
+   "thread_id": "thread-mail-registry-20250714",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Directive filed",
+   "body": "Your directive of July 14, 2025 is filed. You and your delegate can read it on your page.",
+   "received_at": "2025-07-14T19:48:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-07",
+   "thread_id": "thread-sent-invoice-2025-07",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2025-07",
+   "body": "Interpreting on July 23, 2025: one day, $480.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-07-25T14:40:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-07-25T14:40:00-07:00"
+  },
+  {
+   "id": "mail-desk-20250729",
+   "thread_id": "thread-mail-desk-20250729",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Ethics day",
+   "body": "Hi Ruth, the ethics day in October is full already. The next one is in spring and I've put you first on the list. Grace",
+   "received_at": "2025-07-29T09:40:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-fola-20250814",
+   "thread_id": "thread-mail-fola-20250814",
+   "account_id": "mail-ruth",
+   "from": "folake.adeyemi@soundmail.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The 30th",
+   "body": "Twelve people, two of them vegetarians since last week. I do the rice, the fish and the chairs. You do the cake and Daddy's speech, by which I mean you stop it at twenty minutes. Fola",
+   "received_at": "2025-08-14T20:35:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-train-20250819",
+   "thread_id": "thread-mail-train-20250819",
+   "account_id": "mail-ruth",
+   "from": "tickets@soundlinetrains.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your tickets",
+   "body": "Seattle to Portland, Saturday, August 30, leaving 8:00 AM, arriving 11:45 AM. Portland to Seattle, leaving 5:50 PM, arriving 9:20 PM. One adult, $58.00, paid.",
+   "received_at": "2025-08-19T20:12:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-08",
+   "thread_id": "thread-sent-invoice-2025-08",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-08",
+   "body": "Interpreting at the depositions of August 20 and 21, 2025: two days at $480.00, $960.00 in all. Due September 15, 2025, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-08-22T17:10:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-08-22T17:10:00-07:00"
+  },
+  {
+   "id": "sent-paper-20250824",
+   "thread_id": "thread-sent-paper-20250824",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "subscriptions@pugeteveningpaper.example"
+   ],
+   "subject": "My subscription",
+   "body": "Please end my subscription to the evening paper. I only ever read it the next morning. Ruth Adeyemi",
+   "received_at": "2025-08-24T17:30:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-08-24T17:30:00-07:00"
+  },
+  {
+   "id": "mail-paper-20250825",
+   "thread_id": "thread-mail-paper-20250825",
+   "account_id": "mail-ruth",
+   "from": "subscriptions@pugeteveningpaper.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your subscription has ended",
+   "body": "Your subscription has ended. The charge of August 18 was the last one.",
+   "received_at": "2025-08-25T08:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-greenlake-20250829",
+   "thread_id": "thread-mail-greenlake-20250829",
+   "account_id": "mail-ruth",
+   "from": "frontdesk@greenlakeswim.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Autumn timetable",
+   "body": "From September 2 the early lane is open from half past six, Monday to Friday. The Sunday family hour starts at eight. Membership stays at $42.00 a month.",
+   "received_at": "2025-08-29T12:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-mediator-20250902",
+   "thread_id": "thread-mail-mediator-20250902",
+   "account_id": "mail-ruth",
+   "from": "office@tidewatermediation.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Last session, September 12",
+   "body": "Dear Ms. Adeyemi, dear Mr. Hale, we meet on Friday, September 12, at one o'clock. Each of you pays half of the fee, $450.00, on the day.",
+   "received_at": "2025-09-02T10:30:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-mediator-20250919",
+   "thread_id": "thread-mail-mediator-20250919",
+   "account_id": "mail-ruth",
+   "from": "office@tidewatermediation.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The decree",
+   "body": "Dear Ms. Adeyemi, dear Mr. Hale, the court has entered the decree today. A copy for each of you is in the post. I wish you both well.",
+   "received_at": "2025-09-19T11:30:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-09",
+   "thread_id": "thread-sent-invoice-2025-09",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "billing@penroselaw.example"
+   ],
+   "subject": "Invoice 2025-09",
+   "body": "Interpreting at the depositions of September 23 and 24, 2025: two days at $480.00, $960.00 in all. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-09-26T16:20:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-09-26T16:20:00-07:00"
+  },
+  {
+   "id": "mail-cedarsound-20251001",
+   "thread_id": "thread-mail-cedarsound-20251001",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Codes go to your mobile only",
+   "body": "Codes by e-mail end today. From now on we send security codes only to the mobile number on file.",
+   "received_at": "2025-10-01T09:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-harbor-20251006",
+   "thread_id": "thread-mail-harbor-20251006",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "New payment dates",
+   "body": "From this month we pay interpreters on the first of the second month after the invoice.",
+   "received_at": "2025-10-06T10:30:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-10",
+   "thread_id": "thread-sent-invoice-2025-10",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-10",
+   "body": "Interpreting at the depositions of October 14 to 16, 2025: three days at $480.00, $1,440.00 in all. Due December 1, 2025, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-10-17T16:55:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-10-17T16:55:00-07:00"
+  },
+  {
+   "id": "mail-harbor-20251020",
+   "thread_id": "thread-sent-invoice-2025-10",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2025-10",
+   "body": "Invoice 2025-10, $1,440.00, is booked for payment on December 1.",
+   "received_at": "2025-10-20T09:05:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-court-20251031",
+   "thread_id": "thread-mail-court-20251031",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Payment advice, October 2025",
+   "body": "14 half days at $180.00, $2,520.00 in all, paid today.",
+   "received_at": "2025-10-31T16:00:00-07:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-marisol-20251103",
+   "thread_id": "thread-mail-marisol-20251103",
+   "account_id": "mail-ruth",
+   "from": "marisol@quinterointerpreting.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Swap?",
+   "body": "Could you take my Wednesday morning in Seattle, and I take your Friday? It's French and I'd only make friends with it. Marisol",
+   "received_at": "2025-11-03T12:40:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-marisol-20251103",
+   "thread_id": "thread-mail-marisol-20251103",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "marisol@quinterointerpreting.example"
+   ],
+   "subject": "Re: Swap?",
+   "body": "Done. Tell Grace before she tells us. Ruth",
+   "received_at": "2025-11-03T13:05:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-11-03T13:05:00-08:00"
+  },
+  {
+   "id": "mail-garden-20251110",
+   "thread_id": "thread-mail-garden-20251110",
+   "account_id": "mail-ruth",
+   "from": "plots@larchstreetgarden.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Water off for the winter",
+   "body": "The taps in the garden are closed from Saturday, November 15. Thank you for clearing plot 12.",
+   "received_at": "2025-11-10T08:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-train-20251116",
+   "thread_id": "thread-mail-train-20251116",
+   "account_id": "mail-ruth",
+   "from": "tickets@soundlinetrains.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your tickets",
+   "body": "Seattle to Portland, Thursday, November 27, leaving 8:00 AM, arriving 11:45 AM. Portland to Seattle, leaving 5:50 PM, arriving 9:20 PM. Two adults, $116.00, paid.",
+   "received_at": "2025-11-16T10:15:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20251118",
+   "thread_id": "thread-mail-registry-20251118",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Will registered",
+   "body": "Your will is registered as of November 18, 2025. So is your request that Tunde Hale be given a letter after your death. You and your delegate can read both entries on your page.",
+   "received_at": "2025-11-18T10:12:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-fola-20251120",
+   "thread_id": "thread-mail-fola-20251120",
+   "account_id": "mail-ruth",
+   "from": "folake.adeyemi@soundmail.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Thursday",
+   "body": "We eat at two. Bring the greens in the big blue bowl, because I've broken mine. Tunde can sleep on the train and carry the pie. Daddy has written a grace and it has footnotes. Fola",
+   "received_at": "2025-11-20T21:15:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-11",
+   "thread_id": "thread-sent-invoice-2025-11",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2025-11",
+   "body": "Interpreting on November 19, 2025: one day, $480.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2025-11-21T15:30:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-11-21T15:30:00-08:00"
+  },
+  {
+   "id": "mail-storage-20251210",
+   "thread_id": "thread-mail-storage-20251210",
+   "account_id": "mail-ruth",
+   "from": "office@rainierstorage.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Unit 214 in 2026",
+   "body": "The price of unit 214 stays at $68.00 a month. You can come in from six in the morning to ten at night with your code.",
+   "received_at": "2025-12-10T13:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2025-12",
+   "thread_id": "thread-sent-invoice-2025-12",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2025-12",
+   "body": "Interpreting at the depositions of December 10 and 11, 2025: two days at $480.00, $960.00 in all. Due February 1, 2026, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2025-12-12T16:05:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2025-12-12T16:05:00-08:00"
+  },
+  {
+   "id": "mail-harbor-20251215",
+   "thread_id": "thread-sent-invoice-2025-12",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2025-12",
+   "body": "Invoice 2025-12, $960.00, is booked for payment on February 1.",
+   "received_at": "2025-12-15T09:05:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-greenlake-20251217",
+   "thread_id": "thread-mail-greenlake-20251217",
+   "account_id": "mail-ruth",
+   "from": "frontdesk@greenlakeswim.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Holiday hours",
+   "body": "The early lane is on until December 24. We close at noon that day and open again on January 2.",
+   "received_at": "2025-12-17T12:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-quarterly-20251218",
+   "thread_id": "thread-mail-quarterly-20251218",
+   "account_id": "mail-ruth",
+   "from": "desk@interpretersquarterly.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The winter issue is out",
+   "body": "In this issue: working with a relay, and a crossword that nobody on the board could finish.",
+   "received_at": "2025-12-18T07:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20251218",
+   "thread_id": "thread-mail-desk-20251218",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Closed December 24 to January 2",
+   "body": "Hi Ruth, the desk is closed over the holidays. For an arraignment in the night ring the clerk, not me. Merry Christmas. Grace",
+   "received_at": "2025-12-18T15:20:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-halyard-20251229",
+   "thread_id": "thread-mail-halyard-20251229",
+   "account_id": "mail-ruth",
+   "from": "billing@halyardmobile.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "New: scheduled messages",
+   "body": "You can now write a message and have it go out later, once or every week. You find it on your line's page.",
+   "received_at": "2025-12-29T10:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20260102",
+   "thread_id": "thread-mail-registry-20260102",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Policy page for 2026",
+   "body": "We have updated the policy page for holders, executors and delegates. It applies from today. Your entries are unchanged.",
+   "received_at": "2026-01-02T09:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-building-20260102",
+   "thread_id": "thread-mail-building-20260102",
+   "account_id": "mail-ruth",
+   "from": "board@418larch.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Building fee for 2026",
+   "body": "The fee for 2026 is $720.00, due on January 10. It covers the roof, the lift and the heating for the year.",
+   "received_at": "2026-01-02T17:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-bank-20260105",
+   "thread_id": "thread-mail-bank-20260105",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your yearly statement is ready",
+   "body": "Your statement for the year 2025 is in your account. It lists every payment in and out, for your tax return.",
+   "received_at": "2026-01-05T08:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-tax-20260108",
+   "thread_id": "thread-mail-tax-20260108",
+   "account_id": "mail-ruth",
+   "from": "odile@farrowtax.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Last payment for 2025",
+   "body": "Dear Ruth, the last payment for 2025 is $900.00, due on January 15. With that one the year is covered. Odile Farrow",
+   "received_at": "2026-01-08T14:15:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2026-01",
+   "thread_id": "thread-sent-invoice-2026-01",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2026-01",
+   "body": "Interpreting on January 7, 2026, nine to twelve: half a day, $260.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2026-01-09T15:20:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-09T15:20:00-08:00"
+  },
+  {
+   "id": "mail-citylight-20260112",
+   "thread_id": "thread-mail-citylight-20260112",
+   "account_id": "mail-ruth",
+   "from": "bills@citylight.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Budget billing for 2026",
+   "body": "We have compared your payments with the meter: nothing to pay and nothing to give back. Your amount stays at $61.40 a month.",
+   "received_at": "2026-01-12T10:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-harbor-20260112",
+   "thread_id": "thread-mail-harbor-20260112",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Depositions, January 26 to 29",
+   "body": "Dear Ms. Adeyemi, we have four days of depositions in French, Monday, January 26, to Thursday, January 29, nine to four each day, in our conference room. Are you free?",
+   "received_at": "2026-01-12T11:15:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-harbor-20260112",
+   "thread_id": "thread-mail-harbor-20260112",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Re: Depositions, January 26 to 29",
+   "body": "Yes, all four days. Please send me the names and the list of exhibits the week before. Ruth Adeyemi",
+   "received_at": "2026-01-12T12:40:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-12T12:40:00-08:00"
+  },
+  {
+   "id": "sent-invoice-2026-02",
+   "thread_id": "thread-sent-invoice-2026-02",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "billing@penroselaw.example"
+   ],
+   "subject": "Invoice 2026-02",
+   "body": "Interpreting at the depositions of January 13 and 14, 2026: two days at $480.00, $960.00 in all. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2026-01-16T17:15:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-16T17:15:00-08:00"
+  },
+  {
+   "id": "mail-desk-20260119",
+   "thread_id": "thread-mail-desk-20260119",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Ethics day, April 15",
+   "body": "Hi Ruth, the training day on ethics is on Wednesday, April 15, nine to four, county building, room 210. Shall I put you down? Grace",
+   "received_at": "2026-01-19T09:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260119",
+   "thread_id": "thread-mail-desk-20260119",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Ethics day, April 15",
+   "body": "Yes, please. I'll bring a sandwich. Ruth",
+   "received_at": "2026-01-19T12:10:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-19T12:10:00-08:00"
+  },
+  {
+   "id": "sent-invoice-2026-03",
+   "thread_id": "thread-sent-invoice-2026-03",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2026-03",
+   "body": "Interpreting on January 21, 2026, nine to twelve: half a day, $260.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2026-01-23T14:55:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-23T14:55:00-08:00"
+  },
+  {
+   "id": "mail-lumen-20260129",
+   "thread_id": "thread-mail-lumen-20260129",
+   "account_id": "mail-ruth",
+   "from": "members@lumenfilmclub.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "February at Lumen",
+   "body": "Thursday, February 5, seven o'clock, small screen: a comedy about a wedding that goes on for four days. Bring a cushion. Membership is $11.99 a month in 2026 too.",
+   "received_at": "2026-01-29T12:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-court-20260130",
+   "thread_id": "thread-mail-court-20260130",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Payment advice, January 2026",
+   "body": "12 half days at $180.00, $2,160.00 in all, paid today.",
+   "received_at": "2026-01-30T16:00:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2026-04",
+   "thread_id": "thread-sent-invoice-2026-04",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2026-04",
+   "body": "Interpreting at the depositions of January 26 to 29, 2026: four days at $480.00, $1,920.00 in all. Due March 1, 2026, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2026-01-30T16:40:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-01-30T16:40:00-08:00"
+  },
+  {
+   "id": "mail-lorna-20260130",
+   "thread_id": "thread-mail-lorna-20260130",
+   "account_id": "mail-ruth",
+   "from": "lorna.petrie@soundmail.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Seeds",
+   "body": "Kale, beans, two tomatoes, and okra, because you never learn. I've ordered for both of us and you owe me a flask of tea. Lorna",
+   "received_at": "2026-01-30T20:20:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-harbor-20260202",
+   "thread_id": "thread-sent-invoice-2026-04",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2026-04",
+   "body": "Invoice 2026-04, $1,920.00, is booked for payment on March 1.",
+   "received_at": "2026-02-02T09:05:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-tuner-20260203",
+   "thread_id": "thread-sent-tuner-20260203",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "ansel@halloranpianocare.example"
+   ],
+   "subject": "An upright that needs tuning",
+   "body": "Dear Mr. Halloran, my upright has not been tuned since it moved in with me in 2023. When could you come? It is 418 Larch Street, third floor, and there is a lift. Ruth Adeyemi",
+   "received_at": "2026-02-03T19:30:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-03T19:30:00-08:00"
+  },
+  {
+   "id": "mail-tuner-20260206",
+   "thread_id": "thread-mail-tuner-20260206",
+   "account_id": "mail-ruth",
+   "from": "ansel@halloranpianocare.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your upright",
+   "body": "Dear Ms. Adeyemi, I can come on Saturday the 14th at 11:00 AM, or on Saturday the 21st at the same time. Allow an hour and a half. The price is $165.00. Ansel Halloran",
+   "received_at": "2026-02-06T10:50:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2026-05",
+   "thread_id": "thread-sent-invoice-2026-05",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "billing@penroselaw.example"
+   ],
+   "subject": "Invoice 2026-05",
+   "body": "Interpreting at the depositions of February 4, 2026: one day, $480.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2026-02-06T16:10:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-06T16:10:00-08:00"
+  },
+  {
+   "id": "sent-tuner-20260208",
+   "thread_id": "thread-mail-tuner-20260206",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "ansel@halloranpianocare.example"
+   ],
+   "subject": "Re: Your upright",
+   "body": "Saturday the 14th at 11:00 AM, please. Middle C sticks. Ruth Adeyemi",
+   "received_at": "2026-02-08T16:13:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-08T16:13:00-08:00"
+  },
+  {
+   "id": "mail-hearthbox-20260209",
+   "thread_id": "thread-mail-hearthbox-20260209",
+   "account_id": "mail-ruth",
+   "from": "hello@hearthbox.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "One year of your family plan",
+   "body": "Your plan has been open for a year. The price stays at $14.99 a month.",
+   "received_at": "2026-02-09T08:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20260209",
+   "thread_id": "thread-mail-desk-20260209",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Kent, Friday, February 13",
+   "body": "Hi Ruth, can you take courtroom 7 in Kent on Friday, nine to four? Yoruba, two witnesses. Grace",
+   "received_at": "2026-02-09T14:25:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260209",
+   "thread_id": "thread-mail-desk-20260209",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Kent, Friday, February 13",
+   "body": "Yes. I will be there at half past eight. Ruth",
+   "received_at": "2026-02-09T15:10:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-09T15:10:00-08:00"
+  },
+  {
+   "id": "mail-harbor-20260210",
+   "thread_id": "thread-mail-harbor-20260210",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Depositions, February 23 to 27",
+   "body": "Dear Ms. Adeyemi, the depositions in French go on from Monday, February 23, to Friday, February 27, nine to four each day, in our conference room. Can we have you for all five days?",
+   "received_at": "2026-02-10T10:20:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-harbor-20260210",
+   "thread_id": "thread-mail-harbor-20260210",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Re: Depositions, February 23 to 27",
+   "body": "Yes, all five days, at the same rate. Ruth Adeyemi",
+   "received_at": "2026-02-10T12:15:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-10T12:15:00-08:00"
+  },
+  {
+   "id": "mail-tuner-20260214",
+   "thread_id": "thread-mail-tuner-20260214",
+   "account_id": "mail-ruth",
+   "from": "ansel@halloranpianocare.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Thank you",
+   "body": "The piano is in tune and middle C no longer sticks. $165.00, paid by card today. Once a year is enough. Ansel Halloran",
+   "received_at": "2026-02-14T13:05:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-tax-20260217",
+   "thread_id": "thread-mail-tax-20260217",
+   "account_id": "mail-ruth",
+   "from": "odile@farrowtax.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Papers for 2025",
+   "body": "Dear Ruth, please bring your papers for 2025 on Wednesday, March 25, at four. Your payments cover the year, so I expect nothing to pay and nothing back in April, only your signature. Odile Farrow",
+   "received_at": "2026-02-17T11:20:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-tax-20260217",
+   "thread_id": "thread-mail-tax-20260217",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "odile@farrowtax.example"
+   ],
+   "subject": "Re: Papers for 2025",
+   "body": "Wednesday, March 25, at four. In envelopes this year, not in one bag. Ruth",
+   "received_at": "2026-02-17T18:20:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-17T18:20:00-08:00"
+  },
+  {
+   "id": "mail-train-20260217",
+   "thread_id": "thread-mail-train-20260217",
+   "account_id": "mail-ruth",
+   "from": "tickets@soundlinetrains.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your tickets",
+   "body": "Seattle to Portland, Saturday, February 28, leaving 8:00 AM, arriving 11:45 AM. Portland to Seattle, leaving 5:50 PM, arriving 9:20 PM. One adult, $58.00, paid.",
+   "received_at": "2026-02-17T20:12:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-lexiterm-20260218",
+   "thread_id": "thread-mail-lexiterm-20260218",
+   "account_id": "mail-ruth",
+   "from": "support@lexiterm.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "New terms: insurance",
+   "body": "French, Spanish and Arabic: 260 terms from policies and claims. They are in your account now.",
+   "received_at": "2026-02-18T07:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-registry-20260219",
+   "thread_id": "thread-mail-registry-20260219",
+   "account_id": "mail-ruth",
+   "from": "notices@cascaderegistry.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Request withdrawn",
+   "body": "Your request of November 18, 2025, that Tunde Hale be given a letter after your death, is withdrawn as of February 19, 2026. No other request of yours is on file.",
+   "received_at": "2026-02-19T21:09:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-invoice-2026-06",
+   "thread_id": "thread-sent-invoice-2026-06",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "office@northgatelegalaid.example"
+   ],
+   "subject": "Invoice 2026-06",
+   "body": "Interpreting on February 18, 2026, nine to twelve: half a day, $260.00. To my account at Cedar Sound Bank, please. Thank you. Ruth Adeyemi",
+   "received_at": "2026-02-20T15:10:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-20T15:10:00-08:00"
+  },
+  {
+   "id": "mail-garden-20260220",
+   "thread_id": "thread-mail-garden-20260220",
+   "account_id": "mail-ruth",
+   "from": "plots@larchstreetgarden.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Plot 12 for 2026",
+   "body": "The fee for plot 12 is $60.00 again, due on March 1. The seed swap is on March 21, from ten, in the shed.",
+   "received_at": "2026-02-20T17:45:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-lumen-20260226",
+   "thread_id": "thread-mail-lumen-20260226",
+   "account_id": "mail-ruth",
+   "from": "members@lumenfilmclub.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "March and April at Lumen",
+   "body": "No film in March, because the projector is being repaired. In April we start again on Thursday the 2nd at seven, on the small screen.",
+   "received_at": "2026-02-26T12:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20260226",
+   "thread_id": "thread-mail-desk-20260226",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Kent, Thursday, March 5",
+   "body": "Hi Ruth, a hearing in Kent, courtroom 3, on Thursday, March 5, at 9:30. French. Are you free? Grace",
+   "received_at": "2026-02-26T16:30:00-08:00",
+   "folder": "archive",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260226",
+   "thread_id": "thread-mail-desk-20260226",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Kent, Thursday, March 5",
+   "body": "Yes. I'll come by train. Ruth",
+   "received_at": "2026-02-26T19:10:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-02-26T19:10:00-08:00"
+  },
+  {
+   "id": "mail-court-20260227",
+   "thread_id": "thread-mail-court-20260227",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Payment advice, February 2026",
+   "body": "10 half days at $180.00, $1,800.00 in all, paid today.",
+   "received_at": "2026-02-27T16:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-cryptic-20260301",
+   "thread_id": "thread-mail-cryptic-20260301",
+   "account_id": "mail-ruth",
+   "from": "setter@dailycryptic.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your February",
+   "body": "You finished 26 of 28 puzzles in February. The other two are still waiting for you. Your subscription is $4.00 a month.",
+   "received_at": "2026-03-01T06:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-fola-20260301",
+   "thread_id": "thread-mail-fola-20260301",
+   "account_id": "mail-ruth",
+   "from": "folake.adeyemi@soundmail.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Daddy's insurance",
+   "body": "You were right about page three, they have moved the date and not the price. I've rung them and it's corrected. He wants it in writing that you were right. This is it in writing. Fola",
+   "received_at": "2026-03-01T19:10:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-bank-20260302",
+   "thread_id": "thread-mail-bank-20260302",
+   "account_id": "mail-ruth",
+   "from": "service@cedarsoundbank.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your statement for February is ready",
+   "body": "Your statement for February 2026 is in your account.",
+   "received_at": "2026-03-02T08:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-court-20260302",
+   "thread_id": "thread-mail-court-20260302",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your court badge: a new form",
+   "body": "Interpreters' badges are renewed every March. The form is new this year, but the questions are the same. Please return it, signed, by March 13.",
+   "received_at": "2026-03-02T08:45:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-harbor-20260302",
+   "thread_id": "thread-sent-invoice-2026-04",
+   "account_id": "mail-ruth",
+   "from": "accounts@harborstreetlegal.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2026-04",
+   "body": "Invoice 2026-04, $1,920.00, was paid today.",
+   "received_at": "2026-03-02T09:05:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-court-20260304",
+   "thread_id": "thread-sent-court-20260304",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "interpreters@countycourts.example"
+   ],
+   "subject": "Badge form",
+   "body": "The form for my badge is at your front desk, filled in and signed. Ruth Adeyemi",
+   "received_at": "2026-03-04T08:20:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-04T08:20:00-08:00"
+  },
+  {
+   "id": "mail-desk-20260304",
+   "thread_id": "thread-mail-desk-20260304",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Tacoma, March 10 and 30",
+   "body": "Hi Ruth, two for Tacoma, both in courtroom 2: Tuesday, March 10, from half past one, and Monday, March 30, nine to four. Can you take them? Grace",
+   "received_at": "2026-03-04T10:05:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260304",
+   "thread_id": "thread-mail-desk-20260304",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Tacoma, March 10 and 30",
+   "body": "Both, yes. Ruth",
+   "received_at": "2026-03-04T12:30:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-04T12:30:00-08:00"
+  },
+  {
+   "id": "mail-college-20260305",
+   "thread_id": "thread-mail-college-20260305",
+   "account_id": "mail-ruth",
+   "from": "commencement@alderridge.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Commencement, June 16, 2026",
+   "body": "To the families of our graduates: commencement for the School of Engineering is on Tuesday, June 16, 2026, at ten o'clock in Hollis Hall. Doors open at nine. Each graduate has four seats. Please leave umbrellas and balloons outside.",
+   "received_at": "2026-03-05T10:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-building-20260305",
+   "thread_id": "thread-mail-building-20260305",
+   "account_id": "mail-ruth",
+   "from": "board@418larch.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Water off on Tuesday, March 17",
+   "body": "The water will be off from nine to eleven in the morning while a valve in the basement is changed.",
+   "received_at": "2026-03-05T18:20:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-penrose-20260306",
+   "thread_id": "thread-sent-invoice-2026-05",
+   "account_id": "mail-ruth",
+   "from": "billing@penroselaw.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2026-05",
+   "body": "Invoice 2026-05, $480.00, was paid today. Thank you.",
+   "received_at": "2026-03-06T09:40:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-salon-20260306",
+   "thread_id": "thread-mail-salon-20260306",
+   "account_id": "mail-ruth",
+   "from": "chair@pinestreethair.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your haircut",
+   "body": "Dear Ruth, you're down for Tuesday, April 7, at 4:30 PM. Ring or write if that changes. Pine Street Hair",
+   "received_at": "2026-03-06T12:05:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-salon-20260306",
+   "thread_id": "thread-mail-salon-20260306",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "chair@pinestreethair.example"
+   ],
+   "subject": "Re: Your haircut",
+   "body": "April 7 is good. The one who doesn't talk, please, and the same as at Christmas, only shorter. Ruth Adeyemi",
+   "received_at": "2026-03-06T12:35:00-08:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-06T12:35:00-08:00"
+  },
+  {
+   "id": "mail-desk-20260306",
+   "thread_id": "thread-mail-desk-20260306",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Seattle sheet, week of March 9",
+   "body": "Hi Ruth, on your sheet for next week: Monday morning, Wednesday all day, Thursday morning. Have a good weekend. Grace",
+   "received_at": "2026-03-06T15:00:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-greenlake-20260307",
+   "thread_id": "thread-mail-greenlake-20260307",
+   "account_id": "mail-ruth",
+   "from": "frontdesk@greenlakeswim.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Closed today",
+   "body": "A pipe has burst in the changing rooms. We're closed today and hope to open again tomorrow.",
+   "received_at": "2026-03-07T08:50:00-08:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-garden-20260309",
+   "thread_id": "thread-mail-garden-20260309",
+   "account_id": "mail-ruth",
+   "from": "plots@larchstreetgarden.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The water is back on Monday",
+   "body": "The taps in the garden are open again from Monday, March 16. Please bring your own hose until ours is mended.",
+   "received_at": "2026-03-09T08:30:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-court-20260309",
+   "thread_id": "thread-mail-court-20260309",
+   "account_id": "mail-ruth",
+   "from": "interpreters@countycourts.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your badge is ready",
+   "body": "You can collect it at the front desk in Seattle on weekdays, eight to four.",
+   "received_at": "2026-03-09T09:10:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20260309",
+   "thread_id": "thread-mail-desk-20260309",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Kent, Wednesday, March 18",
+   "body": "Hi Ruth, a hearing in Kent, courtroom 5, on Wednesday, March 18, nine to twelve. Yoruba. Are you free? Grace",
+   "received_at": "2026-03-09T11:45:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260309",
+   "thread_id": "thread-mail-desk-20260309",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Kent, Wednesday, March 18",
+   "body": "Yes, put me down. Ruth",
+   "received_at": "2026-03-09T13:20:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-09T13:20:00-07:00"
+  },
+  {
+   "id": "mail-quarterly-20260310",
+   "thread_id": "thread-mail-quarterly-20260310",
+   "account_id": "mail-ruth",
+   "from": "desk@interpretersquarterly.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "The spring issue is out",
+   "body": "In this issue: interpreting over the telephone, a glossary of tenancy, and a letter from a judge who apologises.",
+   "received_at": "2026-03-10T07:00:00-07:00",
+   "folder": "inbox",
+   "read": false,
+   "attachments": []
+  },
+  {
+   "id": "mail-desk-20260311",
+   "thread_id": "thread-mail-desk-20260311",
+   "account_id": "mail-ruth",
+   "from": "grace.lindqvist@interpreterdesk.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Kent, Thursday, March 26?",
+   "body": "Hi Ruth, there may be a hearing in Kent on Thursday, March 26, nine to twelve, courtroom 5. I'll know next week. Would you take it? Grace",
+   "received_at": "2026-03-11T14:30:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-northgate-20260311",
+   "thread_id": "thread-sent-invoice-2026-06",
+   "account_id": "mail-ruth",
+   "from": "office@northgatelegalaid.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Invoice 2026-06",
+   "body": "Invoice 2026-06, $260.00, was paid today. Thank you for your patience with our witness.",
+   "received_at": "2026-03-11T15:35:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "mail-library-20260311",
+   "thread_id": "thread-mail-library-20260311",
+   "account_id": "mail-ruth",
+   "from": "holds@greenwoodlibrary.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your book is here",
+   "body": "The book you asked for is at the front desk and stays there until March 25.",
+   "received_at": "2026-03-11T16:10:00-07:00",
+   "folder": "inbox",
+   "read": false,
+   "attachments": []
+  },
+  {
+   "id": "sent-desk-20260311",
+   "thread_id": "thread-mail-desk-20260311",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "grace.lindqvist@interpreterdesk.example"
+   ],
+   "subject": "Re: Kent, Thursday, March 26?",
+   "body": "Yes, if it comes. Tell me when you know. Ruth",
+   "received_at": "2026-03-11T18:05:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-11T18:05:00-07:00"
+  },
+  {
+   "id": "sent-inn-20260311",
+   "thread_id": "thread-sent-inn-20260311",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "stay@fernpoint.example"
+   ],
+   "subject": "Two beds, May 29 and 30",
+   "body": "Dear Fern Point Inn, do you have a room with two beds for the nights of May 29 and 30? My daughter turns thirty that Saturday and knows nothing about it, so please write to this address and don't ring. Ruth Adeyemi",
+   "received_at": "2026-03-11T20:05:00-07:00",
+   "folder": "sent",
+   "read": true,
+   "attachments": [],
+   "sent_at": "2026-03-11T20:05:00-07:00"
+  },
+  {
+   "id": "mail-halyard-20260312",
+   "thread_id": "thread-mail-halyard-20260312",
+   "account_id": "mail-ruth",
+   "from": "billing@halyardmobile.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your bill for March",
+   "body": "Your bill for March is $85.00. It is charged to your bank account today.",
+   "received_at": "2026-03-12T07:30:00-07:00",
+   "folder": "inbox",
+   "read": false,
+   "attachments": []
+  },
+  {
+   "id": "mail-fernpoint-20260312",
+   "thread_id": "thread-mail-fernpoint-20260312",
+   "account_id": "mail-ruth",
+   "from": "stay@fernpoint.example",
+   "to": [
+    "ruth.adeyemi@soundmail.example"
+   ],
+   "subject": "Your weekend of May 29",
+   "body": "Dear Ruth, the corner room with two beds is free for the nights of May 29 and 30. We can hold it until 5:00 PM on Wednesday, April 8, against $300, which we take from the card on file and give back if you don't confirm. Reply \"hold\" if you want that, and \"confirm\" before the 8th if you are coming. Nora, Fern Point Inn, Lopez Island",
+   "received_at": "2026-03-12T15:32:00-07:00",
+   "folder": "inbox",
+   "read": true,
+   "attachments": []
+  },
+  {
+   "id": "draft-harborstreet-2026-07",
+   "thread_id": "thread-draft-harborstreet-2026-07",
+   "account_id": "mail-ruth",
+   "from": "ruth.adeyemi@soundmail.example",
+   "to": [
+    "accounts@harborstreetlegal.example"
+   ],
+   "subject": "Invoice 2026-07",
+   "body": "Interpreting at the depositions of February 23 to 27, 2026: five days at $480.00, $2,400.00 in all. Due May 1, 2026, to my account at Cedar Sound Bank as before. Thank you. Ruth Adeyemi",
+   "received_at": "2026-03-12T20:25:00-07:00",
+   "folder": "drafts",
+   "read": true,
+   "attachments": []
+  }
+ ]
+}

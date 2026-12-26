@@ -1,0 +1,43 @@
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+Starting step 1/7: s1
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 2/7: s2
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 3/7: s3
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 4/7: s4
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 5/7: s5
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 6/7: s6
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Starting step 7/7: s7
+Collecting main service artifacts
+Running collect hook in service 'main': 'node /opt/pale-task/pale-task.cjs snapshot /var/pale/collect/state.json'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__7732a32e82598335e58c4820ea53a3fa: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.

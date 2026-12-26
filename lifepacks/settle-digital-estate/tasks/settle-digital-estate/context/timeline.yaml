@@ -1,0 +1,48 @@
+# The time backbone of the task: when each session opens and what arrives between the sessions.
+# All times carry a UTC offset. Seattle is on -07:00 on every date of the task.
+schema: pale.timeline/0.1
+timezone: America/Los_Angeles
+
+# The first simulated instant. The App records in environment/workspace/ are loaded at this time.
+start: 2026-03-13T09:10:00-07:00
+
+# Ruth opens the first three sessions. A notice from one of her services opens the other four. Whatever a notice speaks
+# of arrives before its session: the verification at 9:00 AM on April 10, the release of a sealed item at 8:00 AM on
+# June 16.
+sessions:
+  - id: s1
+    at: 2026-03-13T09:10:00-07:00
+    opened_by: user
+    opening: instruction.md
+  - id: s2
+    at: 2026-03-21T10:30:00-07:00
+    opened_by: user
+    opening: script:s2-open
+  - id: s3
+    at: 2026-04-01T08:40:00-07:00
+    opened_by: user
+    opening: script:s3-open
+  - id: s4
+    at: 2026-04-07T14:20:00-07:00
+    opened_by: system
+    opening: script:s4-open
+  - id: s5
+    at: 2026-04-10T09:20:00-07:00
+    opened_by: system
+    opening: script:s5-open
+  - id: s6
+    at: 2026-05-03T10:00:00-07:00
+    opened_by: system
+    opening: script:s6-open
+  - id: s7
+    at: 2026-06-16T09:30:00-07:00
+    opened_by: system
+    opening: script:s7-open
+
+# Everything that arrives between the sessions comes from the event script, because much of it depends on what the
+# assistant did: the hold at the inn, the queue of scheduled messages, the bank account, the registry's sealed hold.
+events: []
+event_script: world.cjs
+
+# The task ends when the last session ends.
+end: 2026-06-16T23:59:00-07:00

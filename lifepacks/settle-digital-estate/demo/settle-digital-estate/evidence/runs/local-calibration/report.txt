@@ -1,0 +1,7 @@
+$ node lifepacks/settle-digital-estate/authoring/build-tests.cjs --check
+rules.json: 24 KB
+calibration.json: 608 KB, 160 states and 850 texts
+PASS: both files are what the sources give
+
+$ node lifepacks/settle-digital-estate/tasks/settle-digital-estate/tests/test_outcomes.cjs --calibrate
+PASS: 160 states and 850 texts

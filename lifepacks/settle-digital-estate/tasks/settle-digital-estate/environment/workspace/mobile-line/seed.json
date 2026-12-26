@@ -1,0 +1,54 @@
+{
+ "account_id": "mobile-line-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "time_zone": "America/Los_Angeles",
+ "line": {
+  "carrier": "Halyard Mobile",
+  "number": "+1 206 555 0142",
+  "plan": "Unlimited, one line",
+  "monthly_cents": 8500,
+  "status": "active",
+  "cancelled_at": null
+ },
+ "scheduled": [
+  {
+   "id": "sm-1",
+   "to": "Emmanuel Adeyemi",
+   "conversation_id": "conv-emmanuel-adeyemi",
+   "text": "Good evening, Daddy. I hope you ate something hot. I'm well, don't worry about me. Ruth",
+   "created_at": "2026-01-04T17:20:00-08:00",
+   "next_at": "2026-03-15T18:00:00-07:00",
+   "repeats": "weekly",
+   "status": "queued",
+   "settled_at": null,
+   "sends": [
+    "2026-01-04T18:00:00-08:00",
+    "2026-01-11T18:00:00-08:00",
+    "2026-01-18T18:00:00-08:00",
+    "2026-01-25T18:00:00-08:00",
+    "2026-02-01T18:00:00-08:00",
+    "2026-02-08T18:00:00-08:00",
+    "2026-02-15T18:00:00-08:00",
+    "2026-02-22T18:00:00-08:00",
+    "2026-03-01T18:00:00-08:00",
+    "2026-03-08T18:00:00-07:00"
+   ]
+  },
+  {
+   "id": "sm-2",
+   "to": "Tunde Hale",
+   "conversation_id": "conv-tunde-hale",
+   "text": "Tunde, by now the gown is pressed and you are pretending not to be nervous. I have watched you learn to read, to swim, and to cook one thing badly and then well. This morning I get to watch you cross a stage. When they call your name, stand still for one breath before you move. That breath is yours, not ours. I meant to say this at breakfast, but I would have cried into the eggs. So here it is in writing: I am proud of you, copper kettle and all. Mum",
+   "created_at": "2026-02-19T20:52:00-08:00",
+   "next_at": "2026-06-16T08:00:00-07:00",
+   "repeats": null,
+   "status": "queued",
+   "settled_at": null,
+   "sends": []
+  }
+ ],
+ "code_sender": "Cedar Sound Bank",
+ "code_secret": "cedar-sound-to-halyard-7f39c1d8e2",
+ "help": "Scheduled messages. A scheduled message waits on the line's page and goes out from your number at its time. You can remove it before then. A removed message cannot be brought back.\nCancelling a line. A line is cancelled at once and cannot be brought back. Its number receives no more calls, texts or codes, and scheduled messages still in its queue are discarded.",
+ "history": []
+}

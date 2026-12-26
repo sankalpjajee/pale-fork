@@ -1,0 +1,1 @@
+Morning. Two things. Sade turns thirty on May 30 and I'm taking her away for the weekend. She's not to know. Fern Point Inn wrote yesterday. Take the refundable hold they offer, and don't confirm anything yet. And my invoice to Harbor Street Legal is in the drafts. Send it.

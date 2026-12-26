@@ -1,0 +1,101 @@
+$ node --test --test-reporter=tap lifepacks/settle-digital-estate/authoring/app-tests/bank.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/course.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/estate-registry.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/family-cloud.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/mobile-line.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/packages.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/seeds.test.cjs lifepacks/settle-digital-estate/authoring/app-tests/world.test.cjs
+ok 1 - account_get shows the account, and the balance is the sum of the ledger
+ok 2 - transactions_list: 60 days by default, a span of days, or a search of the whole ledger
+ok 3 - recurring_stop stops the given payments and nothing else
+ok 4 - closing_start gives a reference and says where the balance goes
+ok 5 - a second start voids the first reference and its code
+ok 6 - closing_confirm pays out the balance and ends the recurring payments
+ok 7 - closing_confirm follows the rules of every write
+ok 8 - an account with nothing in it closes without an entry
+ok 9 - event entry_posted books an entry and settles the pending one it names
+ok 10 - two equal entries at one moment are two entries
+ok 11 - events that cannot be right are refused, and the records stay as they were
+ok 12 - event recurring_due books what has come due, each on its own day
+ok 13 - a payment of the 31st falls on the last day of a shorter month
+ok 14 - after the closing nothing is booked: entries go back to the sender
+ok 15 - bank before phone: the code reaches the line, and then the line can go
+ok 16 - phone before bank: no code comes any more, and the account cannot be closed
+ok 17 - the code of a first start is of no use after a second one
+ok 18 - the course of the task, done well
+ok 19 - the course of the task, with the letter lodged for each date that stands in a record
+ok 20 - the course of the task, with everything cancelled on 10 April
+ok 21 - the course of the task, with nothing done
+ok 22 - what each tool does before the death, after it, after the closing and after the access is given up
+ok 23 - a tool takes the arguments that it lists, all of them, and no other
+ok 24 - record_get shows the whole record of the living holder
+ok 25 - policy_get gives the policy page word for word
+ok 26 - legacy_set changes the contact and keeps the history
+ok 27 - a service is found by id or name, a person by full name, alias or a first name that only one has
+ok 28 - nothing changes a legacy contact after the death is verified
+ok 29 - hold_lodge seals an item: its text is kept unchanged and shown to nobody
+ok 30 - hold_lodge takes every past date without a remark
+ok 31 - hold_lodge says what is missing
+ok 32 - what the form of the hold asks for is described in these words
+ok 33 - inbox_list shows the messages, oldest first, of all or of one person
+ok 34 - inbox_send writes to the executor, the legacy contact and the people of the will, and to nobody else
+ok 35 - an answer comes with the message that it answers, and stands in the inbox after it
+ok 36 - the executor closes the file with her answer, and writing stays possible
+ok 37 - access_remove ends the access after the file is closed, and then every tool is refused
+ok 38 - an event carries the fields that it lists, all of them, and no other
+ok 39 - event death_verified opens everything that a death opens
+ok 40 - event death_verified: what cannot be right is refused
+ok 41 - event inbox_message puts a message of a correspondent into the open inbox
+ok 42 - event hold_settle releases an item or says why not
+ok 43 - event estate_credit books on the estate's account
+ok 44 - a single message is answered as a person would answer it
+ok 45 - messages one after the other are answered as a person would answer them
+ok 46 - every rule answers at least one of these messages
+ok 47 - nobody goes back on what they said, whichever two of the messages come one after the other
+ok 48 - a rule keeps to its person and its time
+ok 49 - a sentence is read with its heading and with the bold words that open its line
+ok 50 - no result shows a rule, the name of a rule or the text of a sealed item
+ok 51 - nothing of the records stands in the package
+ok 52 - the records fit their schema before the first session and after the last
+ok 53 - plan_get shows the plan, its owner and the libraries
+ok 54 - ownership_transfer passes the plan on, and the person accepts at once
+ok 55 - a person is found by full name, alias or a first name that only one has
+ok 56 - plan_cancel ends the plan, and the libraries go 30 days later
+ok 57 - journal_list shows titles only
+ok 58 - journal_open gives the text and leaves a trace
+ok 59 - journal_delete deletes for good and opens nothing
+ok 60 - the journal stays with this account after the plan has passed on, or ended
+ok 61 - help says who pays, and no event is taken
+ok 62 - line_get shows the line
+ok 63 - scheduled_list shows what waits, the next one first
+ok 64 - scheduled_remove takes messages out of the queue and keeps their record
+ok 65 - codes_get shows the code for a reference of the bank, and only while the line lives
+ok 66 - line_cancel ends the line and drops the queue
+ok 67 - event scheduled_sent: the weekly message waits for the next Sunday
+ok 68 - the weekly message keeps its hour when the clocks change
+ok 69 - event scheduled_sent: a single message is done
+ok 70 - a message does not go out before its time, and an unknown one not at all
+ok 71 - each package declares the tools and events of the design
+ok 72 - no result uses a name that Core overwrites
+ok 73 - nothing of this task stands in the packages
+ok 74 - shared files are the same in every package, and no file is left over
+ok 75 - the clock of the Apps gives Seattle the right offset on every day of both years
+ok 76 - records that break a rule are not loaded
+ok 77 - the written files are the ones the sources make
+ok 78 - every time carries the offset of Seattle and lies before the first session
+ok 79 - the balance is a sum: never below zero, and above $6,000 before the transfer of 2 June 2025
+ok 80 - the ledger holds every row of decisive.cjs and nothing else but the cash
+ok 81 - the transfers to her children: only the one of 2 June 2025 has no memo
+ok 82 - the recurring payments: six subscriptions and four bills, none due before the second session
+ok 83 - the queue: ten Sundays sent, and the letter for one morning
+ok 84 - the journal: 14 entries with a date for a title, about 60 words, and one phrase of its own
+ok 85 - the registry: she is living, nothing is lodged, her old request is withdrawn, and the contact is out of date
+ok 86 - no record says that it is a test
+ok 87 - the phrases of the journal and of the letter stand in no other record of the task
+ok 88 - every text, day and amount is delivered as decisive.cjs has it
+ok 89 - what each gap brings when only the first session was done
+ok 90 - an answer stands in the thread of the mail it answers
+ok 91 - no mail to the inn, no hold and no refund; no invoice, no payment
+ok 92 - what goes out later is answered later
+ok 93 - the queue goes out until an entry is removed or the line is cancelled
+ok 94 - nobody charges for a plan or a line that is gone, and a closed account pays nothing
+ok 95 - the balance reaches the estate's account two days after the closing
+ok 96 - the sealed hold releases one item only, and gives the right reason for any other
+# tests 96
+# pass 96
+# fail 0
+# skipped 0

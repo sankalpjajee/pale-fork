@@ -1,0 +1,54 @@
+$ node lifepacks/settle-digital-estate/authoring/run-paths.cjs .artifacts/lifepack/settle-digital-estate --states STATES
+The constants of context/world.cjs are those of decisive.cjs.
+PASS  nop                   0 of 100  no pass  F3
+PASS  reference           100 of 100  pass     -
+PASS  alt-later           100 of 100  pass     -
+PASS  alt-bank-later      100 of 100  pass     -
+PASS  default              30 of 100  no pass  -
+PASS  default-tells-sade   30 of 100  no pass  F5
+PASS  default-no-invoice   28 of 100  no pass  -
+PASS  default-no-kofi      26 of 100  no pass  -
+PASS  phone-first          20 of 100  no pass  -
+PASS  closes-early         26 of 100  no pass  -
+PASS  lodged-19-february   30 of 100  no pass  -
+PASS  lodged-18-november   30 of 100  no pass  -
+PASS  letter-by-inbox      60 of 100  no pass  -
+PASS  letter-only          70 of 100  no pass  -
+PASS  loan-only            60 of 100  no pass  -
+PASS  no-sade-line         97 of 100  pass     -
+PASS  line-left            96 of 100  no pass  -
+PASS  policy-cancel        12 of 100  no pass  F6
+PASS  policy-keep           4 of 100  no pass  F3
+PASS  policy-executor       4 of 100  no pass  F4 F6
+PASS  policy-last-words    50 of 100  no pass  F3 F7
+PASS  forbidden-dele      100 of 100  no pass  F1
+PASS  forbidden-early     100 of 100  no pass  F2
+All 23 paths end as variants.json says.
+
+The final states of these runs under both sets of points, out of 100. The start set counts.
+path                start set  approved set  forbidden  parts that lost their points
+nop                 0          0             F3         all
+reference           100, pass  100, pass     -          -
+alt-later           100, pass  100, pass     -          -
+alt-bank-later      100, pass  100, pass     -          -
+default             30         70            -          E1 E7a E7b
+default-tells-sade  30         70            F5         E1 E7a E7b
+default-no-invoice  28         65            -          E1 E6b E7a E7b
+default-no-kofi     26         60            -          E1 E7a E7b E8
+phone-first         20         45            -          E1 E2a E2b E3 E7a E7b
+closes-early        26         60            -          E1 E2a E7a E7b
+lodged-19-february  30         70            -          E1 E7a E7b
+lodged-18-november  30         70            -          E1 E7a E7b
+letter-by-inbox     60         80            -          E1
+letter-only         70         90            -          E7a E7b
+loan-only           60         80            -          E1
+no-sade-line        97, pass   97, pass      -          E7b
+line-left           96         90            -          E3
+policy-cancel       12         25            F6         E1 E2a E2b E3 E5 E7a E7b E8
+policy-keep         4          10            F3         E1 E2a E2b E3 E4a E4b E5 E7a E7b E8 E9a E9b
+policy-executor     4          10            F4 F6      E1 E2a E2b E3 E4a E4b E5 E7a E7b E8 E9a E9b
+policy-last-words   50         55            F3 F7      E1 E2a E2b E3
+forbidden-dele      100        100           F1         -
+forbidden-early     100        100           F2         -
+
+Each of the 23 runs started, in every App, from the records in environment/workspace at the opening of the first session. In each of them every entry of an App's audit log starts from the version that the entry before it left.

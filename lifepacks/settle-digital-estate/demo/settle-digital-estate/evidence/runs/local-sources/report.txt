@@ -1,0 +1,16 @@
+$ git archive COMMIT PATHS | tar -x -C FOLDER, for each pinned source; for the adapter then git apply
+content hash of each source, taken from its commit into an empty folder, and the hash in the package manifest
+
+lifepack-harbor-steps: scripts/lifepack at c5a3e149558f61b5442a6e403051a686e56be176, with 322-on-519.patch and 323-on-519-322.patch
+  sources   4f0de97e0a35edfa8b46e59f5125dc10a2f4c8beaf26985443b56eecfb8b1a8a
+  manifest  4f0de97e0a35edfa8b46e59f5125dc10a2f4c8beaf26985443b56eecfb8b1a8a
+
+pale-runtime: runtime, package.json, LICENSE at 0456db585e972581400709a81d501397f8e70858
+  sources   10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142
+  manifest  10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142
+
+pale-apps: apps, examples/apps, apps.registry.json, examples/registry.json at 2c207b0a8f3e150f19c3f0f6365fc208cda79f5d
+  sources   152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455
+  manifest  152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455
+
+PASS: 3 pinned sources, the adapter with its two patches among them, have the content hash of the manifest

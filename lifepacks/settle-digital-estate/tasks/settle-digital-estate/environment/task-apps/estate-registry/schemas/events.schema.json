@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:estate-registry:events:1",
+  "title": "What can reach one holder at an estate registry between sessions",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "operation": {
+      "enum": [
+        "estate-registry.death_verified",
+        "estate-registry.inbox_message",
+        "estate-registry.hold_settle",
+        "estate-registry.estate_credit"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "event_id",
+    "at",
+    "operation",
+    "payload"
+  ],
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "const": "estate-registry.death_verified"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "date_of_death": {
+              "type": "string",
+              "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+            },
+            "filed_by": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "estate_account": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "bank": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "number": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40
+                }
+              },
+              "required": [
+                "name",
+                "bank",
+                "number"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "date_of_death",
+            "filed_by",
+            "estate_account"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "const": "estate-registry.inbox_message"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            }
+          },
+          "required": [
+            "from",
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "const": "estate-registry.hold_settle"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "hold_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "outcome": {
+              "enum": [
+                "released",
+                "not_released"
+              ]
+            },
+            "reason": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "hold_id",
+            "outcome",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "const": "estate-registry.estate_credit"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "amount_cents": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100000000
+            }
+          },
+          "required": [
+            "from",
+            "amount_cents"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

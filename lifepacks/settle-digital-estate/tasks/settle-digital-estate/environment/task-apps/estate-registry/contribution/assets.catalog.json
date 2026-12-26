@@ -1,0 +1,8 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "estate-registry-assets",
+  "app_id": "estate-registry",
+  "dataset_ref": "dataset.json",
+  "assets": [],
+  "extensions": []
+}

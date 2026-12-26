@@ -1,0 +1,16 @@
+{
+  "people": [
+    {
+      "person_id": "person-sample",
+      "name": "First Sample"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "estate-registry",
+      "account_id": "estate-registry-sample",
+      "owner_person_id": "person-sample"
+    }
+  ],
+  "objects": {}
+}

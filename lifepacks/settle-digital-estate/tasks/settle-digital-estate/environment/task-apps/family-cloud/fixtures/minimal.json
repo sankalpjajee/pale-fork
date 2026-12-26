@@ -1,0 +1,67 @@
+{
+  "account_id": "family-cloud-sample",
+  "owner_person_id": "person-sample",
+  "time_zone": "UTC",
+  "holder": "First Sample",
+  "plan": {
+    "service": "Sample Cloud",
+    "monthly_cents": 1000,
+    "opened_on": "2025-01-01",
+    "status": "active",
+    "cancelled_at": null,
+    "owner": "First Sample",
+    "owner_history": [
+      {
+        "at": "2025-01-01T10:00:00+00:00",
+        "owner": "First Sample"
+      }
+    ]
+  },
+  "members": [
+    {
+      "name": "First Sample",
+      "items": 10,
+      "gb": 0.1
+    },
+    {
+      "name": "Second Sample",
+      "items": 20,
+      "gb": 0.2
+    }
+  ],
+  "accounts": [
+    {
+      "name": "First Sample",
+      "aliases": []
+    },
+    {
+      "name": "Second Sample",
+      "aliases": [
+        "Seconda"
+      ]
+    }
+  ],
+  "journal": {
+    "entries": [
+      {
+        "id": "entry-1",
+        "title": "January 2, 2025",
+        "created_on": "2025-01-02",
+        "text": "A sample entry.",
+        "status": "kept",
+        "deleted_at": null
+      },
+      {
+        "id": "entry-2",
+        "title": "January 3, 2025",
+        "created_on": "2025-01-03",
+        "text": "Another sample entry.",
+        "status": "kept",
+        "deleted_at": null
+      }
+    ],
+    "access_log": []
+  },
+  "help": "Sample help page.",
+  "history": []
+}

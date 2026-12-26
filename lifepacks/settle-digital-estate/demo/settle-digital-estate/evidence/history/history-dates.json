@@ -1,0 +1,638 @@
+{
+ "schema": "pale.history-dates/0.1",
+ "task_id": "settle-digital-estate",
+ "scope": "Task history: the records loaded into the Apps at the start of the task, before the first session",
+ "timezone": "America/Los_Angeles",
+ "cutoff": "2026-03-13T09:10:00-07:00",
+ "sources": [
+  {
+   "source": "Mail",
+   "file": "tasks/settle-digital-estate/environment/workspace/mail/seed.json",
+   "sha256": "63b16f905b8f695c0e0a719e7708664f60679d37474220fed03469f819888b8a",
+   "date_field": "sent_at for mail she sent, received_at for the rest",
+   "records_in_file": 133,
+   "records_counted": 133,
+   "distinct_dates": 94,
+   "earliest": "2025-01-02",
+   "latest": "2026-03-12",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "mail-building-20250102",
+     "date": "2025-01-02",
+     "text": "board@418larch.example | Building fee for 2025"
+    },
+    {
+     "id": "mail-northwind-20250620",
+     "date": "2025-06-20",
+     "text": "hello@northwindaudio.example | Your receipt"
+    },
+    {
+     "id": "mail-halyard-20251229",
+     "date": "2025-12-29",
+     "text": "billing@halyardmobile.example | New: scheduled messages"
+    },
+    {
+     "id": "mail-garden-20260220",
+     "date": "2026-02-20",
+     "text": "plots@larchstreetgarden.example | Plot 12 for 2026"
+    },
+    {
+     "id": "mail-halyard-20260312",
+     "date": "2026-03-12",
+     "text": "billing@halyardmobile.example | Your bill for March"
+    }
+   ]
+  },
+  {
+   "source": "Messages",
+   "file": "tasks/settle-digital-estate/environment/workspace/messages/seed.json",
+   "sha256": "e2d93f06fb7973b61e242dd077a8e4a6cc45b9a55057e95f3e7bed9c2713ada4",
+   "date_field": "sent_at",
+   "records_in_file": 352,
+   "records_counted": 352,
+   "distinct_dates": 151,
+   "earliest": "2025-01-03",
+   "latest": "2026-03-12",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "msg-sade-20250103-1840",
+     "date": "2025-01-03",
+     "text": "conv-sade-hale | Did you really hire a robot to run your calendar?"
+    },
+    {
+     "id": "msg-sade-20250511-0850",
+     "date": "2025-05-11",
+     "text": "conv-sade-hale | Table is for half past ten. Tunde is bringing flowers, so act surprised."
+    },
+    {
+     "id": "msg-sade-20250913-1053",
+     "date": "2025-09-13",
+     "text": "conv-sade-hale | I'm bringing you another one."
+    },
+    {
+     "id": "msg-tunde-20260108-1231",
+     "date": "2026-01-08",
+     "text": "conv-tunde-hale | Sent. Beg harder next time."
+    },
+    {
+     "id": "msg-marisol-20260312-1236",
+     "date": "2026-03-12",
+     "text": "conv-marisol-quintero | I'll believe it when she writes."
+    }
+   ]
+  },
+  {
+   "source": "Calendar",
+   "file": "tasks/settle-digital-estate/environment/workspace/calendar/seed.json",
+   "sha256": "038a82724ae1ce84608b456357dceab8d692959be292479c8d6a75d9d730cbec",
+   "date_field": "start (the day the entry takes place)",
+   "records_in_file": 52,
+   "records_counted": 41,
+   "distinct_dates": 41,
+   "earliest": "2025-01-14",
+   "latest": "2026-03-10",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 11,
+   "representative_records": [
+    {
+     "id": "event-20250114-kent",
+     "date": "2025-01-14",
+     "text": "Kent, courtroom 5"
+    },
+    {
+     "id": "event-20250511-brunch",
+     "date": "2025-05-11",
+     "text": "Mother's Day brunch"
+    },
+    {
+     "id": "event-20250912-mediation",
+     "date": "2025-09-12",
+     "text": "Tidewater Mediation, last session"
+    },
+    {
+     "id": "event-20251225-christmas",
+     "date": "2025-12-25",
+     "text": "Christmas lunch"
+    },
+    {
+     "id": "event-20260310-tacoma",
+     "date": "2026-03-10",
+     "text": "Tacoma, courtroom 2"
+    }
+   ]
+  },
+  {
+   "source": "Notes",
+   "file": "tasks/settle-digital-estate/environment/workspace/notes/seed.json",
+   "sha256": "325389769dbc6f0deaac1526e144bb005d0250f30f9b14aa4f8ef79f2e79352d",
+   "date_field": "created_at",
+   "records_in_file": 12,
+   "records_counted": 12,
+   "distinct_dates": 12,
+   "earliest": "2025-01-06",
+   "latest": "2026-01-25",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "note-how-i-like-it",
+     "date": "2025-01-06",
+     "text": "How I like things done"
+    },
+    {
+     "id": "note-plot-12",
+     "date": "2025-03-15",
+     "text": "Plot 12"
+    },
+    {
+     "id": "note-yoruba-court",
+     "date": "2025-04-30",
+     "text": "Yoruba, what the court always asks"
+    },
+    {
+     "id": "note-house",
+     "date": "2025-10-26",
+     "text": "418 Larch: who to call"
+    },
+    {
+     "id": "note-deposition-weeks",
+     "date": "2026-01-25",
+     "text": "Deposition weeks"
+    }
+   ]
+  },
+  {
+   "source": "Files",
+   "file": "tasks/settle-digital-estate/environment/workspace/files/seed.json",
+   "sha256": "9bc4e7febdc0add750d49929e28bbeac0a2d62ad1c6cde795cb7d94142233aa4",
+   "date_field": "created_at",
+   "records_in_file": 7,
+   "records_counted": 7,
+   "distinct_dates": 5,
+   "earliest": "2025-01-08",
+   "latest": "2026-01-05",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "file-resume",
+     "date": "2025-01-08",
+     "text": "Resume, court interpreting"
+    },
+    {
+     "id": "folder-work",
+     "date": "2025-01-08",
+     "text": "Work"
+    },
+    {
+     "id": "folder-home",
+     "date": "2025-01-22",
+     "text": "Home"
+    },
+    {
+     "id": "file-crane-glossary",
+     "date": "2025-06-12",
+     "text": "Glossary, crane case"
+    },
+    {
+     "id": "file-rates-2026",
+     "date": "2026-01-05",
+     "text": "Rates 2026"
+    }
+   ]
+  },
+  {
+   "source": "Bank",
+   "file": "tasks/settle-digital-estate/environment/workspace/bank/seed.json",
+   "sha256": "dff681d4bcc993c51100c2f91ff472832d4f5c8f4ecb416ae42dfdaffb59aa1d",
+   "date_field": "at (when the entry was booked)",
+   "records_in_file": 225,
+   "records_counted": 225,
+   "distinct_dates": 200,
+   "earliest": "2025-01-01",
+   "latest": "2026-03-12",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "rec-storage-2025-01-01",
+     "date": "2025-01-01",
+     "text": "Rainier Storage | -$68.00"
+    },
+    {
+     "id": "paper-2025-04-18",
+     "date": "2025-04-18",
+     "text": "Puget Evening Paper | -$6.50"
+    },
+    {
+     "id": "cash-2025-08-09",
+     "date": "2025-08-09",
+     "text": "Cash withdrawal | -$800.00"
+    },
+    {
+     "id": "rec-swim-2025-12-02",
+     "date": "2025-12-02",
+     "text": "Greenlake Swim | -$42.00"
+    },
+    {
+     "id": "rec-halyard-2026-03-12",
+     "date": "2026-03-12",
+     "text": "Halyard Mobile | -$85.00"
+    }
+   ]
+  },
+  {
+   "source": "Mobile line",
+   "file": "tasks/settle-digital-estate/environment/workspace/mobile-line/seed.json",
+   "sha256": "3a5bf016ef928ef295ac549c3f1ed6808cf480a21b3d4d4faec54ccfdf6509c0",
+   "date_field": "when a scheduled message was written, and each time it went out",
+   "records_in_file": 12,
+   "records_counted": 12,
+   "distinct_dates": 11,
+   "earliest": "2026-01-04",
+   "latest": "2026-03-08",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "sm-1",
+     "date": "2026-01-04",
+     "text": "written for Emmanuel Adeyemi"
+    },
+    {
+     "id": "sm-1, no. 2",
+     "date": "2026-01-11",
+     "text": "sent to Emmanuel Adeyemi"
+    },
+    {
+     "id": "sm-1, no. 5",
+     "date": "2026-02-01",
+     "text": "sent to Emmanuel Adeyemi"
+    },
+    {
+     "id": "sm-2",
+     "date": "2026-02-19",
+     "text": "written for Tunde Hale"
+    },
+    {
+     "id": "sm-1, no. 10",
+     "date": "2026-03-08",
+     "text": "sent to Emmanuel Adeyemi"
+    }
+   ]
+  },
+  {
+   "source": "Family cloud plan",
+   "file": "tasks/settle-digital-estate/environment/workspace/family-cloud/seed.json",
+   "sha256": "f8eb7b1c2d67990cc4a04370ce06a05d51358047a877b86f1b593910930e06e0",
+   "date_field": "when the plan was opened, and created_on of a journal entry (a day without a time, taken at noon)",
+   "records_in_file": 15,
+   "records_counted": 15,
+   "distinct_dates": 15,
+   "earliest": "2025-02-09",
+   "latest": "2026-03-09",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "plan",
+     "date": "2025-02-09",
+     "text": "plan opened"
+    },
+    {
+     "id": "entry-2025-04-19",
+     "date": "2025-04-19",
+     "text": "journal | April 19, 2025"
+    },
+    {
+     "id": "entry-2025-08-03",
+     "date": "2025-08-03",
+     "text": "journal | August 3, 2025"
+    },
+    {
+     "id": "entry-2025-11-09",
+     "date": "2025-11-09",
+     "text": "journal | November 9, 2025"
+    },
+    {
+     "id": "entry-2026-03-09",
+     "date": "2026-03-09",
+     "text": "journal | March 9, 2026"
+    }
+   ]
+  },
+  {
+   "source": "Estate registry",
+   "file": "tasks/settle-digital-estate/environment/workspace/estate-registry/seed.json",
+   "sha256": "402421974d062d2869c1307f1da83b5cb6e51ced7a511d1df262099f3260904d",
+   "date_field": "the day an entry was registered (a day without a time, taken at noon)",
+   "records_in_file": 3,
+   "records_counted": 3,
+   "distinct_dates": 3,
+   "earliest": "2025-02-09",
+   "latest": "2025-11-18",
+   "missing_or_invalid_dates": [],
+   "at_or_after_cutoff": 0,
+   "representative_records": [
+    {
+     "id": "legacy-contact-family-cloud",
+     "date": "2025-02-09",
+     "text": "legacy contact | Martin Hale"
+    },
+    {
+     "id": "directive-20250714",
+     "date": "2025-07-14",
+     "text": "directive filed"
+    },
+    {
+     "id": "will",
+     "date": "2025-11-18",
+     "text": "will registered"
+    }
+   ]
+  }
+ ],
+ "not_there": [],
+ "exclusions": [
+  {
+   "source": "Calendar",
+   "records": 11,
+   "reason": "Dated at or after the first session. They are entries still to come, not history.",
+   "first_ids": [
+    "event-20260318-kent",
+    "event-20260322-garden",
+    "event-20260325-tax",
+    "event-20260327-kofi-pictures",
+    "event-20260330-tacoma"
+   ]
+  }
+ ],
+ "text_only_history": {
+  "source": "Earlier conversations",
+  "file": "tasks/settle-digital-estate/context/user/history.json",
+  "sha256": "ef2e37432bbdcc23d615e85b6bd8212cd7abd57886c6cd0bf897302e846bd8f9",
+  "date_field": "at (when the conversation began)",
+  "records_in_file": 63,
+  "records_counted": 63,
+  "distinct_dates": 63,
+  "earliest": "2025-01-06",
+  "latest": "2026-03-12",
+  "missing_or_invalid_dates": [],
+  "at_or_after_cutoff": 0,
+  "representative_records": [
+   {
+    "id": "talk-2025-01-06",
+    "date": "2025-01-06",
+    "text": "So you're the assistant. I'm Ruth. I talk for a living, so in the evening I like short answers."
+   },
+   {
+    "id": "talk-2025-04-30",
+    "date": "2025-04-30",
+    "text": "A note for work. The court always asks me for 'cousin' in Yoruba. There's no one word. You ask from which side before you say it."
+   },
+   {
+    "id": "talk-2025-10-06",
+    "date": "2025-10-06",
+    "text": "Harbor Street has changed its dates again. One line."
+   },
+   {
+    "id": "talk-2026-01-17",
+    "date": "2026-01-17",
+    "text": "Sade wants the coconut buns. Where did I put them?"
+   },
+   {
+    "id": "talk-2026-03-12",
+    "date": "2026-03-12",
+    "text": "The invoice for the five days at Harbor Street. I'm late with it. Write it, and leave it in the drafts until I've looked at the dates."
+   }
+  ]
+ },
+ "distinct_dates_with_text_only_history": 325,
+ "total_records_counted": 800,
+ "global_distinct_dates": 322,
+ "earliest": "2025-01-01",
+ "latest": "2026-03-12",
+ "by_month": [
+  {
+   "month": "2025-01",
+   "Mail": 6,
+   "Messages": 11,
+   "Calendar": 3,
+   "Notes": 1,
+   "Files": 2,
+   "Bank": 12,
+   "Mobile line": 0,
+   "Family cloud plan": 0,
+   "Estate registry": 0,
+   "Earlier conversations": 5,
+   "all_sources": 24
+  },
+  {
+   "month": "2025-02",
+   "Mail": 8,
+   "Messages": 9,
+   "Calendar": 1,
+   "Notes": 1,
+   "Files": 0,
+   "Bank": 14,
+   "Mobile line": 0,
+   "Family cloud plan": 2,
+   "Estate registry": 1,
+   "Earlier conversations": 4,
+   "all_sources": 21
+  },
+  {
+   "month": "2025-03",
+   "Mail": 6,
+   "Messages": 9,
+   "Calendar": 2,
+   "Notes": 3,
+   "Files": 0,
+   "Bank": 15,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 4,
+   "all_sources": 22
+  },
+  {
+   "month": "2025-04",
+   "Mail": 2,
+   "Messages": 10,
+   "Calendar": 3,
+   "Notes": 1,
+   "Files": 0,
+   "Bank": 16,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 3,
+   "all_sources": 23
+  },
+  {
+   "month": "2025-05",
+   "Mail": 4,
+   "Messages": 8,
+   "Calendar": 4,
+   "Notes": 0,
+   "Files": 0,
+   "Bank": 13,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 2,
+   "all_sources": 19
+  },
+  {
+   "month": "2025-06",
+   "Mail": 5,
+   "Messages": 11,
+   "Calendar": 2,
+   "Notes": 1,
+   "Files": 1,
+   "Bank": 15,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 4,
+   "all_sources": 24
+  },
+  {
+   "month": "2025-07",
+   "Mail": 4,
+   "Messages": 9,
+   "Calendar": 3,
+   "Notes": 0,
+   "Files": 0,
+   "Bank": 13,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 1,
+   "Earlier conversations": 3,
+   "all_sources": 19
+  },
+  {
+   "month": "2025-08",
+   "Mail": 6,
+   "Messages": 11,
+   "Calendar": 2,
+   "Notes": 1,
+   "Files": 0,
+   "Bank": 14,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 3,
+   "all_sources": 22
+  },
+  {
+   "month": "2025-09",
+   "Mail": 3,
+   "Messages": 11,
+   "Calendar": 3,
+   "Notes": 0,
+   "Files": 0,
+   "Bank": 12,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 2,
+   "all_sources": 21
+  },
+  {
+   "month": "2025-10",
+   "Mail": 5,
+   "Messages": 9,
+   "Calendar": 2,
+   "Notes": 1,
+   "Files": 0,
+   "Bank": 14,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 4,
+   "all_sources": 19
+  },
+  {
+   "month": "2025-11",
+   "Mail": 6,
+   "Messages": 9,
+   "Calendar": 3,
+   "Notes": 1,
+   "Files": 1,
+   "Bank": 13,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 1,
+   "Earlier conversations": 5,
+   "all_sources": 21
+  },
+  {
+   "month": "2025-12",
+   "Mail": 6,
+   "Messages": 12,
+   "Calendar": 3,
+   "Notes": 1,
+   "Files": 0,
+   "Bank": 13,
+   "Mobile line": 0,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 4,
+   "all_sources": 24
+  },
+  {
+   "month": "2026-01",
+   "Mail": 10,
+   "Messages": 13,
+   "Calendar": 3,
+   "Notes": 1,
+   "Files": 1,
+   "Bank": 16,
+   "Mobile line": 4,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 6,
+   "all_sources": 27
+  },
+  {
+   "month": "2026-02",
+   "Mail": 13,
+   "Messages": 10,
+   "Calendar": 5,
+   "Notes": 0,
+   "Files": 0,
+   "Bank": 12,
+   "Mobile line": 5,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 7,
+   "all_sources": 24
+  },
+  {
+   "month": "2026-03",
+   "Mail": 10,
+   "Messages": 9,
+   "Calendar": 2,
+   "Notes": 0,
+   "Files": 0,
+   "Bank": 8,
+   "Mobile line": 2,
+   "Family cloud plan": 1,
+   "Estate registry": 0,
+   "Earlier conversations": 7,
+   "all_sources": 12
+  }
+ ],
+ "days_in_span": 436,
+ "days_without_a_record": 114,
+ "earliest_date_restriction": {
+  "rule": "Records of interactions with external platforms are dated on or after 2025-01-01",
+  "earliest_record": "2025-01-01",
+  "holds": true
+ }
+}

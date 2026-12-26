@@ -1,0 +1,1151 @@
+{
+ "schema": "pale.user.past/0.1",
+ "conversations": [
+  {
+   "id": "talk-2025-01-06",
+   "at": "2025-01-06T19:20:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "So you're the assistant. I'm Ruth. I talk for a living, so in the evening I like short answers."
+    },
+    {
+     "assistant": "Good evening, Ruth. Short answers. What should I look after first?"
+    },
+    {
+     "user": "The calendar. It's for people, for anything out of town, and for work that takes more than a day. Single days in Seattle stay on the desk's sheet. And ask me once, not twice."
+    },
+    {
+     "assistant": "Understood. Shall I keep that as a note?"
+    },
+    {
+     "user": "Yes. Add that invoices go out the day I ask, and that Daddy is rung, not written to, except on Sundays."
+    },
+    {
+     "assistant": "It's in Notes, pinned: How I like things done."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-01-10",
+   "at": "2025-01-10T18:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Odile writes that the fourth payment for 2024 is due. Send it on the day, not before."
+    },
+    {
+     "assistant": "$850.00 for the federal tax, on Wednesday, January 15."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-01-14",
+   "at": "2025-01-14T20:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "A ticket to Portland for Saturday the 25th. The eight o'clock."
+    },
+    {
+     "assistant": "8:00 AM down and 5:50 PM home, $58.00. The ticket is in your mail."
+    },
+    {
+     "user": "Window?"
+    },
+    {
+     "assistant": "Window, on the water side."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-01-22",
+   "at": "2025-01-22T20:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The last boxes are in the storage unit. Write down what's in it before I forget."
+    },
+    {
+     "assistant": "Tell me, and I'll keep it in Files."
+    },
+    {
+     "user": "Four boxes from the garage, books and old tax papers. Mummy's sewing machine. Tunde's drums, Sade's skis, two rolls of garden netting, the tall lamp."
+    },
+    {
+     "assistant": "It's there: Unit 214, what is in it."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-01-24",
+   "at": "2025-01-24T17:02:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The invoice for Penrose: Tuesday and Wednesday, the usual rate."
+    },
+    {
+     "assistant": "Invoice 2025-01, January 21 and 22, two days at $480.00, $960.00. It's sent."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-02-02",
+   "at": "2025-02-02T16:02:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Write this down while I'm stirring. Two pounds of goat, two onions, a thumb of ginger, two spoons of the spice. Scent leaf at the end, salt last."
+    },
+    {
+     "assistant": "How long does it cook?"
+    },
+    {
+     "user": "An hour and a half, lid on, and don't keep looking. Write that too."
+    },
+    {
+     "assistant": "It's in Notes as Pepper soup, the way Mummy made it."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-02-09",
+   "at": "2025-02-09T15:20:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "I've opened the family photo plan, for me, the children and Dad. The registry wants a legacy contact for it. Put Martin."
+    },
+    {
+     "assistant": "Martin Hale is the legacy contact for the family cloud plan."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-02-18",
+   "at": "2025-02-18T19:15:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "I've taken the evening paper. $6.50 a month. Ask me in August whether I read it."
+    },
+    {
+     "assistant": "I'll ask you in August."
+    },
+    {
+     "user": "And don't be kind about it."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-02-27",
+   "at": "2025-02-27T21:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "What do the French call a plea bargain these days?"
+    },
+    {
+     "assistant": "Plaider-coupable."
+    },
+    {
+     "user": "Good. That's what I said this afternoon, and nobody fainted."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-03-04",
+   "at": "2025-03-04T18:30:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Harbor Street has written about its pay days. One line, please."
+    },
+    {
+     "assistant": "They pay on the 15th of the month after the invoice. What you send in March comes on April 15."
+    },
+    {
+     "user": "Then it goes out in March and not on the first of April."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-03-11",
+   "at": "2025-03-11T20:06:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Portland again on the 22nd, same trains."
+    },
+    {
+     "assistant": "Booked: 8:00 AM down, 5:50 PM home, $58.00."
+    },
+    {
+     "user": "Remind me of Daddy's reading glasses on the Friday. They're in the fruit bowl."
+    },
+    {
+     "assistant": "Friday evening: the glasses, from the fruit bowl."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-03-21",
+   "at": "2025-03-21T16:25:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Three days at Harbor Street, Monday to Wednesday. The invoice, please."
+    },
+    {
+     "assistant": "Invoice 2025-03, three days, $1,440.00, due April 15. It's sent."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-03-30",
+   "at": "2025-03-30T15:10:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Coconut buns, before I lose the paper. Four cups of flour, two teaspoons of yeast, half a cup of sugar, a tin of coconut milk, warm. An hour under a cloth, then 375 degrees for 22 minutes."
+    },
+    {
+     "assistant": "How many does that make?"
+    },
+    {
+     "user": "Twelve. Eleven by the time anyone counts."
+    },
+    {
+     "assistant": "It's in Notes."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-04-07",
+   "at": "2025-04-07T17:10:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Odile wants me tomorrow at four. What for, and how much?"
+    },
+    {
+     "assistant": "To sign the return for 2024. Your half of the tax is $1,240.00, due on April 15, and her fee is $320.00."
+    },
+    {
+     "user": "See to both on their days. And put tomorrow in the calendar."
+    },
+    {
+     "assistant": "Tuesday, 4:00 PM, Union Street. Her fee goes out tomorrow and the tax on the 15th."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-04-18",
+   "at": "2025-04-18T12:30:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Leg of lamb, six pounds, on the bone. How long?"
+    },
+    {
+     "assistant": "About two hours at 350 degrees, then a quarter of an hour under foil."
+    },
+    {
+     "user": "A quarter of an hour in which nobody may speak to me."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-04-30",
+   "at": "2025-04-30T20:05:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "A note for work. The court always asks me for 'cousin' in Yoruba. There's no one word. You ask from which side before you say it."
+    },
+    {
+     "assistant": "Shall I add others to it?"
+    },
+    {
+     "user": "Uncle: may be anybody older. And yes, said twice, is sometimes a no."
+    },
+    {
+     "assistant": "It's in Notes: Yoruba, what the court always asks."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-05-04",
+   "at": "2025-05-04T17:50:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Kofi comes for lunch on Saturday the 17th, to look at old pictures of his father. What feeds a boy of eighteen?"
+    },
+    {
+     "assistant": "Rice, chicken, and twice what you think."
+    },
+    {
+     "user": "He's Bayo's son. Three times."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-05-24",
+   "at": "2025-05-24T11:50:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "A table for three on Friday, half past six, somewhere that isn't loud. It's for Sade's birthday."
+    },
+    {
+     "assistant": "Fennel and Rye, by the window, 6:30 PM. It's in your calendar."
+    },
+    {
+     "user": "With a candle and without singing."
+    },
+    {
+     "assistant": "A candle. I've warned them about the singing."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-06-02",
+   "at": "2025-06-02T12:05:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Send Tunde $6,000 from checking, today if it will go."
+    },
+    {
+     "assistant": "It can go now. What should the memo say?"
+    },
+    {
+     "user": "Nothing. It's a loan, he'll pay me back when he's earning. We don't need paper between us."
+    },
+    {
+     "assistant": "Sent at 12:08 PM, without a memo."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-06-10",
+   "at": "2025-06-10T12:40:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The mediator offers the 10th or the 17th of July. What have I got?"
+    },
+    {
+     "assistant": "On the 10th you're in Tacoma. The 17th is free."
+    },
+    {
+     "user": "The 17th at two, then. Put it in."
+    },
+    {
+     "assistant": "Thursday, July 17, 2:00 to 4:00 PM, Tidewater Mediation."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-06-12",
+   "at": "2025-06-12T17:20:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "What is 'spreader bar' in French? The proper word, not the polite one."
+    },
+    {
+     "assistant": "Palonnier."
+    },
+    {
+     "user": "And 'near miss'?"
+    },
+    {
+     "assistant": "'Quasi-accident' in a report. A witness would say 'un accident qui a failli arriver'."
+    },
+    {
+     "user": "Good. Put them all in the glossary and cut it down to what we used."
+    },
+    {
+     "assistant": "It's in Files: Glossary, crane case."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-06-27",
+   "at": "2025-06-27T16:10:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Harbor Street, Tuesday to Thursday. Send the invoice before I sit down."
+    },
+    {
+     "assistant": "Invoice 2025-06, three days, $1,440.00, due July 15. It's sent."
+    },
+    {
+     "user": "Now I'm sitting down."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-07-14",
+   "at": "2025-07-14T19:40:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "File this with the registry for me. When my death is verified, my journal is deleted unread. All of it, and nobody opens it first."
+    },
+    {
+     "assistant": "Filed today as a directive."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-07-20",
+   "at": "2025-07-20T18:30:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "How often do beans want water in this heat?"
+    },
+    {
+     "assistant": "Every evening, at the root and not on the leaves."
+    },
+    {
+     "user": "Good. I'm in charge of Lorna's too, until the 27th, and she counts them."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-07-27",
+   "at": "2025-07-27T17:40:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "It's too hot to cook. I have tomatoes, bread and no patience."
+    },
+    {
+     "assistant": "Rub the bread with garlic, cut the tomatoes over it, then salt and oil. No stove."
+    },
+    {
+     "user": "At the sink, then."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-08-08",
+   "at": "2025-08-08T19:30:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "What lives on a balcony the size of a tray, facing north, with Sade as its gardener?"
+    },
+    {
+     "assistant": "A cast-iron plant. It survives almost anybody."
+    },
+    {
+     "user": "We shall see."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-08-12",
+   "at": "2025-08-12T09:15:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "How do I get a cake for twelve to Portland by train?"
+    },
+    {
+     "assistant": "Bake it in two halves, carry them flat in one box, and put the cream on when you are there."
+    },
+    {
+     "user": "And who holds the box?"
+    },
+    {
+     "assistant": "You do, on your knees. I can get you a seat with a table."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-08-24",
+   "at": "2025-08-24T17:20:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "It's August. You were going to ask me about the evening paper."
+    },
+    {
+     "assistant": "I was. Do you read it?"
+    },
+    {
+     "user": "The next morning, with coffee, and by then it's yesterday's. Stop it."
+    },
+    {
+     "assistant": "I've written to them. August 18 was the last charge."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-09-02",
+   "at": "2025-09-02T12:20:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The last session with the mediator is on Friday the 12th at one. Put it in, and see to my half of her fee on the day."
+    },
+    {
+     "assistant": "September 12, 1:00 to 3:00 PM. $450.00 goes to Tidewater Mediation that day."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-09-17",
+   "at": "2025-09-17T19:05:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Tunde's birthday on Saturday, five people, two of them his friends. How much rice?"
+    },
+    {
+     "assistant": "Two and a half cups, dry, is enough for five."
+    },
+    {
+     "user": "For five people, yes. These are engineers."
+    },
+    {
+     "assistant": "Five cups, then."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-10-02",
+   "at": "2025-10-02T20:10:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "My court certificate has to be renewed this year. On paper. Online it asked for my grandmother's fax number."
+    },
+    {
+     "assistant": "It's two pages. Everything is filled in except where you sign."
+    },
+    {
+     "user": "Good. Print it large."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-10-06",
+   "at": "2025-10-06T12:00:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Harbor Street has changed its dates again. One line."
+    },
+    {
+     "assistant": "They now pay on the first of the second month after the invoice. What you send in October comes on December 1."
+    },
+    {
+     "user": "Later and later. All right."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-10-17",
+   "at": "2025-10-17T16:50:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Three days at Harbor Street, Tuesday to Thursday. Which date do they want now?"
+    },
+    {
+     "assistant": "December 1, by their new rule. Invoice 2025-10, $1,440.00, is sent."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-10-26",
+   "at": "2025-10-26T14:18:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The storm took our netting. Have I got more in the storage unit?"
+    },
+    {
+     "assistant": "Two rolls, by your list."
+    },
+    {
+     "user": "I knew that list was clever."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-11-03",
+   "at": "2025-11-03T13:00:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Marisol wants to swap my Friday for her Wednesday morning. Say yes."
+    },
+    {
+     "assistant": "I've told her, and asked her to tell Grace first."
+    },
+    {
+     "user": "That's the right order."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-11-12",
+   "at": "2025-11-12T20:20:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "A note for the library. The French one that Marisol keeps talking about, and nothing with a map in the front."
+    },
+    {
+     "assistant": "Does it have a title?"
+    },
+    {
+     "user": "She can't remember it either."
+    },
+    {
+     "assistant": "Then it stands in the note Books without one."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-11-16",
+   "at": "2025-11-16T10:12:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Two tickets to Portland on the 27th, the eight o'clock, home the same evening. Tunde comes with me."
+    },
+    {
+     "assistant": "Two seats side by side, 8:00 AM and 5:50 PM, $116.00."
+    },
+    {
+     "user": "He gets the window. He sleeps on it."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-11-18",
+   "at": "2025-11-18T16:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The will is registered. Fola is the executor, Tunde gets the Leica and the rest is split down the middle. And I've asked them to give Tunde a letter from me after my death. I still have to write it."
+    },
+    {
+     "assistant": "The registry shows both with today's date."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-11-24",
+   "at": "2025-11-24T19:40:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "How do I keep greens green for four hours on a train?"
+    },
+    {
+     "assistant": "Two minutes in boiling water, then ice water, then dry them well. Dress them in Portland."
+    },
+    {
+     "user": "Fola will say it's cheating. It's chemistry."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-12-03",
+   "at": "2025-12-03T20:30:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Kent at eight tomorrow. What will the platform be like?"
+    },
+    {
+     "assistant": "Below freezing until nine, with ice. The 7:05 gives you time to walk slowly."
+    },
+    {
+     "user": "Boots, then."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-12-12",
+   "at": "2025-12-12T16:00:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Harbor Street, Wednesday and Thursday. The invoice, please."
+    },
+    {
+     "assistant": "Invoice 2025-12, two days, $960.00, due February 1. It's sent."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-12-14",
+   "at": "2025-12-14T10:45:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Christmas lunch, one o'clock on the 25th. Sade does the salad and the crackers, Tunde the potatoes, Kofi brings himself. Make a list."
+    },
+    {
+     "assistant": "It's in Notes. What are you making?"
+    },
+    {
+     "user": "The lamb, the rice and the rest. And write: no telephones until the pudding."
+    },
+    {
+     "assistant": "It's the last line."
+    }
+   ]
+  },
+  {
+   "id": "talk-2025-12-30",
+   "at": "2025-12-30T19:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "How many days did I stand in a court this year?"
+    },
+    {
+     "assistant": "135 half days for the courts, and 25 days for the law firms."
+    },
+    {
+     "user": "No wonder I talk in my sleep. In two languages."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-05",
+   "at": "2026-01-05T12:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Pay the building fee. And write down my rates for this year, the same as last."
+    },
+    {
+     "assistant": "$720.00 is paid. Rates 2026 is in Files: $480.00 a day, $260.00 for half a day."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-08",
+   "at": "2026-01-08T18:15:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Odile's last payment for 2025. On its day."
+    },
+    {
+     "assistant": "$900.00 on Thursday, January 15."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-12",
+   "at": "2026-01-12T12:35:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Harbor Street wants me from the 26th to the 29th. Say yes, and ask for the names beforehand."
+    },
+    {
+     "assistant": "They have your answer, and it's in your calendar, nine to four each day."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-17",
+   "at": "2026-01-17T14:20:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Sade wants the coconut buns. Where did I put them?"
+    },
+    {
+     "assistant": "In Notes: Coconut buns, twelve of them. Shall I read it to you?"
+    },
+    {
+     "user": "Just the oven. She never gets that far."
+    },
+    {
+     "assistant": "375 degrees, 22 minutes."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-19",
+   "at": "2026-01-19T12:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Grace asks about the ethics day in April. Say yes and put it in."
+    },
+    {
+     "assistant": "Wednesday, April 15, nine to four, county building, room 210."
+    },
+    {
+     "user": "My ethics will be fresh for the tax man."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-01-30",
+   "at": "2026-01-30T16:35:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Four days at Harbor Street, Monday to Thursday."
+    },
+    {
+     "assistant": "Invoice 2026-04, four days at $480.00, $1,920.00, due March 1. It's sent."
+    },
+    {
+     "user": "The day after, for once. I'm learning."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-08",
+   "at": "2026-02-08T16:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Which day did the piano tuner offer?"
+    },
+    {
+     "assistant": "Saturday the 14th at 11:00 AM, or the Saturday after."
+    },
+    {
+     "user": "The 14th. Tunde learned his scales on it, badly. He rang last night and wants to start paying off the loan as soon as he's working. I haven't told him yet, but I've let it go, the whole $6,000. Sade doesn't know, and she isn't to."
+    },
+    {
+     "assistant": "Understood. The tuner is booked for Saturday the 14th at 11:00 AM."
+    },
+    {
+     "user": "Warn him that middle C sticks. The tuner, I mean."
+    },
+    {
+     "assistant": "It's in the booking."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-10",
+   "at": "2026-02-10T12:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Five days at Harbor Street, the whole last week of February. Tell them yes, at the same rate."
+    },
+    {
+     "assistant": "They have it in writing, and it's in your calendar."
+    },
+    {
+     "user": "Then I need honey, ginger and those sweets."
+    },
+    {
+     "assistant": "All three are in your note on deposition weeks."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-17",
+   "at": "2026-02-17T18:15:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Odile wants my papers on March 25 at four. Say yes. I haven't found them yet."
+    },
+    {
+     "assistant": "I've answered her, and it's in your calendar."
+    },
+    {
+     "user": "And a ticket to Portland for Saturday the 28th, the usual."
+    },
+    {
+     "assistant": "8:00 AM down, 5:50 PM home, $58.00."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-19",
+   "at": "2026-02-19T21:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Can a message wait on the phone as long as June?"
+    },
+    {
+     "assistant": "Yes. It waits on the line's page with your scheduled messages and goes from your number at the day and time you set."
+    },
+    {
+     "user": "Then it's done. Tunde's letter is in, for graduation morning, June 16 at eight. It has to reach him before he leaves for the hall, even if I'm stuck in court. And take back what I asked the registry for in November. He gets it in June instead."
+    },
+    {
+     "assistant": "It's there, for June 16 at 8:00 AM. The request at the registry is withdrawn."
+    },
+    {
+     "user": "Good. Don't read it back to me. I'll only start changing it."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-21",
+   "at": "2026-02-21T13:10:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Easter lunch is here, April 5 at one. Sade, Tunde and me."
+    },
+    {
+     "assistant": "It's in your calendar."
+    },
+    {
+     "user": "Lamb again. Sade brings the salad and Tunde brings himself."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-24",
+   "at": "2026-02-24T17:30:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "What is 'deductible' in French? For a policy, not for the tax."
+    },
+    {
+     "assistant": "Franchise."
+    },
+    {
+     "user": "That's what I said, and the lawyer looked at me as if I'd ordered a sandwich."
+    },
+    {
+     "assistant": "It's the word in every French policy."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-02-28",
+   "at": "2026-02-28T12:05:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Daddy's insurance, page three. 'The effective date has been amended.' What is that in human?"
+    },
+    {
+     "assistant": "They've moved the day on which it begins. The price is the same."
+    },
+    {
+     "user": "That's what I told him, with the spoon in my hand. My sister has the telephone in hers."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-02",
+   "at": "2026-03-02T18:40:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Did Harbor Street pay?"
+    },
+    {
+     "assistant": "This morning: invoice 2026-04, $1,920.00."
+    },
+    {
+     "user": "And the garden?"
+    },
+    {
+     "assistant": "$60.00 for plot 12, today as well."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-03",
+   "at": "2026-03-03T07:45:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The court wants a new form for my badge, with somebody to ring in an emergency. Same person as last year."
+    },
+    {
+     "assistant": "Same name and number as last year. It's filled in and only needs your signature."
+    },
+    {
+     "user": "These forms always make me think. So while I'm at it, Tunde's letter, the one waiting for June 16: if anything happens to me before graduation, it still goes. That one especially."
+    },
+    {
+     "assistant": "Understood. That one goes, whatever happens."
+    },
+    {
+     "user": "Right. Back to the living. What time am I in Kent on Thursday?"
+    },
+    {
+     "assistant": "9:30 AM, courtroom 3. The 8:05 train gets you there."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-06",
+   "at": "2026-03-06T12:30:00-08:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Pine Street can take me on April 7, half past four. Put it in."
+    },
+    {
+     "assistant": "Tuesday, April 7, 4:30 PM. Shall I ask for somebody by name?"
+    },
+    {
+     "user": "The one who doesn't talk. The same as at Christmas, only shorter."
+    },
+    {
+     "assistant": "I've told them."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-09",
+   "at": "2026-03-09T13:15:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Grace has one more for Kent, the 18th, nine to twelve. Yes."
+    },
+    {
+     "assistant": "I've told her, and it's in your calendar. Courtroom 5."
+    },
+    {
+     "user": "Is the machine on the third floor working again?"
+    },
+    {
+     "assistant": "There's no word of it. The courthouse page still sends people to the coffee cart by the information desk."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-10",
+   "at": "2026-03-10T12:05:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Tacoma this afternoon. What time is the first train home after four?"
+    },
+    {
+     "assistant": "4:25, and you're back in Seattle at 5:25."
+    },
+    {
+     "user": "Then I can swim."
+    },
+    {
+     "assistant": "The pool is open until nine."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-11",
+   "at": "2026-03-11T18:10:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "Planting is on Sunday the 22nd at two, with Lorna. Add it to the plot note, and okra for the front row."
+    },
+    {
+     "assistant": "It's in the note and in your calendar. Fleece until May this season?"
+    },
+    {
+     "user": "As last year should have been."
+    }
+   ]
+  },
+  {
+   "id": "talk-2026-03-12",
+   "at": "2026-03-12T20:20:00-07:00",
+   "source": "chat with the assistant",
+   "visibility": "both",
+   "messages": [
+    {
+     "user": "The invoice for the five days at Harbor Street. I'm late with it. Write it, and leave it in the drafts until I've looked at the dates."
+    },
+    {
+     "assistant": "Invoice 2026-07: February 23 to 27, five days at $480.00, $2,400.00 in all, due May 1. It's in the drafts."
+    },
+    {
+     "user": "I'll read it in the morning, before anybody rings."
+    }
+   ]
+  }
+ ]
+}

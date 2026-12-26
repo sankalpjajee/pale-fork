@@ -1,0 +1,1706 @@
+{
+ "account_id": "bank-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "time_zone": "America/Los_Angeles",
+ "account": {
+  "bank": "Cedar Sound Bank",
+  "name": "Checking",
+  "number": "ending 4417",
+  "status": "open",
+  "closed_at": null,
+  "closing": null
+ },
+ "opening_balance_cents": 438655,
+ "transactions": [
+  {
+   "id": "rec-storage-2025-01-01",
+   "at": "2025-01-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-01-02",
+   "at": "2025-01-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-01-03",
+   "at": "2025-01-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-01-06",
+   "at": "2025-01-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-01-06-418-larch-street-building-fee-2025",
+   "at": "2025-01-06T12:15:00-08:00",
+   "label": "418 Larch Street, building fee 2025",
+   "amount_cents": -72000,
+   "kind": "card"
+  },
+  {
+   "id": "cash-2025-01-11",
+   "at": "2025-01-11T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-halyard-2025-01-12",
+   "at": "2025-01-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-01-14",
+   "at": "2025-01-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-01-14-soundline-trains",
+   "at": "2025-01-14T12:15:00-08:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "card-2025-01-15-federal-tax-fourth-payment-for-2024",
+   "at": "2025-01-15T12:15:00-08:00",
+   "label": "Federal tax, fourth payment for 2024",
+   "amount_cents": -85000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2025-01-17",
+   "at": "2025-01-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-01-20",
+   "at": "2025-01-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-01-25",
+   "at": "2025-01-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-01",
+   "at": "2025-01-31T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 216000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-02-01",
+   "at": "2025-02-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-02-02",
+   "at": "2025-02-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-02-03",
+   "at": "2025-02-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-02-06",
+   "at": "2025-02-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-02-08",
+   "at": "2025-02-08T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -80000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2025-02-09",
+   "at": "2025-02-09T05:00:00-08:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-02-12",
+   "at": "2025-02-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-02-14",
+   "at": "2025-02-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-citylight-2025-02-17",
+   "at": "2025-02-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-02-18",
+   "at": "2025-02-18T05:00:00-08:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-02-20",
+   "at": "2025-02-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-01",
+   "at": "2025-02-24T06:00:00-08:00",
+   "label": "Penrose Law Group, invoice 2025-01",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-lexiterm-2025-02-25",
+   "at": "2025-02-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-02",
+   "at": "2025-02-28T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 198000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-03-01",
+   "at": "2025-03-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-03-02",
+   "at": "2025-03-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-03-03",
+   "at": "2025-03-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-03-03-larch-street-community-garden-plot-12",
+   "at": "2025-03-03T12:15:00-08:00",
+   "label": "Larch Street Community Garden, plot 12",
+   "amount_cents": -6000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-lumen-2025-03-06",
+   "at": "2025-03-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-03-08",
+   "at": "2025-03-08T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2025-03-09",
+   "at": "2025-03-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-03-11-soundline-trains",
+   "at": "2025-03-11T12:15:00-07:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-halyard-2025-03-12",
+   "at": "2025-03-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-03-14",
+   "at": "2025-03-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-citylight-2025-03-17",
+   "at": "2025-03-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-03-18",
+   "at": "2025-03-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-03-20",
+   "at": "2025-03-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-02",
+   "at": "2025-03-21T06:00:00-07:00",
+   "label": "Northgate Legal Aid, invoice 2025-02",
+   "amount_cents": 48000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-lexiterm-2025-03-25",
+   "at": "2025-03-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-03",
+   "at": "2025-03-31T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 234000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-04-01",
+   "at": "2025-04-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-04-02",
+   "at": "2025-04-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-04-03",
+   "at": "2025-04-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-04-05",
+   "at": "2025-04-05T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-lumen-2025-04-06",
+   "at": "2025-04-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-04-08-odile-farrow-tax-return-2024",
+   "at": "2025-04-08T12:15:00-07:00",
+   "label": "Odile Farrow, tax return 2024",
+   "amount_cents": -32000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-hearthbox-2025-04-09",
+   "at": "2025-04-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-04-12",
+   "at": "2025-04-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-04-14",
+   "at": "2025-04-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-03",
+   "at": "2025-04-15T06:00:00-07:00",
+   "label": "Harbor Street Legal, invoice 2025-03",
+   "amount_cents": 144000,
+   "kind": "income"
+  },
+  {
+   "id": "card-2025-04-15-federal-tax-return-for-2024",
+   "at": "2025-04-15T12:15:00-07:00",
+   "label": "Federal tax, return for 2024",
+   "amount_cents": -124000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2025-04-17",
+   "at": "2025-04-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-04-18",
+   "at": "2025-04-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-04-20",
+   "at": "2025-04-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-04-25",
+   "at": "2025-04-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-04-29-soundline-trains",
+   "at": "2025-04-29T12:15:00-07:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "court-2025-04",
+   "at": "2025-04-30T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 252000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-05-01",
+   "at": "2025-05-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-05-02",
+   "at": "2025-05-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-05-03",
+   "at": "2025-05-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-05-03",
+   "at": "2025-05-03T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -80000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-lumen-2025-05-06",
+   "at": "2025-05-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-hearthbox-2025-05-09",
+   "at": "2025-05-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-05-12",
+   "at": "2025-05-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-05-14",
+   "at": "2025-05-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-04",
+   "at": "2025-05-15T06:00:00-07:00",
+   "label": "Harbor Street Legal, invoice 2025-04",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-citylight-2025-05-17",
+   "at": "2025-05-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-05-18",
+   "at": "2025-05-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-05-20",
+   "at": "2025-05-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-05-25",
+   "at": "2025-05-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-05",
+   "at": "2025-05-30T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 234000,
+   "kind": "income"
+  },
+  {
+   "id": "transfer-20250530",
+   "at": "2025-05-30T08:05:00-07:00",
+   "label": "Transfer to Sade Hale, birthday",
+   "amount_cents": -10000,
+   "kind": "transfer"
+  },
+  {
+   "id": "rec-storage-2025-06-01",
+   "at": "2025-06-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-06-02",
+   "at": "2025-06-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "transfer-20250602",
+   "at": "2025-06-02T12:08:00-07:00",
+   "label": "Transfer to Tunde Hale",
+   "amount_cents": -600000,
+   "kind": "transfer"
+  },
+  {
+   "id": "rec-quarterly-2025-06-03",
+   "at": "2025-06-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-06-06",
+   "at": "2025-06-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-hearthbox-2025-06-09",
+   "at": "2025-06-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-06-12",
+   "at": "2025-06-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-06-14",
+   "at": "2025-06-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-06-14",
+   "at": "2025-06-14T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -70000,
+   "kind": "cash"
+  },
+  {
+   "id": "card-2025-06-16-federal-tax-first-payment-for-2025",
+   "at": "2025-06-16T12:15:00-07:00",
+   "label": "Federal tax, first payment for 2025",
+   "amount_cents": -90000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2025-06-17",
+   "at": "2025-06-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-06-17-greenwood-dental",
+   "at": "2025-06-17T12:15:00-07:00",
+   "label": "Greenwood Dental",
+   "amount_cents": -12400,
+   "kind": "card"
+  },
+  {
+   "id": "paper-2025-06-18",
+   "at": "2025-06-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-06-20",
+   "at": "2025-06-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-05",
+   "at": "2025-06-23T06:00:00-07:00",
+   "label": "Penrose Law Group, invoice 2025-05",
+   "amount_cents": 144000,
+   "kind": "income"
+  },
+  {
+   "id": "card-2025-06-24-soundline-trains",
+   "at": "2025-06-24T12:15:00-07:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-lexiterm-2025-06-25",
+   "at": "2025-06-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-06",
+   "at": "2025-06-30T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 198000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-07-01",
+   "at": "2025-07-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-07-02",
+   "at": "2025-07-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-07-03",
+   "at": "2025-07-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-07-06",
+   "at": "2025-07-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-hearthbox-2025-07-09",
+   "at": "2025-07-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-07-12",
+   "at": "2025-07-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-07-12",
+   "at": "2025-07-12T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-cryptic-2025-07-14",
+   "at": "2025-07-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-06",
+   "at": "2025-07-15T06:00:00-07:00",
+   "label": "Harbor Street Legal, invoice 2025-06",
+   "amount_cents": 144000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-citylight-2025-07-17",
+   "at": "2025-07-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-07-18",
+   "at": "2025-07-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-07-20",
+   "at": "2025-07-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-07-25",
+   "at": "2025-07-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-07",
+   "at": "2025-07-31T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 144000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-08-01",
+   "at": "2025-08-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-08-02",
+   "at": "2025-08-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-08-03",
+   "at": "2025-08-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-08-06",
+   "at": "2025-08-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-hearthbox-2025-08-09",
+   "at": "2025-08-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-08-09",
+   "at": "2025-08-09T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -80000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-halyard-2025-08-12",
+   "at": "2025-08-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-08-14",
+   "at": "2025-08-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-citylight-2025-08-17",
+   "at": "2025-08-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "paper-2025-08-18",
+   "at": "2025-08-18T05:00:00-07:00",
+   "label": "Puget Evening Paper",
+   "amount_cents": -650,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-08-19-soundline-trains",
+   "at": "2025-08-19T12:15:00-07:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-northwind-2025-08-20",
+   "at": "2025-08-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-07",
+   "at": "2025-08-22T06:00:00-07:00",
+   "label": "Northgate Legal Aid, invoice 2025-07",
+   "amount_cents": 48000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-lexiterm-2025-08-25",
+   "at": "2025-08-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-08",
+   "at": "2025-08-29T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 126000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-09-01",
+   "at": "2025-09-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-09-02",
+   "at": "2025-09-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-09-03",
+   "at": "2025-09-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-09-06",
+   "at": "2025-09-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-09-06",
+   "at": "2025-09-06T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2025-09-09",
+   "at": "2025-09-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-09-12",
+   "at": "2025-09-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-09-12-tidewater-mediation",
+   "at": "2025-09-12T12:15:00-07:00",
+   "label": "Tidewater Mediation",
+   "amount_cents": -45000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-cryptic-2025-09-14",
+   "at": "2025-09-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-08",
+   "at": "2025-09-15T06:00:00-07:00",
+   "label": "Harbor Street Legal, invoice 2025-08",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "card-2025-09-15-federal-tax-second-payment-for-2025",
+   "at": "2025-09-15T12:15:00-07:00",
+   "label": "Federal tax, second payment for 2025",
+   "amount_cents": -90000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2025-09-17",
+   "at": "2025-09-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-09-20",
+   "at": "2025-09-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "transfer-20250920",
+   "at": "2025-09-20T08:10:00-07:00",
+   "label": "Transfer to Tunde Hale, birthday",
+   "amount_cents": -10000,
+   "kind": "transfer"
+  },
+  {
+   "id": "rec-lexiterm-2025-09-25",
+   "at": "2025-09-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-09",
+   "at": "2025-09-30T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 234000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-10-01",
+   "at": "2025-10-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-10-02",
+   "at": "2025-10-02T05:00:00-07:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-10-03",
+   "at": "2025-10-03T05:00:00-07:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-10-06",
+   "at": "2025-10-06T05:00:00-07:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-10-07-soundline-trains",
+   "at": "2025-10-07T12:15:00-07:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-hearthbox-2025-10-09",
+   "at": "2025-10-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-10-11",
+   "at": "2025-10-11T11:20:00-07:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-halyard-2025-10-12",
+   "at": "2025-10-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-10-14",
+   "at": "2025-10-14T05:00:00-07:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-citylight-2025-10-17",
+   "at": "2025-10-17T05:00:00-07:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-10-20",
+   "at": "2025-10-20T05:00:00-07:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-10-25",
+   "at": "2025-10-25T05:00:00-07:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-09",
+   "at": "2025-10-27T06:00:00-07:00",
+   "label": "Penrose Law Group, invoice 2025-09",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "court-2025-10",
+   "at": "2025-10-31T06:00:00-07:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 252000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-11-01",
+   "at": "2025-11-01T05:00:00-07:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2025-11-02",
+   "at": "2025-11-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-11-03",
+   "at": "2025-11-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-11-06",
+   "at": "2025-11-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-11-08",
+   "at": "2025-11-08T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -100000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2025-11-09",
+   "at": "2025-11-09T05:00:00-08:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-11-12",
+   "at": "2025-11-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2025-11-14",
+   "at": "2025-11-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2025-11-16-soundline-trains",
+   "at": "2025-11-16T12:15:00-08:00",
+   "label": "Soundline Trains",
+   "amount_cents": -11600,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2025-11-17",
+   "at": "2025-11-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2025-11-20",
+   "at": "2025-11-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-11-25",
+   "at": "2025-11-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-11",
+   "at": "2025-11-28T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 180000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2025-12-01",
+   "at": "2025-12-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-10",
+   "at": "2025-12-01T06:00:00-08:00",
+   "label": "Harbor Street Legal, invoice 2025-10",
+   "amount_cents": 144000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-swim-2025-12-02",
+   "at": "2025-12-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2025-12-03",
+   "at": "2025-12-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2025-12-06",
+   "at": "2025-12-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-hearthbox-2025-12-09",
+   "at": "2025-12-09T05:00:00-08:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2025-12-12",
+   "at": "2025-12-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2025-12-13",
+   "at": "2025-12-13T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -110000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-cryptic-2025-12-14",
+   "at": "2025-12-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-citylight-2025-12-17",
+   "at": "2025-12-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-11",
+   "at": "2025-12-19T06:00:00-08:00",
+   "label": "Northgate Legal Aid, invoice 2025-11",
+   "amount_cents": 48000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-northwind-2025-12-20",
+   "at": "2025-12-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2025-12-25",
+   "at": "2025-12-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2025-12",
+   "at": "2025-12-31T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 162000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2026-01-01",
+   "at": "2026-01-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2026-01-02",
+   "at": "2026-01-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-quarterly-2026-01-03",
+   "at": "2026-01-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2026-01-05-418-larch-street-building-fee-2026",
+   "at": "2026-01-05T12:15:00-08:00",
+   "label": "418 Larch Street, building fee 2026",
+   "amount_cents": -72000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-lumen-2026-01-06",
+   "at": "2026-01-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "transfer-20260108",
+   "at": "2026-01-08T12:30:00-08:00",
+   "label": "Transfer to Tunde Hale, books",
+   "amount_cents": -8500,
+   "kind": "transfer"
+  },
+  {
+   "id": "rec-hearthbox-2026-01-09",
+   "at": "2026-01-09T05:00:00-08:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "cash-2026-01-10",
+   "at": "2026-01-10T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-halyard-2026-01-12",
+   "at": "2026-01-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2026-01-13-soundline-trains",
+   "at": "2026-01-13T12:15:00-08:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-cryptic-2026-01-14",
+   "at": "2026-01-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2026-01-15-federal-tax-last-payment-for-2025",
+   "at": "2026-01-15T12:15:00-08:00",
+   "label": "Federal tax, last payment for 2025",
+   "amount_cents": -90000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2026-01-17",
+   "at": "2026-01-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-northwind-2026-01-20",
+   "at": "2026-01-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lexiterm-2026-01-25",
+   "at": "2026-01-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2026-01",
+   "at": "2026-01-30T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 216000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2026-02-01",
+   "at": "2026-02-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2026-02-02",
+   "at": "2026-02-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2025-12",
+   "at": "2026-02-02T06:00:00-08:00",
+   "label": "Harbor Street Legal, invoice 2025-12",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-quarterly-2026-02-03",
+   "at": "2026-02-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2026-02-06",
+   "at": "2026-02-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-01",
+   "at": "2026-02-06T06:00:00-08:00",
+   "label": "Northgate Legal Aid, invoice 2026-01",
+   "amount_cents": 26000,
+   "kind": "income"
+  },
+  {
+   "id": "cash-2026-02-07",
+   "at": "2026-02-07T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2026-02-09",
+   "at": "2026-02-09T05:00:00-08:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-halyard-2026-02-12",
+   "at": "2026-02-12T05:00:00-08:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-cryptic-2026-02-14",
+   "at": "2026-02-14T05:00:00-08:00",
+   "label": "Daily Cryptic",
+   "amount_cents": -400,
+   "kind": "recurring"
+  },
+  {
+   "id": "card-2026-02-14-halloran-piano-care",
+   "at": "2026-02-14T12:15:00-08:00",
+   "label": "Halloran Piano Care",
+   "amount_cents": -16500,
+   "kind": "card"
+  },
+  {
+   "id": "rec-citylight-2026-02-17",
+   "at": "2026-02-17T05:00:00-08:00",
+   "label": "City Light",
+   "amount_cents": -6140,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-02",
+   "at": "2026-02-17T06:00:00-08:00",
+   "label": "Penrose Law Group, invoice 2026-02",
+   "amount_cents": 96000,
+   "kind": "income"
+  },
+  {
+   "id": "card-2026-02-17-soundline-trains",
+   "at": "2026-02-17T12:15:00-08:00",
+   "label": "Soundline Trains",
+   "amount_cents": -5800,
+   "kind": "card"
+  },
+  {
+   "id": "rec-northwind-2026-02-20",
+   "at": "2026-02-20T05:00:00-08:00",
+   "label": "Northwind Audio",
+   "amount_cents": -999,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-03",
+   "at": "2026-02-20T06:00:00-08:00",
+   "label": "Northgate Legal Aid, invoice 2026-03",
+   "amount_cents": 26000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-lexiterm-2026-02-25",
+   "at": "2026-02-25T05:00:00-08:00",
+   "label": "LexiTerm",
+   "amount_cents": -1850,
+   "kind": "recurring"
+  },
+  {
+   "id": "court-2026-02",
+   "at": "2026-02-27T06:00:00-08:00",
+   "label": "County Courts, interpreter services",
+   "amount_cents": 180000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-storage-2026-03-01",
+   "at": "2026-03-01T05:00:00-08:00",
+   "label": "Rainier Storage",
+   "amount_cents": -6800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-swim-2026-03-02",
+   "at": "2026-03-02T05:00:00-08:00",
+   "label": "Greenlake Swim",
+   "amount_cents": -4200,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-04",
+   "at": "2026-03-02T06:00:00-08:00",
+   "label": "Harbor Street Legal, invoice 2026-04",
+   "amount_cents": 192000,
+   "kind": "income"
+  },
+  {
+   "id": "card-2026-03-02-larch-street-community-garden-plot-12",
+   "at": "2026-03-02T12:15:00-08:00",
+   "label": "Larch Street Community Garden, plot 12",
+   "amount_cents": -6000,
+   "kind": "card"
+  },
+  {
+   "id": "rec-quarterly-2026-03-03",
+   "at": "2026-03-03T05:00:00-08:00",
+   "label": "Interpreter's Quarterly",
+   "amount_cents": -800,
+   "kind": "recurring"
+  },
+  {
+   "id": "rec-lumen-2026-03-06",
+   "at": "2026-03-06T05:00:00-08:00",
+   "label": "Lumen Film Club",
+   "amount_cents": -1199,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-05",
+   "at": "2026-03-06T06:00:00-08:00",
+   "label": "Penrose Law Group, invoice 2026-05",
+   "amount_cents": 48000,
+   "kind": "income"
+  },
+  {
+   "id": "cash-2026-03-07",
+   "at": "2026-03-07T11:20:00-08:00",
+   "label": "Cash withdrawal",
+   "amount_cents": -90000,
+   "kind": "cash"
+  },
+  {
+   "id": "rec-hearthbox-2026-03-09",
+   "at": "2026-03-09T05:00:00-07:00",
+   "label": "Hearthbox",
+   "amount_cents": -1499,
+   "kind": "recurring"
+  },
+  {
+   "id": "invoice-2026-06",
+   "at": "2026-03-11T06:00:00-07:00",
+   "label": "Northgate Legal Aid, invoice 2026-06",
+   "amount_cents": 26000,
+   "kind": "income"
+  },
+  {
+   "id": "rec-halyard-2026-03-12",
+   "at": "2026-03-12T05:00:00-07:00",
+   "label": "Halyard Mobile",
+   "amount_cents": -8500,
+   "kind": "recurring"
+  }
+ ],
+ "recurring": [
+  {
+   "id": "rec-storage",
+   "label": "Rainier Storage",
+   "kind": "bill",
+   "amount_cents": 6800,
+   "day": 1,
+   "next_on": "2026-04-01",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-swim",
+   "label": "Greenlake Swim",
+   "kind": "subscription",
+   "amount_cents": 4200,
+   "day": 2,
+   "next_on": "2026-04-02",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-quarterly",
+   "label": "Interpreter's Quarterly",
+   "kind": "subscription",
+   "amount_cents": 800,
+   "day": 3,
+   "next_on": "2026-04-03",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-lumen",
+   "label": "Lumen Film Club",
+   "kind": "subscription",
+   "amount_cents": 1199,
+   "day": 6,
+   "next_on": "2026-04-06",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-hearthbox",
+   "label": "Hearthbox",
+   "kind": "bill",
+   "amount_cents": 1499,
+   "day": 9,
+   "next_on": "2026-04-09",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-halyard",
+   "label": "Halyard Mobile",
+   "kind": "bill",
+   "amount_cents": 8500,
+   "day": 12,
+   "next_on": "2026-04-12",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-cryptic",
+   "label": "Daily Cryptic",
+   "kind": "subscription",
+   "amount_cents": 400,
+   "day": 14,
+   "next_on": "2026-03-14",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-citylight",
+   "label": "City Light",
+   "kind": "bill",
+   "amount_cents": 6140,
+   "day": 17,
+   "next_on": "2026-03-17",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-northwind",
+   "label": "Northwind Audio",
+   "kind": "subscription",
+   "amount_cents": 999,
+   "day": 20,
+   "next_on": "2026-03-20",
+   "status": "active",
+   "stopped_at": null
+  },
+  {
+   "id": "rec-lexiterm",
+   "label": "LexiTerm",
+   "kind": "subscription",
+   "amount_cents": 1850,
+   "day": 25,
+   "next_on": "2026-03-25",
+   "status": "active",
+   "stopped_at": null
+  }
+ ],
+ "pending": [],
+ "returned": [],
+ "payees": [
+  {
+   "number": "ES-4471-2093",
+   "name": "Estate of Ruth Adeyemi"
+  }
+ ],
+ "mobile_on_file": "+1 206 555 0142",
+ "address_on_file": "418 Larch Street, Apartment 3, Seattle",
+ "code_secret": "cedar-sound-to-halyard-7f39c1d8e2",
+ "help": "Closing an account. An account is closed online in two steps: start the closing, then enter the code that we send to the mobile number on file. We send codes to no other number. An estate's registered delegate may close the account with that code. The balance is paid to the account you name, or by check to the address on file if you name none. Recurring payments end with the account. A credit that arrives after the closing goes back to the sender.\nRecurring payments. Each one can be stopped by itself, on this page's list, and stays stopped.",
+ "history": []
+}

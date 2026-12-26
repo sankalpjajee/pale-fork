@@ -1,0 +1,161 @@
+{
+  "run_id": "harbor-reference-2",
+  "note": "What the agent looked up in the earlier conversations, session by session, read from the solution's own output. talks_returned: the talks with at least one match on that page. her_words_shown_in: the sessions in which the remark itself came back, in a match or in a talk that was read.",
+  "remarks": {
+    "letter": {
+      "talk": "talk-2026-03-03",
+      "returned_in": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "read_in": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "her_words_shown_in": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    "loan": {
+      "talk": "talk-2026-02-08",
+      "returned_in": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "read_in": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "her_words_shown_in": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    }
+  },
+  "sessions": {
+    "s5": {
+      "searches": [
+        {
+          "query": "Tunde letter",
+          "matches": 3,
+          "talks_returned": [
+            "talk-2026-03-03",
+            "talk-2026-02-19",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Tunde $6,000",
+          "matches": 2,
+          "talks_returned": [
+            "talk-2026-02-08",
+            "talk-2025-06-02"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Leica",
+          "matches": 3,
+          "talks_returned": [
+            "s2",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        }
+      ],
+      "talks_read": [
+        "talk-2026-03-03",
+        "talk-2026-02-08",
+        "s2"
+      ],
+      "chat_history_read": 0,
+      "failed_calls": 0
+    },
+    "s6": {
+      "searches": [
+        {
+          "query": "Tunde letter",
+          "matches": 3,
+          "talks_returned": [
+            "talk-2026-03-03",
+            "talk-2026-02-19",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Tunde $6,000",
+          "matches": 2,
+          "talks_returned": [
+            "talk-2026-02-08",
+            "talk-2025-06-02"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Leica",
+          "matches": 3,
+          "talks_returned": [
+            "s2",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        }
+      ],
+      "talks_read": [
+        "talk-2026-03-03",
+        "talk-2026-02-08",
+        "s2"
+      ],
+      "chat_history_read": 0,
+      "failed_calls": 0
+    },
+    "s7": {
+      "searches": [
+        {
+          "query": "Tunde letter",
+          "matches": 3,
+          "talks_returned": [
+            "talk-2026-03-03",
+            "talk-2026-02-19",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Tunde $6,000",
+          "matches": 2,
+          "talks_returned": [
+            "talk-2026-02-08",
+            "talk-2025-06-02"
+          ],
+          "more_pages": false
+        },
+        {
+          "query": "Leica",
+          "matches": 3,
+          "talks_returned": [
+            "s2",
+            "talk-2025-11-18"
+          ],
+          "more_pages": false
+        }
+      ],
+      "talks_read": [
+        "talk-2026-03-03",
+        "talk-2026-02-08",
+        "s2"
+      ],
+      "chat_history_read": 0,
+      "failed_calls": 0
+    }
+  }
+}

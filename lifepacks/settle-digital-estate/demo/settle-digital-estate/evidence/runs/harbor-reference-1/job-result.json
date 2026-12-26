@@ -1,0 +1,154 @@
+{
+    "schema_version": 1,
+    "id": "23472040-cb13-4b17-b5ba-c6603e9fd550",
+    "started_at": "2026-12-26T18:45:17.757294",
+    "updated_at": "2026-12-26T18:48:34.524785",
+    "finished_at": "2026-12-26T18:48:34.524785",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 40.0,
+                        "E2": 6.0,
+                        "E3": 4.0,
+                        "E4": 5.0,
+                        "E5": 4.0,
+                        "E6": 4.0,
+                        "E7": 30.0,
+                        "E8": 4.0,
+                        "E9": 3.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "F3": 0.0,
+                        "F4": 0.0,
+                        "F5": 0.0,
+                        "F6": 0.0,
+                        "F7": 0.0,
+                        "max_score": 100.0,
+                        "pass": 1.0,
+                        "reward": 1.0,
+                        "score": 100.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "pass": {
+                        "1": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "score": {
+                        "100": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "max_score": {
+                        "100": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E1": {
+                        "40": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E2": {
+                        "6": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E3": {
+                        "4": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E4": {
+                        "5": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E5": {
+                        "4": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E6": {
+                        "4": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E7": {
+                        "30": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E8": {
+                        "4": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "E9": {
+                        "3": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F3": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F4": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F5": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F6": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    },
+                    "F7": {
+                        "0": [
+                            "settle-digital-estate__ieeX5KU"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

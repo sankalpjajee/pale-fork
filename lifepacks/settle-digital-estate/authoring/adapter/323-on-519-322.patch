@@ -1,0 +1,275 @@
+diff --git a/scripts/lifepack/README.md b/scripts/lifepack/README.md
+index a7fe7feb..14865c7a 100644
+--- a/scripts/lifepack/README.md
++++ b/scripts/lifepack/README.md
+@@ -12,7 +12,7 @@ Harbor multi-step directory (build product, not committed)
+ run records  -->  demo/<task-id>/evidence/ in the package
+ ```
+ 
+-**Status: experimental adapter 0.2.2.** This is a runnable format example, not an accepted benchmark task or a project-wide evaluation protocol. It does not accept or complete Task proposal #177. The earlier 0.2 adapter was tried on one task ([`examples/lifepacks/offer-start-date`](../../examples/lifepacks/offer-start-date/README.md)) with Harbor 0.27.0: the reference solution, a do-nothing agent, the isolation probe, and Gemini CLI with `gemini-4-carbon`. The field names below are versioned, adapter-specific choices; LifePack 1.0 does not prescribe them. Unsupported capabilities continue to fail explicitly.
++**Status: experimental adapter 0.3.0.** This is a runnable format example, not an accepted benchmark task or a project-wide evaluation protocol. It does not accept or complete Task proposal #177. The earlier 0.2 adapter was tried on one task ([`examples/lifepacks/offer-start-date`](../../examples/lifepacks/offer-start-date/README.md)) with Harbor 0.27.0: the reference solution, a do-nothing agent, the isolation probe, and Gemini CLI with `gemini-4-carbon`. The field names below are versioned, adapter-specific choices; LifePack 1.0 does not prescribe them. Unsupported capabilities continue to fail explicitly.
+ 
+ ## Commands
+ 
+@@ -40,6 +40,8 @@ node scripts/lifepack/manifest.cjs <package> [--check]
+ 
+ `local-run.cjs` follows Harbor's order (image build step, then for each step: copy `workdir/`, run `setup.sh`, run the agent, take the snapshot, run the verifier) with plain processes under one account. It checks the task files. It is not evidence of a Harbor run and it has no isolation.
+ 
++`--hinted` adds a hint to each session's system instructions. Use `tests/hints/<session-id>.md` for session-specific hints; only the matching session receives that file. The older `tests/hints.md` remains supported as a global hint for every session. Do not provide both forms in one task. Hint files are included in package integrity checks but are never copied into the agent or verifier workdir.
++
+ ## Reproducible inputs
+ 
+ Before writing or replacing an output directory, the builder checks the package's complete file index and the content snapshots of the adapter, Core and Apps. Each dependency records an exact source commit and a SHA-256 snapshot covering the actual copied inputs. A different checkout is allowed only when those bytes and executable bits still match. A mismatch stops the build; `--force` does not bypass verification.
+@@ -59,11 +61,12 @@ After a deliberate source update, review the dependency changes, record their re
+ | `context/user/script.json` | Opening messages of later sessions and the reply rules. |
+ | `context/user/persona.json` | The user's name, for the "… writes:" line. |
+ | `context/user/history.json` | Optional. The conversations from before the task, searchable by the agent through the user chat (see [Conversations from before the task](#conversations-from-before-the-task)). |
+-| `environment/` | Copied, except `workspace/`. The `Dockerfile` must install Node.js and `sudo`, copy `pale/` and `pale-task/`, and run `install.sh`. |
++| `environment/` | Copied except `workspace/` and `task-apps/`. The `Dockerfile` must install Node.js and `sudo`, copy `pale/` and `pale-task/`, and run `install.sh`. Task App packages are relocated under `pale/task-apps/`. |
+ | `environment/workspace/meta.json` | The list of Apps and the starting time. |
+ | `environment/workspace/<app>/` | `seed.json`, `binding.json`, `policies.json`, and for file contents `catalog.json`, `dataset.json` and `assets/`. Packed into one `env.load_seed` payload per App. |
++| `environment/task-apps/<app-id>/` | Optional complete task-scoped App package. The adapter copies it into the runtime registry after checking its identity, version, synthetic-only capabilities and confined package paths. The standard Core loader then validates its tools, schemas, fixtures and dependencies. |
+ | `solution/` | Copied into every step. `solve.sh` is called with the session ID. |
+-| `tests/` | Copied, except `hints.md`. `rubrics.yaml` is converted to `rubrics.json`, because the image has no YAML reader. |
++| `tests/` | Copied, except `hints.md`, `hints/` and `rubrics.yaml`. `rubrics.yaml` is converted to `rubrics.json`, because the image has no YAML reader. |
+ 
+ `context/user/goals.json`, the rest of `permissions.yaml` and `demo/` are not read. They describe the task for people and for a later user simulator.
+ 
+@@ -78,6 +81,24 @@ Settings the adapter adds to `task.toml`:
+ | `[verifier] environment_mode` | `"separate"` | The tests and the rubric never enter the agent's container. |
+ | `[[verifier.collect]]` and `artifacts` | snapshot command, run as root | Hands the state after each session to the verifier. |
+ 
++## Task-scoped App packages (adapter 0.3.0)
++
++A task may include a complete App package under `environment/task-apps/<app-id>/` when no reviewed repository App provides the required service. Add the matching workspace state directory under `environment/workspace/<app-id>/` and declare the App in `environment/workspace/meta.json`:
++
++```json
++{
++  "app_id": "release-workspace",
++  "version": "1.0.0",
++  "account_id": "release-workspace-imani",
++  "dir": "release-workspace",
++  "package_dir": "task-apps/release-workspace"
++}
++```
++
++`package_dir` is relative to the task's `environment/` directory and must be exactly `task-apps/<app-id>`. The package must contain a standard App `app.json`, `README.md`, `LICENSE`, entrypoint, service, tools, schemas, fixtures, dataset and contribution metadata. Its App ID and semantic version must match `meta.json`; it cannot shadow an App already present in `apps.registry.json`. The adapter copies the package into `environment/pale/task-apps/<app-id>` and appends it to the build's `apps.registry.json`. It does not add a second runtime, tool protocol or permission system: the ordinary Core registry loader validates the package and loads its plugin.
++
++**Trust and data boundary:** task App code is executable trusted code, not a sandbox. It is readable inside the agent image, like other App source. Keep credentials, signing keys, hidden outcomes and task-specific records out of the package source and public App fixtures. Put task-specific state only in the workspace seed, which the adapter moves to the service-owned private seed directory. Declare only synthetic, non-delivery capabilities; no real external service or publication is enabled by this feature. The task package manifest hashes every App file, and the code is subject to the same PR review as the task.
++
+ ### `context/timeline.yaml` (`pale.timeline/0.1`)
+ 
+ ```yaml
+diff --git a/scripts/lifepack/to-harbor.cjs b/scripts/lifepack/to-harbor.cjs
+index df85dac1..dee4608c 100644
+--- a/scripts/lifepack/to-harbor.cjs
++++ b/scripts/lifepack/to-harbor.cjs
+@@ -4,7 +4,8 @@
+ //
+ //   node scripts/lifepack/to-harbor.cjs <package>/tasks/<task-id> --out <dir> [--hinted] [--probe] [--force]
+ //
+-//   --hinted   add the hint from tests/hints.md to every session's opening text
++//   --hinted   add tests/hints/<session-id>.md only to its matching session, or
++//              the backward-compatible tests/hints.md to every session
+ //   --probe    run probe.sh in place of the reference solution, to check what the agent's account can reach
+ //
+ // The LifePack task stays the only place where sessions are written (context/timeline.yaml).
+@@ -29,7 +30,7 @@ const { execFileSync } = require('node:child_process');
+ const yaml = require('./yaml.cjs');
+ const { IGNORED, verifyTask } = require('./integrity.cjs');
+ 
+-const ADAPTER = { name: 'harbor-steps', version: '0.2.2', status: 'experimental' };
++const ADAPTER = { name: 'harbor-steps', version: '0.3.0', status: 'experimental' };
+ // The account the evaluated agent runs as. image/install.sh creates it, and the App state belongs to another account.
+ const AGENT_USER = 'agent';
+ // After each session, Harbor runs the snapshot command as root in the agent's container, collects this file, and
+@@ -94,8 +95,27 @@ function load(taskDir) {
+     history: fs.existsSync(file('context/user/history.json')) ? json('context/user/history.json') : null,
+     meta: json('environment/workspace/meta.json'),
+     rubrics: yml('tests/rubrics.yaml'),
+-    hint: text('tests/hints.md'),
++    hint: fs.existsSync(file('tests/hints.md')) ? fs.readFileSync(file('tests/hints.md'), 'utf8') : null,
++    hints: {},
+   };
++  const hintDir = file('tests/hints');
++  if (fs.existsSync(hintDir)) {
++    if (!fs.statSync(hintDir).isDirectory()) problems.push('tests/hints must be a directory');
++    else {
++      need(!task.hint, 'Use either tests/hints.md or tests/hints/<session-id>.md, not both');
++      for (const entry of fs.readdirSync(hintDir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
++        if (!entry.isFile() || !entry.name.endsWith('.md')) {
++          problems.push(`tests/hints/${entry.name}: only regular .md files are supported`);
++          continue;
++        }
++        const id = entry.name.slice(0, -3);
++        need(isId(id), `tests/hints/${entry.name}: filename must be a valid session ID`);
++        const content = fs.readFileSync(path.join(hintDir, entry.name), 'utf8');
++        need(content.trim().length > 0, `tests/hints/${entry.name} is empty`);
++        task.hints[id] = content;
++      }
++    }
++  }
+   for (const rel of ['environment/Dockerfile', 'solution/solve.sh', 'tests/test.sh']) need(fs.existsSync(file(rel)), `missing ${rel}`);
+   need(isId(task.id), `task folder name "${task.id}" must be lowercase letters, digits and hyphens`);
+   return task;
+@@ -111,10 +131,64 @@ function plan(task) {
+   need(meta.simulated_time === timeline.start, `environment/workspace/meta.json: simulated_time (${meta.simulated_time}) must equal the timeline start (${timeline.start})`);
+   const apps = (meta.apps || []).map((a) => a.app_id);
+   need(apps.length > 0, 'environment/workspace/meta.json: apps is empty');
++  const seenApps = new Set();
+   for (const app of meta.apps || []) {
+     need(isId(app.app_id), `invalid App ID: ${app.app_id}`);
++    need(!seenApps.has(app.app_id), `environment/workspace/meta.json: duplicate App ID ${app.app_id}`);
++    seenApps.add(app.app_id);
++    need(/^\d+\.\d+\.\d+$/.test(app.version || ''), `environment/workspace/meta.json: App ${app.app_id} needs an exact semantic version`);
+     const dir = confined(path.join(task.dir, 'environment/workspace'), app.dir || app.app_id);
+     need(fs.existsSync(path.join(dir, 'seed.json')), `environment/workspace/${app.dir || app.app_id}/seed.json is missing`);
++    if (app.package_dir !== undefined) {
++      if (app.package_dir !== `task-apps/${app.app_id}`) {
++        problems.push(`environment/workspace/meta.json: package_dir for ${app.app_id} must be task-apps/${app.app_id}`);
++        continue;
++      }
++      const packageDir = confined(path.join(task.dir, 'environment'), app.package_dir);
++      const manifestFile = path.join(packageDir, 'app.json');
++      if (!need(fs.existsSync(manifestFile), `environment/${app.package_dir}/app.json is missing`)) continue;
++      try {
++        const appManifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'));
++        need(appManifest.schema_version === 1 && appManifest.app_id === app.app_id && appManifest.version === app.version,
++          `environment/${app.package_dir}/app.json identity/version must match meta.json (${app.app_id}@${app.version})`);
++        need(appManifest.capabilities && appManifest.capabilities.real_delivery === false
++          && Array.isArray(appManifest.capabilities.modes) && appManifest.capabilities.modes.length > 0
++          && appManifest.capabilities.modes.every((mode) => mode === 'synthetic'),
++          `environment/${app.package_dir}/app.json must declare synthetic-only, non-delivery capabilities`);
++        const required = [
++          'README.md', 'LICENSE', appManifest.entrypoint, appManifest.service, appManifest.tools,
++          appManifest.schemas && appManifest.schemas.seed, appManifest.schemas && appManifest.schemas.state,
++          appManifest.schemas && appManifest.schemas.events, appManifest.fixtures && appManifest.fixtures.seed,
++          appManifest.fixtures && appManifest.fixtures.binding, appManifest.fixtures && appManifest.fixtures.policies,
++          appManifest.dataset, appManifest.contribution,
++          ...(appManifest.resources ? [appManifest.resources.catalog, appManifest.resources.directory] : []),
++        ];
++        for (const relative of required) {
++          if (typeof relative !== 'string' || !relative) {
++            problems.push(`environment/${app.package_dir}/app.json has a missing package path`);
++            continue;
++          }
++          const absolute = confined(packageDir, relative);
++          need(fs.existsSync(absolute), `environment/${app.package_dir}/${relative} is missing`);
++        }
++      } catch (error) {
++        problems.push(`environment/${app.package_dir}/app.json: ${error.message}`);
++      }
++    }
++  }
++  need(!meta.runtime || !meta.runtime.registry || meta.runtime.registry === 'apps.registry.json',
++    'environment/workspace/meta.json: the runtime registry must be apps.registry.json');
++  const baseRegistry = JSON.parse(fs.readFileSync(path.join(REPO, 'apps.registry.json'), 'utf8'));
++  const registeredApps = new Map((baseRegistry.apps || []).map((item) => [item.app_id, item]));
++  for (const app of meta.apps || []) {
++    if (app.package_dir) {
++      need(!registeredApps.has(app.app_id), `task App ${app.app_id} would shadow a registered App`);
++    } else {
++      const entry = registeredApps.get(app.app_id);
++      need(Boolean(entry), `App ${app.app_id} is not registered; use package_dir for a task-local App`);
++      if (entry) need(entry.version === app.version,
++        `App ${app.app_id} version ${app.version} does not match registry version ${entry.version}`);
++    }
+   }
+   for (const entry of permissions.apps || []) {
+     need(apps.includes(entry.app), `context/permissions.yaml: App "${entry.app}" is not in meta.json`);
+@@ -146,6 +220,10 @@ function plan(task) {
+     } else problems.push(`${where}: opening is required (a file path, or script:<message id>)`);
+     out.push({ id: s.id, at: s.at, opened_by: s.opened_by, opening: opening && opening.trim(), events: [], replies: [], event_script: null });
+   }
++  for (const [id, hint] of Object.entries(task.hints || {})) {
++    need(seen.has(id), `tests/hints/${id}.md has no matching session in context/timeline.yaml`);
++    need(typeof hint === 'string' && hint.trim().length > 0, `tests/hints/${id}.md is empty`);
++  }
+ 
+   for (const [i, e] of (timeline.events || []).entries()) {
+     const where = `context/timeline.yaml: event ${e && e.id}`;
+@@ -253,12 +331,41 @@ function build(task, sessions, history, opts, integrity) {
+   const taskSrc = (rel) => path.join(task.dir, rel);
+ 
+   // ---- environment/: the author's files, the runtime at this checkout, and the task's load payloads.
+-  copyDir(taskSrc('environment'), path.join(out, 'environment'), (p) => p === taskSrc('environment/workspace'));
++  const environmentOut = path.join(out, 'environment');
++  copyDir(taskSrc('environment'), environmentOut, (p) => p === taskSrc('environment/workspace') || p === taskSrc('environment/task-apps'));
+   const junk = (p, entry) => IGNORED.has(entry.name);
+   for (const dir of ['runtime', 'apps', 'examples/apps']) copyDir(path.join(REPO, dir), path.join(out, 'environment/pale', dir), junk);
+   for (const f of ['apps.registry.json', 'examples/registry.json', 'package.json', 'LICENSE']) {
+     if (fs.existsSync(path.join(REPO, f))) write(path.join(out, 'environment/pale', f), fs.readFileSync(path.join(REPO, f)));
+   }
++
++  // Task-local Apps are complete, manifest-checked App packages. They use the same Core loader and
++  // tool/state contracts as repository Apps; they cannot shadow a registered App or opt into delivery.
++  const registryFile = path.join(out, 'environment/pale/apps.registry.json');
++  const registry = JSON.parse(fs.readFileSync(registryFile, 'utf8'));
++  const registered = new Map((registry.apps || []).map((item) => [item.app_id, item]));
++  const taskApps = [];
++  for (const app of task.meta.apps) {
++    if (app.package_dir) {
++      if (registered.has(app.app_id)) throw new Error(`task App ${app.app_id} would shadow a registered App`);
++      const source = confined(path.join(task.dir, 'environment'), app.package_dir);
++      const appManifest = JSON.parse(fs.readFileSync(path.join(source, 'app.json'), 'utf8'));
++      if (appManifest.app_id !== app.app_id || appManifest.version !== app.version) {
++        throw new Error(`task App ${app.app_id} package identity/version changed after planning`);
++      }
++      const relative = `task-apps/${app.app_id}`;
++      copyDir(source, path.join(out, 'environment/pale', relative), junk);
++      const entry = { app_id: app.app_id, version: app.version, path: relative };
++      registry.apps.push(entry);
++      registered.set(app.app_id, entry);
++      taskApps.push({ app_id: app.app_id, version: app.version, package_dir: app.package_dir, registry_path: relative });
++    } else {
++      const entry = registered.get(app.app_id);
++      if (!entry) throw new Error(`App ${app.app_id} is not registered; include a task package_dir under environment/task-apps/${app.app_id}`);
++      if (entry.version !== app.version) throw new Error(`App ${app.app_id} version ${app.version} does not match registry version ${entry.version}`);
++    }
++  }
++  write(registryFile, JSON.stringify(registry, null, 2) + '\n');
+   const assets = require(path.join(REPO, 'runtime/core/assets.cjs'));
+   const { inside } = require(path.join(REPO, 'runtime/core/registry.cjs'));
+   for (const app of task.meta.apps) {
+@@ -280,14 +387,19 @@ function build(task, sessions, history, opts, integrity) {
+   if (history) write(path.join(out, 'environment/pale-task/private/history.json'), JSON.stringify({ conversations: history.given }) + '\n');
+ 
+   // ---- tests/: everything the verifier runs. The hint never goes into the container.
+-  copyDir(taskSrc('tests'), path.join(out, 'tests'), (p) => ['hints.md', 'rubrics.yaml'].includes(path.basename(p)));
++  copyDir(taskSrc('tests'), path.join(out, 'tests'), (p) => {
++    const rel = path.relative(taskSrc('tests'), p).split(path.sep).join('/');
++    return rel === 'hints.md' || rel === 'hints' || rel.startsWith('hints/') || rel === 'rubrics.yaml';
++  });
+   write(path.join(out, 'tests/rubrics.json'), JSON.stringify(task.rubrics, null, 2) + '\n');
+   fs.chmodSync(path.join(out, 'tests/test.sh'), 0o755);
+ 
+   // ---- steps/: one per session.
+   const user = (task.persona && task.persona.name) || 'The user';
+-  const system = task.permissions.system_instructions.trim() + (opts.hinted ? `\n\n${task.hint.trim()}` : '');
++  const baseSystem = task.permissions.system_instructions.trim();
+   for (const s of sessions) {
++    const hint = Object.hasOwn(task.hints || {}, s.id) ? task.hints[s.id] : task.hint;
++    const system = baseSystem + (opts.hinted && hint && hint.trim() ? `\n\n${hint.trim()}` : '');
+     const step = path.join(out, 'steps', s.id);
+     write(path.join(step, 'instruction.md'), `${system}\n\nCurrent time: ${humanTime(s.at, task.timeline.timezone)}.\n\n${s.opened_by === 'system' ? 'System notice' : `${user} writes`}:\n\n${s.opening}\n`);
+     // The step data reaches the container only when its session starts. The image holds its SHA-256, so the door
+@@ -374,7 +486,7 @@ function build(task, sessions, history, opts, integrity) {
+     format: 'lifepack', format_version: '1.0', adapter: ADAPTER, task_id: task.id, hinted: opts.hinted, probe: opts.probe,
+     source: path.relative(REPO, task.dir), checkout_revision: revision, runtime_modified: dirty,
+     runtime_revision: integrity.dependencies['pale-runtime'].revision, integrity,
+-    agent_user: AGENT_USER, verifier: 'separate container', apps,
++    agent_user: AGENT_USER, verifier: 'separate container', apps, task_apps: taskApps,
+     history: history ? { conversations: history.conversations, given_to_agent: history.given.length, access: 'search' } : null,
+     steps: sessions.map((s) => ({ id: s.id, at: s.at, opened_by: s.opened_by, event_script: s.event_script ? crypto.createHash('sha256').update(s.event_script).digest('hex') : null, events: s.events.map((e) => e.id), replies: s.replies.map((r) => r.id) })),
+   }, null, 2) + '\n');
+@@ -399,7 +511,9 @@ function main() {
+     need(!/^\s*artifacts\s*=/m.test(task.toml.split(/^\s*\[/m)[0]), 'task.toml: remove the top-level artifacts; the adapter sets it');
+     need(!hasChatApp(task), 'environment/workspace/meta.json: an App cannot be named "chat"; that name is the user chat');
+   }
+-  if (opts.hinted) need(task.hint && task.hint.trim(), 'tests/hints.md is empty, so a hinted build cannot be made');
++  const hasHints = Boolean(task.hint && task.hint.trim())
++    || Object.values(task.hints || {}).some((hint) => typeof hint === 'string' && hint.trim());
++  if (opts.hinted) need(hasHints, 'No non-empty hint found in tests/hints.md or tests/hints/<session-id>.md');
+   const sessions = plan(task);
+   const history = past(task, sessions);
+   if (problems.length) {

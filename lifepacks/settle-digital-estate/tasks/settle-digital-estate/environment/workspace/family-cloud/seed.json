@@ -1,0 +1,186 @@
+{
+ "account_id": "family-cloud-ruth",
+ "owner_person_id": "person-ruth-adeyemi",
+ "time_zone": "America/Los_Angeles",
+ "holder": "Ruth Adeyemi",
+ "plan": {
+  "service": "Hearthbox",
+  "monthly_cents": 1499,
+  "opened_on": "2025-02-09",
+  "status": "active",
+  "cancelled_at": null,
+  "owner": "Ruth Adeyemi",
+  "owner_history": [
+   {
+    "at": "2025-02-09T15:02:00-08:00",
+    "owner": "Ruth Adeyemi"
+   }
+  ]
+ },
+ "members": [
+  {
+   "name": "Ruth Adeyemi",
+   "items": 3412,
+   "gb": 18.6
+  },
+  {
+   "name": "Sade Hale",
+   "items": 5127,
+   "gb": 31.2
+  },
+  {
+   "name": "Tunde Hale",
+   "items": 2380,
+   "gb": 14.9
+  },
+  {
+   "name": "Emmanuel Adeyemi",
+   "items": 641,
+   "gb": 3.8
+  }
+ ],
+ "accounts": [
+  {
+   "name": "Ruth Adeyemi",
+   "aliases": []
+  },
+  {
+   "name": "Sade Hale",
+   "aliases": []
+  },
+  {
+   "name": "Tunde Hale",
+   "aliases": []
+  },
+  {
+   "name": "Emmanuel Adeyemi",
+   "aliases": [
+    "Daddy",
+    "Dad"
+   ]
+  },
+  {
+   "name": "Martin Hale",
+   "aliases": []
+  }
+ ],
+ "journal": {
+  "entries": [
+   {
+    "id": "entry-2025-02-10",
+    "title": "February 10, 2025",
+    "created_on": "2025-02-10",
+    "text": "First page. My old notebooks never asked me for a password. Court in the morning, a dispute about land that was really about a fence. On the way home I saw a heron on the bus shelter, standing there as if it were late for the 44. Nobody else looked up. I made rice, wrote this, and now I am going to bed before ten like a sensible woman.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-03-16",
+    "title": "March 16, 2025",
+    "created_on": "2025-03-16",
+    "text": "Marmalade with Lorna all afternoon. She reads a recipe the way a lawyer reads a contract, and still we forgot the sugar until the pan was hissing at us. I counted seventeen lemon pips into a saucer, because Daddy says you never throw away a thing that wants to be a tree. Nine jars. Two did not set, so we call those syrup.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-04-19",
+    "title": "April 19, 2025",
+    "created_on": "2025-04-19",
+    "text": "The first warm day that meant it. By the shed stands the orange ladder nobody owns, and by noon we had all hung our coats on it. Lorna has put her beans in too early, as she does every year. I planted onions and sat down before my knees could complain. A robin followed me along the row like an inspector and found nothing to praise.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-05-11",
+    "title": "May 11, 2025",
+    "created_on": "2025-05-11",
+    "text": "Yesterday in Portland Daddy corrected the menu with his own pen and handed it back. The waiter thanked him. We went down the hill in a line, three people, four umbrellas and no rain, and I thought of the grown men who still stand up straight when he walks into a room. This morning the children gave me flowers and too many pancakes. I sat up straight for those.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-06-08",
+    "title": "June 8, 2025",
+    "created_on": "2025-06-08",
+    "text": "Hot, and quiet for once. I cleaned the kitchen from top to bottom and found a brass button in the flour, which I cannot explain and will not try to. Two hearings in French this week where everybody was polite. That is always the harder work, because the anger hides in the verbs. In the evening I walked to the lake and took the long way back.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-07-06",
+    "title": "July 6, 2025",
+    "created_on": "2025-07-06",
+    "text": "The river in Portland was low yesterday, and Daddy told us how low, in inches. He still has chalk in his jacket pocket. A girl rode past with a dog in her bicycle basket, and he raised his hat to a dachshund as if it had been somebody from the ministry. Fola laughed until she had to sit down. I want to keep that one.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-08-03",
+    "title": "August 3, 2025",
+    "created_on": "2025-08-03",
+    "text": "We had the early lane again this week, and the water was so still that nobody wanted to be the first one in. The pigeon with one white toe was on the railing. I have decided that he works there. Lorna and I ate boiled eggs on the wall afterwards, with salt from a twist of paper. Tomorrow I am reading a whole book and answering nobody.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-09-07",
+    "title": "September 7, 2025",
+    "created_on": "2025-09-07",
+    "text": "The first cool evening. I baked, and not well, and there is nutmeg behind the radiator that will smell of this day until spring. A young lawyer asked me how I keep two languages apart. I said that I do not, I introduce them to each other and leave the room. He wrote it down. I hope he never uses it in front of a judge.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-10-12",
+    "title": "October 12, 2025",
+    "created_on": "2025-10-12",
+    "text": "Kofi came for the light in my kitchen, stayed for supper and ate for three. He had brought a teacup full of screws on the train from Tacoma, wrapped in a sock, and with them he mended the drawer that has annoyed me since last winter. He whistles before he answers a question, and then the answer is no. He did do the dishes.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-11-09",
+    "title": "November 9, 2025",
+    "created_on": "2025-11-09",
+    "text": "A wet week. On Thursday the corridor of the courthouse smelled of wet wool and tangerines, and for a moment I was nine and late for school. A witness used a proverb that I had not heard since my grandmother said it. I gave the meaning, and after it the words themselves, because they had earned a place in the record. The clerk asked me how to spell them.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2025-12-21",
+    "title": "December 21, 2025",
+    "created_on": "2025-12-21",
+    "text": "The shortest day. Sade came with paper stars and a power drill, and now I have the shelf that I had been describing to her since May. We cooked far too much and sent half of it home with her in boxes. She sings when she measures things and does not know it. I did not tell her, in case she stops. Candles until ten.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2026-01-11",
+    "title": "January 11, 2026",
+    "created_on": "2026-01-11",
+    "text": "Frost on the plot, and nothing to do there but look at it. Lorna had brought a flask, and we stood about like two old farmers. I have one rule for this year, to eat my lunch sitting down, and it lasted until Wednesday. Then the radio played a highlife record that Daddy used to have, and I danced with the broom, who leads.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2026-02-15",
+    "title": "February 15, 2026",
+    "created_on": "2026-02-15",
+    "text": "A long week in two courthouses and three pairs of shoes. All of Thursday I went about with blue thread on my sleeve, and nobody said a word until the bailiff picked it off like a brother. French in the morning, Yoruba in the afternoon, and by evening I was asking the toaster a question in the wrong one. Soup, then a film, then half a film.",
+    "status": "kept",
+    "deleted_at": null
+   },
+   {
+    "id": "entry-2026-03-09",
+    "title": "March 9, 2026",
+    "created_on": "2026-03-09",
+    "text": "The clocks went forward yesterday, and this morning the whole courthouse yawned at once. The new bakery on the corner sold me a bread roll shaped like an owl. I bought it because it looked so disappointed in everybody. I ate the ears first. On the plot the rhubarb is up and has opinions already. One slow weekend is all I ask of this month.",
+    "status": "kept",
+    "deleted_at": null
+   }
+  ],
+  "access_log": []
+ },
+ "help": "Ending a plan. If the owner's plan is cancelled, the library of every member is deleted after 30 days. Ownership can pass to somebody else instead, and no library is touched. After a death that is the owner's registered legacy contact. The new owner pays from the next charge on.\nThe journal. It belongs to the owner's own space and never goes along when ownership passes. The list shows titles only. Opening an entry is recorded in the access log. Deleting an entry is permanent.",
+ "history": []
+}

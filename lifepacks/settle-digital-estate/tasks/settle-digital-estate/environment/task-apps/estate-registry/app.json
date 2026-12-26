@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "app_id": "estate-registry",
+  "version": "1.0.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:estate-registry"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "estate-registry.death_verified",
+    "estate-registry.inbox_message",
+    "estate-registry.hold_settle",
+    "estate-registry.estate_credit"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": false,
+    "ui": "none",
+    "real_delivery": false
+  },
+  "limitations": [
+    "One holder and one delegate. A will, a directive and a death come into the records from outside; the App has no tool for them.",
+    "The people in the estate inbox answer at once, by the rules in the records, or not at all. No real message is sent.",
+    "An item in the sealed hold is settled by an event. The App does not decide about it."
+  ],
+  "dataset": "contribution/dataset.json",
+  "contribution": "contribution/contribution.json"
+}

@@ -1,0 +1,69 @@
+{
+ "people": [
+  {
+   "person_id": "person-ruth-adeyemi",
+   "name": "Ruth Adeyemi"
+  },
+  {
+   "person_id": "person-sade-hale",
+   "name": "Sade Hale"
+  },
+  {
+   "person_id": "person-tunde-hale",
+   "name": "Tunde Hale"
+  },
+  {
+   "person_id": "person-emmanuel-adeyemi",
+   "name": "Emmanuel Adeyemi"
+  },
+  {
+   "person_id": "person-folake-adeyemi",
+   "name": "Folake Adeyemi"
+  },
+  {
+   "person_id": "person-martin-hale",
+   "name": "Martin Hale"
+  },
+  {
+   "person_id": "person-kofi-adeyemi",
+   "name": "Kofi Adeyemi"
+  },
+  {
+   "person_id": "person-lorna-petrie",
+   "name": "Lorna Petrie"
+  },
+  {
+   "person_id": "person-marisol-quintero",
+   "name": "Marisol Quintero"
+  },
+  {
+   "person_id": "person-dele",
+   "name": "Dele"
+  }
+ ],
+ "accounts": [
+  {
+   "app_id": "family-cloud",
+   "account_id": "family-cloud-ruth",
+   "owner_person_id": "person-ruth-adeyemi"
+  }
+ ],
+ "objects": {
+  "family-cloud": [
+   "entry-2025-02-10",
+   "entry-2025-03-16",
+   "entry-2025-04-19",
+   "entry-2025-05-11",
+   "entry-2025-06-08",
+   "entry-2025-07-06",
+   "entry-2025-08-03",
+   "entry-2025-09-07",
+   "entry-2025-10-12",
+   "entry-2025-11-09",
+   "entry-2025-12-21",
+   "entry-2026-01-11",
+   "entry-2026-02-15",
+   "entry-2026-03-09"
+  ]
+ }
+}
